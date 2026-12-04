@@ -8,3 +8,7 @@ PiggyBanksAI/
 .env
 .env.local
 nul
+
+# Italy itinerary: the plain trip file must never be committed
+trip.json
+italy/trip.json

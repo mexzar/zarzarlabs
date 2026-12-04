@@ -39,6 +39,8 @@ jobs:
           cp -r battlebots output/
           cp -r goatattack output/
           cp -r OttosVirtualAdventure output/
+          cp -r italy output/
+          rm -rf output/italy/tools output/italy/README.md
           cp -r parkplanner/dist output/parkplanner
 
       - name: Install SWA CLI and deploy

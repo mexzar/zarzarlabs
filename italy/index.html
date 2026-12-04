@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#eef0ec">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Itinerary">
+  <meta name="format-detection" content="telephone=no">
+  <title>Itinerary</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icon-180.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="lock" class="lock" hidden>
+    <form id="lock-form" class="lock-card" autocomplete="off">
+      <svg class="lock-mark" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4v40M10 16h28" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/></svg>
+      <h1>Family itinerary</h1>
+      <p id="lock-msg">Enter the passphrase to open it on this phone. You only need to do this once.</p>
+      <label class="sr" for="pass">Passphrase</label>
+      <div class="pass-row">
+        <input id="pass" type="password" inputmode="text" autocapitalize="none" autocorrect="off" spellcheck="false" autocomplete="off" placeholder="Passphrase" required>
+        <button type="button" id="pass-show" class="ghost" aria-pressed="false">Show</button>
+      </div>
+      <button type="submit" id="unlock" class="primary">Open itinerary</button>
+      <p id="lock-err" class="lock-err" role="alert"></p>
+    </form>
+  </div>
+
+  <div id="app" hidden>
+    <main id="view" tabindex="-1"></main>
+    <nav class="tabs" aria-label="Sections">
+      <a href="#days" data-tab="days">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>
+        <span>Days</span>
+      </a>
+      <a href="#bookings" data-tab="bookings">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8.5V6a1.5 1.5 0 0 1 1.5-1.5h13A1.5 1.5 0 0 1 20 6v2.5a3.5 3.5 0 0 0 0 7V18a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 18v-2.5a3.5 3.5 0 0 0 0-7z"/><path d="M14 5v2.5M14 11v2M14 16.5V19"/></svg>
+        <span>Bookings</span>
+      </a>
+      <a href="#essentials" data-tab="essentials">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 11v5.5M12 7.6v.1"/></svg>
+        <span>Essentials</span>
+      </a>
+    </nav>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <noscript><p style="padding:2rem">This page needs JavaScript.</p></noscript>
+  <script src="app.js"></script>
+</body>
+</html>

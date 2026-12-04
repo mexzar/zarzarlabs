@@ -7,13 +7,15 @@
       "/parkplanner/*",
       "/SingersVoice/*",
       "/tripplanner/*",
+      "/italy/*",
       "*.css",
       "*.js",
       "*.svg",
       "*.png",
       "*.jpg",
       "*.ico",
-      "*.json"
+      "*.json",
+      "*.webmanifest"
     ]
   },
   "globalHeaders": {
@@ -44,6 +46,20 @@
       "route": "/deadlock",
       "redirect": "/deadlock/",
       "statusCode": 301
+    },
+    {
+      "route": "/italy",
+      "redirect": "/italy/",
+      "statusCode": 301
+    },
+    {
+      "route": "/italy/*",
+      "headers": {
+        "X-Robots-Tag": "noindex, nofollow"
+      }
     }
-  ]
+  ],
+  "mimeTypes": {
+    ".webmanifest": "application/manifest+json"
+  }
 }
