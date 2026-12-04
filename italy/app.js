@@ -204,7 +204,7 @@
     </div>`;
   }
 
-  function itemHtml(i, d, isNext) {
+  function itemHtml(i, d, isNext, sameAs) {
     const isDone = !!done[i._id];
     const q = i.map || (i.stayRef && trip.stays[i.stayRef].map);
     return `<li class="item kind-${esc(i.kind || 'do')}${i.optional ? ' optional' : ''}${isDone ? ' done' : ''}${isNext ? ' next' : ''}" data-id="${esc(i._id)}">
@@ -218,7 +218,9 @@
         ${i.optional ? '<p class="flag">Optional</p>' : ''}
         ${i.who ? `<p class="who">${esc(i.who)}</p>` : ''}
         ${i.desc ? `<p class="desc">${esc(i.desc)}</p>` : ''}
-        ${i.booking ? resHtml(i.booking, false) : ''}
+        ${i.booking ? (sameAs
+          ? `<p class="res res-same st-${esc(trip.bookings[i.booking].status)}"><span class="st">${esc(STATUS[trip.bookings[i.booking].status])}</span><span>Same booking as ${esc(sameAs)}, above.</span></p>`
+          : resHtml(i.booking, false)) : ''}
         ${(q || i.phone) ? `<div class="actions">${q ? dirBtn(q, i.mode) : ''}${i.phone ? callBtn(i.phone) : ''}</div>` : ''}
       </div>
     </li>`;
@@ -276,7 +278,15 @@
     ${note}
     ${(d.alerts && d.alerts.length) ? `<section class="alerts" aria-label="Know before you go"><ul>${d.alerts.map(a => `<li>${esc(a)}</li>`).join('')}</ul></section>` : ''}
     <p class="progress" id="progress">${total ? `${ticked} of ${total} done` : ''}</p>
-    <ol class="timeline">${d.items.map(i => itemHtml(i, d, i._id === nextId)).join('')}</ol>
+    <ol class="timeline">${(() => {
+      // a booking that covers several stops in one day is shown in full once, then referred to
+      const first = {};
+      return d.items.map(i => {
+        const same = i.booking && first[i.booking];
+        if (i.booking && !same) first[i.booking] = i.title;
+        return itemHtml(i, d, i._id === nextId, same);
+      }).join('');
+    })()}</ol>
     ${d.stay ? stayHtml(d.stay, false, d.stay !== prevStay) : ''}
     <nav class="pager" aria-label="Other days">
       ${idx > 0 ? `<a href="#day/${days[idx - 1].date}" class="pg-prev"><small>Previous</small>${esc(fmt(days[idx - 1].date, { weekday: 'short', day: 'numeric' }))}</a>` : '<span></span>'}

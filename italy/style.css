@@ -184,6 +184,7 @@ svg { fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round
 .res { margin-top: 12px; padding: 10px 12px; border-radius: 10px; background: var(--amber-bg); }
 .res.st-booked { background: var(--green-bg); }
 .res.st-requested, .res.st-undecided { background: var(--blue-bg); }
+.res-same { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; font-size: 14.5px; }
 .res-top { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
 .st { font-size: 13px; font-weight: 750; color: var(--amber); }
 .st-booked .st { color: var(--green); }
