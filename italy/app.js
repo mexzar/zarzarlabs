@@ -207,7 +207,11 @@
   function itemHtml(i, d, isNext, sameAs) {
     const isDone = !!done[i._id];
     const q = i.map || (i.stayRef && trip.stays[i.stayRef].map);
+    // how you get here from the stop before: mode, distance, time
+    const g = i.leg;
+    const leg = g ? [g.mode + (g.from ? ' from ' + g.from : ''), g.dist, g.time].filter(Boolean).join(', ') : '';
     return `<li class="item kind-${esc(i.kind || 'do')}${i.optional ? ' optional' : ''}${isDone ? ' done' : ''}${isNext ? ' next' : ''}" data-id="${esc(i._id)}">
+      ${leg ? `<p class="leg">${esc(leg)}</p>` : ''}
       <div class="rail"><time>${esc(i.time || '')}</time>${svg(GLYPH[i.kind] || GLYPH.do, 'glyph')}</div>
       <div class="card">
         <div class="head">

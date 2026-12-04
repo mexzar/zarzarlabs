@@ -30,7 +30,7 @@ Phones pick up the new file the next time the app is opened with a connection. T
 - `meta`: name, `updated` date, time zone, who is travelling.
 - `stays`: one entry per place you sleep (address, map search text, check-in, confirmation code, host phone, notes).
 - `bookings`: one entry per reservation. `status` is `booked`, `requested`, `tobook`, `undecided` or `walkup`. Put the code in `code`; say where the tickets are in `tickets`.
-- `days`: one entry per date, each with `items`. An item has `time`, `title`, `kind` (`pray`, `see`, `go`, `eat`, `rest`, `do`), `desc`, and optionally `who`, `map` (what to search for in the maps app), `mode` (`walk`, `drive`, `transit`), `booking` (an id from `bookings`), `stayRef` (an id from `stays`) and `optional`.
+- `days`: one entry per date, each with `items`. An item has `time`, `title`, `kind` (`pray`, `see`, `go`, `eat`, `rest`, `do`), `desc`, and optionally `who`, `map` (what to search for in the maps app), `mode` (`walk`, `drive`, `transit`), `booking` (an id from `bookings`), `stayRef` (an id from `stays`) and `optional`. `leg` is the small travel line shown above a stop, how you get there from the one before: `mode`, `dist`, `time`, and optionally `from`.
 - `essentials`: sections of rows with `label`, `text`, and optional `phone`, `map`, `link`.
 
 `season` on a day sets the header colour: `lent`, `red`, `white` or `easter`.
