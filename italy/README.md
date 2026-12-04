@@ -6,7 +6,7 @@ No build step. Plain HTML, CSS and JavaScript, deployed with the rest of the sit
 
 ## The data is sealed
 
-This repo and the site are public, so the itinerary is stored encrypted in `trip.enc.json` (AES-256-GCM, key derived from the family passphrase with PBKDF2-SHA256, 600,000 rounds). Each phone enters the passphrase once.
+This repo and the site are public, so the itinerary is stored encrypted in `trip.enc.json` (AES-256-GCM, key derived from the family passphrase with PBKDF2-SHA256, 600,000 rounds). Each phone enters the passphrase once. Capitals matter; accents do not.
 
 The plain file, `trip.json`, holds every booking code. It is git-ignored. Never commit it, and never put the passphrase in the repo.
 

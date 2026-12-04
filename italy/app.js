@@ -33,8 +33,10 @@
     if (!r.ok) throw new Error('fetch ' + r.status);
     return r.json();
   }
+  // Accents are ignored, so a keyboard that turns i into í (or does not) opens it either way.
+  const foldPass = p => p.normalize('NFD').replace(/[\u0300-\u036f]/g, '').trim();
   async function keyFromPass(pass, b) {
-    const base = await crypto.subtle.importKey('raw', new TextEncoder().encode(pass.normalize('NFC').trim()), 'PBKDF2', false, ['deriveBits']);
+    const base = await crypto.subtle.importKey('raw', new TextEncoder().encode(foldPass(pass)), 'PBKDF2', false, ['deriveBits']);
     return crypto.subtle.deriveBits({ name: 'PBKDF2', hash: 'SHA-256', salt: b64.dec(b.salt), iterations: b.iter }, base, 256);
   }
   const importAes = raw => crypto.subtle.importKey('raw', raw, 'AES-GCM', false, ['encrypt', 'decrypt']);
@@ -75,7 +77,7 @@
       start();
     } catch (ex) {
       err.textContent = box
-        ? 'That passphrase did not open it. Check capitals, accents and symbols, then try again.'
+        ? 'That passphrase did not open it. Check capitals and symbols, then try again.'
         : 'The itinerary could not be loaded. Check the connection and try again.';
     } finally { btn.disabled = false; btn.textContent = 'Open itinerary'; }
   });

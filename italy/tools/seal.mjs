@@ -35,7 +35,8 @@ function askHidden(question) {
 
 async function passphrase() {
   const p = process.env.TRIP_PASSPHRASE ?? await askHidden('Passphrase: ');
-  const clean = p.normalize('NFC').trim();
+  // Accents are ignored (same rule as the app), so í and i are the same key.
+  const clean = p.normalize('NFD').replace(/[\u0300-\u036f]/g, '').trim();
   if (!clean) throw new Error('Empty passphrase.');
   return clean;
 }
