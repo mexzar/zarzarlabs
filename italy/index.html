@@ -2,6 +2,16 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
+  <script>
+    // Opened as /italy (no trailing slash), the files below would be looked up at the site root.
+    // Send the browser to /italy/ before anything else loads.
+    (function () {
+      var p = location.pathname;
+      if (p.slice(-1) !== '/' && p.split('/').pop().indexOf('.') === -1) {
+        location.replace(p + '/' + location.search + location.hash);
+      }
+    })();
+  </script>
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="robots" content="noindex, nofollow">
   <meta name="theme-color" content="#eef0ec">
