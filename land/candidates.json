@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "runId": "2026-12-06-pilot",
+  "runId": "2026-12-06-v2",
   "asOf": "2026-12-06",
-  "scoreMethod": "Original pilot scores retained (0–100). Exact original criterion weights and drive times were not recovered. Scores are preliminary screening estimates, not verified appraisals.",
+  "scoreMethod": "V2 provisional listing-based scores, 0–5 weighted water 22%, land quality 18%, investment 15%, economics 15%, location 12%, ownership/buildability 12%, carrying costs 6%. Neutral 2.5 used for unavailable information, including unverified driving times. Pilot scores retained separately; pending/backup status is independent of score. Evidence confidence is preliminary; no independent title, verified route, parcel-wide flood or well-yield confirmation.",
   "criteria": [
     "10+ acres; exceptional features over acreage alone",
     "Target price $250,000 or less; flag premium exceptions",
@@ -13,9 +13,62 @@
   ],
   "candidates": [
     {
+      "id": "mls-627250",
+      "title": "3051 County Road 3270",
+      "city": "Kempner",
+      "county": "Lampasas",
+      "zip": "76539",
+      "price": 360000,
+      "acres": 10.2,
+      "status": "Active reported",
+      "waterType": "public",
+      "water": "Kempner WSC water serving home per MLS narrative",
+      "land": "Partly wooded; rising hilltop terrain; 960 sq ft 2025 2BR/1BA house",
+      "access": "County road frontage; perimeter fence reported",
+      "restrictions": "Advertised no HOA/deed restrictions; verify title",
+      "flood": "Redfin building Flood Factor 1/10; not a parcel-wide FEMA overlay",
+      "tax": "$2,943 (2026 listing); ag valuation claimed; improvements reassessment risk",
+      "utilities": "Electric; listing narrative says on-site sewer, structured data conflict",
+      "strengths": [
+        "Existing 2025 cabin-sized home and storage building",
+        "Water and electricity reportedly connected",
+        "Advertised unrestricted with agricultural valuation"
+      ],
+      "risks": [
+        "Verify permitted wastewater system; narrative and structured MLS conflict",
+        "Inspect foundation, roof, HVAC, permits, completion and legal living area",
+        "Determine usable slope, independent well feasibility and full post-sale taxes"
+      ],
+      "next": "Request permits, septic inspection, utility bills, survey, appraisal record and contractor inspection.",
+      "url": "https://www.redfin.com/TX/Kempner/3051-County-Road-3270-76539/home/205378254",
+      "source": "Redfin / CTXMLS 627250",
+      "extraUrl": "https://www.landsearch.com/properties/3051-county-road-3270-kempner-tx-76539/5613348",
+      "parcelIds": [
+        "187576"
+      ],
+      "track": "improved",
+      "scoreBreakdown": {
+        "water": 4,
+        "land": 3.5,
+        "investment": 2.5,
+        "economics": 4,
+        "location": 2.5,
+        "ownership": 3.5,
+        "carrying": 3.5
+      },
+      "score": 68,
+      "evidenceConfidence": "Preliminary: MLS/broker claims corroborated where possible; no complete official parcel, title, utility, route or well verification",
+      "asOf": "2026-12-06",
+      "diligenceSources": [
+        "https://www.redfin.com/TX/Kempner/3051-County-Road-3270-76539/home/205378254",
+        "https://www.landsearch.com/properties/3051-county-road-3270-kempner-tx-76539/5613348"
+      ],
+      "rank": 1
+    },
+    {
       "id": "mls-4501980",
-      "rank": 1,
-      "score": 77,
+      "rank": 2,
+      "score": 66,
       "title": "4772-1 County Road 340",
       "city": "Burnet",
       "county": "Burnet",
@@ -24,12 +77,12 @@
       "acres": 10.02,
       "status": "Active reported",
       "waterType": "well",
-      "water": "Working private well reported",
+      "water": "Private well reported; tract-specific yield unverified",
       "land": "Level, mature oaks and hardwoods",
       "access": "Paved frontage; electric gate",
-      "restrictions": "Deed restrictions; no HOA reported",
+      "restrictions": "Madison Ranch deed restrictions; no HOA; obtain recorded copy",
       "flood": "Listing reports no FEMA floodplain; verify survey",
-      "tax": "$1,897 (2025 listing figure)",
+      "tax": "$1,897 (2025 MLS); separate assessment after split unverified",
       "utilities": "Well; no sewer; verify electric service",
       "strengths": [
         "Mature trees, privacy and usable terrain",
@@ -37,19 +90,39 @@
         "Reported $35,000 price reduction"
       ],
       "risks": [
-        "Obtain deed restrictions and confirm building flexibility",
-        "Confirm well yield, water quality and septic feasibility",
-        "Verify tax basis after subdivision"
+        "Tract 1 well completion/pump test not obtained; adjacent tract 10's 12+ GPM is not evidence for this tract",
+        "Verify recorded restrictions, residence size/materials, camping and future outbuildings",
+        "Confirm electricity connection cost, septic feasibility, exact boundaries and post-split tax basis"
       ],
-      "next": "Request survey, restrictions and well completion report.",
+      "next": "Request tract 1 survey, recorded restrictions, tract-specific well report and pump test; obtain CAD record 49476.",
       "url": "https://www.coldwellbankerhomes.com/tx/burnet/4772-1-county-road-340/pid_74151179/",
       "source": "Coldwell Banker / Unlock MLS 4501980",
-      "extraUrl": "https://www.compass.com/homedetails/4772-1-County-Road-340-Burnet-TX-78611/26Y2ZT_pid/"
+      "extraUrl": "https://www.compass.com/homedetails/4772-1-County-Road-340-Burnet-TX-78611/26Y2ZT_pid/",
+      "parcelIds": [
+        "49476"
+      ],
+      "diligenceSources": [
+        "https://www.compass.com/homedetails/4772-1-County-Road-340-Burnet-TX-78611/26Y2ZT_pid/",
+        "https://www.land.com/property/4772-county-road-340-burnet-texas-78611/27185051/"
+      ],
+      "pilotScore": 77,
+      "scoreBreakdown": {
+        "water": 3.5,
+        "land": 4,
+        "investment": 3,
+        "economics": 3.5,
+        "location": 2.5,
+        "ownership": 3,
+        "carrying": 3
+      },
+      "evidenceConfidence": "Preliminary: MLS/broker claims corroborated where possible; no complete official parcel, title, utility, route or well verification",
+      "asOf": "2026-12-06",
+      "track": "raw"
     },
     {
       "id": "mls-626398",
-      "rank": 2,
-      "score": 74,
+      "rank": 3,
+      "score": 66,
       "title": "TBD CR 3061",
       "city": "Thorndale",
       "county": "Milam",
@@ -63,7 +136,7 @@
       "access": "Approx. 295 ft paved frontage; rocked entrance",
       "restrictions": "Advertised unrestricted; verify title",
       "flood": "Not independently checked",
-      "tax": "$164 (2026 listing figure; confirm tract)",
+      "tax": "$164 listing figure (2026); 40.087-acre parent tract, allocation unverified",
       "utilities": "Electricity available; confirm capacity and septic",
       "strengths": [
         "Public water meter already installed",
@@ -71,53 +144,39 @@
         "Low asking price and agricultural use"
       ],
       "risks": [
-        "Less tree cover and privacy than wooded tracts",
-        "Verify independent well feasibility",
-        "Confirm agricultural valuation and flood exposure"
+        "10.01 acres out of 40.087-acre parent tract; confirm final survey, independent parcel and agricultural valuation",
+        "Confirm SW Milam meter ownership, transfer, capacity and independent well feasibility",
+        "Floodplain, soil drainage/expansiveness and septic design unverified; limited tree cover"
       ],
-      "next": "Confirm water meter transfer, restrictions, survey and drive time.",
+      "next": "Request severed tract survey and CAD subdivision/tax confirmation; SW Milam written service confirmation.",
       "url": "https://www.coldwellbankerhomes.com/tx/thorndale/tbd-cr-3061/pid_73964666/",
       "source": "Coldwell Banker / CTXMLS 626398",
-      "extraUrl": "https://www.landsearch.com/properties/thorndale-tx-76577/5587400"
-    },
-    {
-      "id": "mls-8022483",
-      "rank": 3,
-      "score": 70,
-      "title": "221 Fawn Ridge Road",
-      "city": "Cedar Creek",
-      "county": "Bastrop",
-      "zip": "78612",
-      "price": 200000,
-      "acres": 10.07,
-      "status": "Active reported",
-      "waterType": "public",
-      "water": "Public water listed; pond",
-      "land": "Heavy trees; secluded; pond",
-      "access": "Gated entrance; legal access needs verification",
-      "restrictions": "No HOA; other restrictions unknown",
-      "flood": "Not independently checked",
-      "tax": "$4,035 (listing figure)",
-      "utilities": "Electricity/water listed; septic needed",
-      "strengths": [
-        "Privacy and mature tree cover",
-        "Public water listed",
-        "Reported substantial asking-price reductions"
+      "extraUrl": "https://www.landsearch.com/properties/thorndale-tx-76577/5587400",
+      "parcelIds": [
+        "R25043 (parent tract)"
       ],
-      "risks": [
-        "Confirm recorded legal access and road maintenance",
-        "Investigate cause of unusually large price drop",
-        "Confirm meter, easements, septic and floodplain"
+      "diligenceSources": [
+        "https://www.landsearch.com/properties/thorndale-tx-76577/5587400",
+        "https://www.redfin.com/TX/Thorndale/TBD-Cr-3061-76577/home/205706530"
       ],
-      "next": "Obtain title/access documents before scheduling a visit.",
-      "url": "https://www.zillow.com/homedetails/221-Fawn-Ridge-Rd-Cedar-Creek-TX-78612/126866223_zpid/",
-      "source": "Zillow / Unlock MLS 8022483",
-      "extraUrl": "https://www.trulia.com/home/221-fawn-ridge-rd-cedar-creek-tx-78612-126866223"
+      "pilotScore": 74,
+      "scoreBreakdown": {
+        "water": 4,
+        "land": 2.5,
+        "investment": 3,
+        "economics": 4,
+        "location": 2.5,
+        "ownership": 3.5,
+        "carrying": 3.5
+      },
+      "evidenceConfidence": "Preliminary: MLS/broker claims corroborated where possible; no complete official parcel, title, utility, route or well verification",
+      "asOf": "2026-12-06",
+      "track": "raw"
     },
     {
       "id": "mls-8108081",
       "rank": 4,
-      "score": 69,
+      "score": 65,
       "title": "Lot 1 Bluestem Lane",
       "city": "Lampasas",
       "county": "Burnet",
@@ -126,32 +185,52 @@
       "acres": 12.43,
       "status": "Active reported",
       "waterType": "well",
-      "water": "New drilled well reported",
+      "water": "Drilled well; pump, yield and potable water not verified",
       "land": "Hill Country acreage; trees reported",
       "access": "Private road; road maintenance agreement",
       "restrictions": "Light restrictions; no HOA per description; $300/yr road fee",
       "flood": "Not independently checked",
-      "tax": "Wildlife valuation reported; current amount needs verification",
+      "tax": "Wildlife valuation claimed; confirm eligibility and annual plan after purchase",
       "utilities": "Well; verify electric connection and septic",
       "strengths": [
-        "Largest acreage in the pilot",
-        "New well and potential homesite",
-        "Wildlife valuation reported"
+        "12.43 acres with reported trees and drilled well",
+        "Asking price fell from $228,000 to $189,000 on Highland Lakes MLS",
+        "Wildlife valuation and low road fee reported"
       ],
       "risks": [
-        "Review road agreement and deed restrictions",
-        "Obtain well yield and water quality",
-        "Confirm travel time and tax valuation"
+        "Drilled well does not prove productive equipped well; obtain report and test",
+        "Private road agreement and recorded restrictions; confirm maintenance, access and permitted buildings",
+        "Confirm wildlife valuation continuity, FEMA overlay and exact route"
       ],
-      "next": "Ask for road agreement, survey and well report.",
+      "next": "Request well completion report, installed equipment details, restrictions, survey, wildlife plan and road agreement.",
       "url": "https://www.redfin.com/TX/Lampasas/Lot-1-Bluestem-LN-76550/home/198838533",
       "source": "Redfin / Unlock MLS 8108081",
-      "extraUrl": "https://www.compass.com/homedetails/Lot-1-Bluestem-Ln-Lampasas-TX-76550/21EKEJ_pid/"
+      "extraUrl": "https://www.compass.com/homedetails/Lot-1-Bluestem-Ln-Lampasas-TX-76550/21EKEJ_pid/",
+      "parcelIds": [
+        "112752"
+      ],
+      "diligenceSources": [
+        "https://www.landsearch.com/properties/bluestem-ln-lampasas-tx-76550/5247886",
+        "https://crossingsrealestate.com/listing/hlmls/177878/Lampasas/Lot-1-Bluestem-Lane/"
+      ],
+      "pilotScore": 69,
+      "scoreBreakdown": {
+        "water": 3,
+        "land": 4,
+        "investment": 2.5,
+        "economics": 4,
+        "location": 2.5,
+        "ownership": 3,
+        "carrying": 4
+      },
+      "evidenceConfidence": "Preliminary: MLS/broker claims corroborated where possible; no complete official parcel, title, utility, route or well verification",
+      "asOf": "2026-12-06",
+      "track": "raw"
     },
     {
       "id": "mls-620504",
       "rank": 5,
-      "score": 69,
+      "score": 65,
       "title": "2099 FM 2313",
       "city": "Kempner",
       "county": "Verify parcel county",
@@ -160,12 +239,12 @@
       "acres": 10,
       "status": "Active reported",
       "waterType": "river",
-      "water": "Lampasas River crosses land; water available",
+      "water": "Lampasas River crosses property; public water advertised available, not confirmed connected",
       "land": "Two adjoining 5-acre tracts; wooded rear and level front",
       "access": "Gated entry; parking pad; river separates portions",
       "restrictions": "Verify restrictions on both tracts",
-      "flood": "River corridor; extent and safe build envelope unknown",
-      "tax": "Not verified",
+      "flood": "MLS mentions partial 500-year floodplain; full FEMA floodway/1%/0.2% overlay unverified",
+      "tax": "$1,322 (2026 LandSearch listing figure)",
       "utilities": "Water and electricity advertised available",
       "strengths": [
         "River frontage and mature trees",
@@ -173,19 +252,40 @@
         "Within target budget"
       ],
       "risks": [
-        "Floodplain and river crossing could materially reduce usable acreage",
-        "Confirm both tracts convey and legal access",
-        "Verify public water connection and year-round river flow"
+        "Two adjoining five-acre parcels; river divides them; verify legal and practical access on both sides and usable dry acres",
+        "MLS says partial 500-year floodplain; independent boundary overlay and flood history needed",
+        "Confirm Kempner jurisdiction, restrictions, water meter and septic placement; agricultural valuation not established"
       ],
-      "next": "Overlay both parcel boundaries with FEMA flood maps and check practical river access.",
+      "next": "Obtain surveys for parcels 19054 and 19055; overlay FEMA floodway and both flood zones; verify dry homesite and access before visit.",
       "url": "https://www.landsearch.com/properties/2099-fm-2313-kempner-tx-76539/5432093",
       "source": "LandSearch / CTXMLS 620504",
-      "extraUrl": "https://www.zillow.com/homedetails/2099-Fm-2313-Kempner-TX-76539/87404429_zpid/"
+      "extraUrl": "https://www.zillow.com/homedetails/2099-Fm-2313-Kempner-TX-76539/87404429_zpid/",
+      "parcelIds": [
+        "19054",
+        "19055"
+      ],
+      "diligenceSources": [
+        "https://www.landsearch.com/properties/2099-fm-2313-kempner-tx-76539/5432093",
+        "https://www.zillow.com/homedetails/2099-Fm-2313-Kempner-TX-76539/87404429_zpid/"
+      ],
+      "pilotScore": 69,
+      "scoreBreakdown": {
+        "water": 4,
+        "land": 3,
+        "investment": 3,
+        "economics": 4,
+        "location": 2.5,
+        "ownership": 2.5,
+        "carrying": 3
+      },
+      "evidenceConfidence": "Preliminary: MLS/broker claims corroborated where possible; no complete official parcel, title, utility, route or well verification",
+      "asOf": "2026-12-06",
+      "track": "raw"
     },
     {
       "id": "mls-6454122",
       "rank": 6,
-      "score": 66,
+      "score": 63,
       "title": "314 FM 2571",
       "city": "Smithville",
       "county": "Bastrop",
@@ -199,7 +299,7 @@
       "access": "Road frontage; vehicle access to river requires earthwork",
       "restrictions": "Not verified",
       "flood": "Front homesite advertised outside floodplain; verify remaining acreage",
-      "tax": "$118 (2026 listing figure; verify)",
+      "tax": "$117.74 (2026 listing); 10.10 acres out of 24.338-acre tract, verify tax allocation",
       "utilities": "Public water and electricity available; no sewer",
       "strengths": [
         "Colorado River frontage",
@@ -207,26 +307,153 @@
         "Potential elevated homesite; low reported taxes"
       ],
       "risks": [
-        "$89,000 above target budget",
-        "River access could require costly grading",
-        "Longer drive; verify route and flood-safe build area"
+        "Premium asking price; river bank access requires earthwork and no verified closed-sale comparisons",
+        "10.10 acres out of 24.338-acre tract; confirm exact survey, parcel and agricultural status",
+        "Confirm FEMA floodway and 1%/0.2% flood zones, bank stability, water connection and dry access"
       ],
-      "next": "Check drive time, bank geometry, buildable area and price flexibility.",
+      "next": "Obtain survey and elevation/bank profile; confirm feasible safe river access and written utility quote before valuing premium.",
       "url": "https://www.coldwellbankerhomes.com/tx/smithville/314-fm-2571/pid_71877719/",
       "source": "Coldwell Banker / Unlock MLS 6454122",
-      "extraUrl": "https://www.realtor.com/realestateandhomes-detail/314-FM-2571_Smithville_TX_78957_M96713-75513"
+      "extraUrl": "https://www.realtor.com/realestateandhomes-detail/314-FM-2571_Smithville_TX_78957_M96713-75513",
+      "parcelIds": [
+        "22238 (parent/tract identity to verify)"
+      ],
+      "diligenceSources": [
+        "https://www.coldwellbankerhomes.com/tx/smithville/314-fm-2571/pid_71877719/",
+        "https://www.realtor.com/realestateandhomes-detail/314-FM-2571_Smithville_TX_78957_M96713-75513"
+      ],
+      "pilotScore": 66,
+      "scoreBreakdown": {
+        "water": 4,
+        "land": 4,
+        "investment": 3,
+        "economics": 2,
+        "location": 2.5,
+        "ownership": 2.5,
+        "carrying": 3.5
+      },
+      "evidenceConfidence": "Preliminary: MLS/broker claims corroborated where possible; no complete official parcel, title, utility, route or well verification",
+      "asOf": "2026-12-06",
+      "track": "premium raw"
+    },
+    {
+      "id": "mls-602459",
+      "title": "County Road 4700 · Lot 6",
+      "city": "Kempner",
+      "county": "Lampasas",
+      "zip": "76539",
+      "price": 180000,
+      "acres": 10.1,
+      "status": "Active reported",
+      "waterType": "public",
+      "water": "Kempner WSC co-op water advertised available; no installed meter confirmed",
+      "land": "Heavily wooded 10.1-acre lot",
+      "access": "County road area; specific frontage and access unverified",
+      "restrictions": "Not verified",
+      "flood": "Not independently checked",
+      "tax": "$262 (2025 listing; parent tract allocation unknown)",
+      "utilities": "Water available claimed; septic needed; power quote needed",
+      "strengths": [
+        "Low asking price and wooded setting",
+        "Co-op water potentially available",
+        "Outside city limits per listing"
+      ],
+      "risks": [
+        "Listing references 157.457-acre parent legal description; confirm exact lot survey and recorded split",
+        "Confirm water meter capacity and cost; well feasibility unknown",
+        "Verify restrictions, tree clearing, FEMA flood and electric access"
+      ],
+      "next": "Request Lot 6 survey, deed restrictions and written Kempner WSC availability/cost.",
+      "url": "https://www.landsearch.com/properties/county-road-4700-kempner-tx-76539/5018547",
+      "source": "LandSearch / CTXMLS 602459",
+      "extraUrl": "https://www.zillow.com/homedetails/County-Road-4700-Kempner-TX-76539/460064780_zpid/",
+      "parcelIds": [
+        "177202 (parent listing ID)"
+      ],
+      "track": "raw",
+      "scoreBreakdown": {
+        "water": 3,
+        "land": 3.5,
+        "investment": 2.5,
+        "economics": 4,
+        "location": 2.5,
+        "ownership": 2.5,
+        "carrying": 3
+      },
+      "score": 61,
+      "evidenceConfidence": "Preliminary: MLS/broker claims corroborated where possible; no complete official parcel, title, utility, route or well verification",
+      "asOf": "2026-12-06",
+      "diligenceSources": [
+        "https://www.landsearch.com/properties/county-road-4700-kempner-tx-76539/5018547",
+        "https://www.zillow.com/homedetails/County-Road-4700-Kempner-TX-76539/460064780_zpid/"
+      ],
+      "rank": 7
+    },
+    {
+      "id": "mls-8022483",
+      "rank": 8,
+      "score": 60,
+      "title": "221 Fawn Ridge Road",
+      "city": "Cedar Creek",
+      "county": "Bastrop",
+      "zip": "78612",
+      "price": 200000,
+      "acres": 10.07,
+      "status": "Active reported",
+      "waterType": "public",
+      "water": "Public water available per MLS; pond; no confirmed installed meter",
+      "land": "Heavy trees; secluded; pond",
+      "access": "Gated entrance; legal access needs verification",
+      "restrictions": "Advertised unrestricted; verify recorded title and easements",
+      "flood": "Not independently checked",
+      "tax": "$4,035 (listing figure)",
+      "utilities": "Electricity/water listed; septic needed",
+      "strengths": [
+        "Privacy and mature tree cover",
+        "Public water listed",
+        "Reported substantial asking-price reductions"
+      ],
+      "risks": [
+        "Asking price fell from $375k to $299k to $200k; investigate whether access, easements, utility or buildability issues explain reduction",
+        "Confirm legal access, private road obligations and meter availability",
+        "MLS reports $4,035 taxes; verify CAD and any agricultural valuation; no FEMA parcel overlay yet"
+      ],
+      "next": "Ask for title commitment, survey, road/access easements and written water availability before visit.",
+      "url": "https://www.zillow.com/homedetails/221-Fawn-Ridge-Rd-Cedar-Creek-TX-78612/126866223_zpid/",
+      "source": "Zillow / Unlock MLS 8022483",
+      "extraUrl": "https://www.trulia.com/home/221-fawn-ridge-rd-cedar-creek-tx-78612-126866223",
+      "parcelIds": [
+        "8731891"
+      ],
+      "diligenceSources": [
+        "https://www.zillow.com/homedetails/221-Fawn-Ridge-Rd-Cedar-Creek-TX-78612/126866223_zpid/",
+        "https://www.realtor.com/realestateandhomes-detail/221-Fawn-Ridge-Rd_Cedar-Creek_TX_78612_M74511-17505"
+      ],
+      "pilotScore": 70,
+      "scoreBreakdown": {
+        "water": 3,
+        "land": 3.5,
+        "investment": 2.5,
+        "economics": 4,
+        "location": 2.5,
+        "ownership": 2.5,
+        "carrying": 2
+      },
+      "evidenceConfidence": "Preliminary: MLS/broker claims corroborated where possible; no complete official parcel, title, utility, route or well verification",
+      "asOf": "2026-12-06",
+      "track": "raw"
     },
     {
       "id": "mls-8081558",
-      "rank": 7,
-      "score": 64,
+      "rank": 9,
+      "score": 60,
       "title": "12291 FM 2657 · Shady Oaks",
       "city": "Kempner",
-      "county": "Burnet (broker; verify parcel)",
+      "county": "Burnet",
       "zip": "76539",
       "price": 285000,
       "acres": 10,
-      "status": "Pending / conflicting",
+      "status": "Pending (MLS Oct 29)",
       "waterType": "public",
       "water": "Kempner public water meter; seasonal creek",
       "land": "Mature trees, native grass, equipment barn",
@@ -245,10 +472,245 @@
         "$35,000 above target budget",
         "Potential substantial floodplain; verify usable acreage"
       ],
-      "next": "Confirm availability before further diligence; verify FEMA overlay and septic condition.",
+      "next": "Monitor for return to active; do not spend more diligence effort while pending.",
       "url": "https://www.txranchbrokers.com/property/shady-oaks",
       "source": "Texas Ranch Brokers / Unlock MLS 8081558",
-      "extraUrl": "https://www.zillow.com/homedetails/12291-Fm-2657-Kempner-TX-76539/125061594_zpid/"
+      "extraUrl": "https://www.zillow.com/homedetails/12291-Fm-2657-Kempner-TX-76539/125061594_zpid/",
+      "parcelIds": [
+        "36504"
+      ],
+      "diligenceSources": [
+        "https://www.zillow.com/homedetails/12291-Fm-2657-Kempner-TX-76539/125061594_zpid/",
+        "https://www.compass.com/homedetails/12291-Farm-To-Market-Road-2657-Kempner-TX-76539/1G5WUQ_pid/"
+      ],
+      "pilotScore": 64,
+      "scoreBreakdown": {
+        "water": 3.5,
+        "land": 3,
+        "investment": 2.5,
+        "economics": 3,
+        "location": 2.5,
+        "ownership": 3,
+        "carrying": 3
+      },
+      "evidenceConfidence": "Preliminary: MLS/broker claims corroborated where possible; no complete official parcel, title, utility, route or well verification",
+      "asOf": "2026-12-06",
+      "track": "improved infrastructure"
+    },
+    {
+      "id": "mls-606340",
+      "title": "770 Private Road 3447",
+      "city": "Kempner",
+      "county": "Verify parcel county",
+      "zip": "76539",
+      "price": 295000,
+      "acres": 10.5,
+      "status": "Relisted Sep 28; active reported",
+      "waterType": "public",
+      "water": "Public water reported",
+      "land": "Single-wide manufactured home; workshop reported",
+      "access": "Private road; verify legal access",
+      "restrictions": "$400 annual HOA reported; review restrictions",
+      "flood": "Not independently checked",
+      "tax": "Not independently checked",
+      "utilities": "Public water, electricity, septic reported",
+      "strengths": [
+        "Existing living space and utility infrastructure",
+        "Under improved property ceiling",
+        "Relisted following contingent status"
+      ],
+      "risks": [
+        "Inspect older manufactured home and workshop; determine usable value",
+        "Ask why prior contingent sale fell through",
+        "HOA and road agreement may limit future structures"
+      ],
+      "next": "Obtain title/HOA rules, home inspection, septic records and seller disclosure.",
+      "url": "https://www.redfin.com/TX/Kempner/770-Private-Road-3447-76539/home/136496449",
+      "source": "Redfin / CTXMLS 606340",
+      "extraUrl": "https://www.landsearch.com/properties/770-private-rd-3447-kempner-tx-76539/5101170",
+      "track": "improved",
+      "scoreBreakdown": {
+        "water": 4,
+        "land": 2.5,
+        "investment": 2.5,
+        "economics": 3.5,
+        "location": 2.5,
+        "ownership": 2.5,
+        "carrying": 2.5
+      },
+      "score": 60,
+      "evidenceConfidence": "Preliminary: MLS/broker claims corroborated where possible; no complete official parcel, title, utility, route or well verification",
+      "asOf": "2026-12-06",
+      "diligenceSources": [
+        "https://www.redfin.com/TX/Kempner/770-Private-Road-3447-76539/home/136496449",
+        "https://www.landsearch.com/properties/770-private-rd-3447-kempner-tx-76539/5101170"
+      ],
+      "rank": 10
+    },
+    {
+      "id": "mls-4490815",
+      "title": "240 Cummings Road",
+      "city": "Thorndale",
+      "county": "Milam",
+      "zip": "76577",
+      "price": 255000,
+      "acres": 14.072,
+      "status": "Active reported",
+      "waterType": "public",
+      "water": "Water meter in use per listing",
+      "land": "Fully fenced; vegetation and usable acreage unverified",
+      "access": "Private maintained road per MLS; verify easement",
+      "restrictions": "Advertised unrestricted; verify title",
+      "flood": "Not independently checked",
+      "tax": "$5,161 (2025 listing); confirm appraisal classification",
+      "utilities": "Electricity available at road; septic unknown",
+      "strengths": [
+        "14.07 acres, existing water meter and fencing",
+        "Advertised unrestricted",
+        "Reduced from $270,000"
+      ],
+      "risks": [
+        "Taxes reported materially higher than competing Thorndale tract",
+        "Private road access and maintenance documentation",
+        "Confirm actual topography, tree cover, water provider and well potential"
+      ],
+      "next": "Compare with CR 3061; obtain CAD record R72086, survey, meter and access documentation.",
+      "url": "https://www.landsearch.com/properties/240-cummings-rd-thorndale-tx-76577/5364720",
+      "source": "LandSearch / Unlock MLS 4490815",
+      "extraUrl": "https://www.landsearch.com/properties/thorndale-tx-76577/5587400",
+      "parcelIds": [
+        "R72086"
+      ],
+      "track": "premium raw",
+      "scoreBreakdown": {
+        "water": 4,
+        "land": 2.5,
+        "investment": 2.5,
+        "economics": 3,
+        "location": 2.5,
+        "ownership": 3,
+        "carrying": 2
+      },
+      "score": 59,
+      "evidenceConfidence": "Preliminary: MLS/broker claims corroborated where possible; no complete official parcel, title, utility, route or well verification",
+      "asOf": "2026-12-06",
+      "diligenceSources": [
+        "https://www.landsearch.com/properties/240-cummings-rd-thorndale-tx-76577/5364720",
+        "https://www.landsearch.com/properties/thorndale-tx-76577/5587400"
+      ],
+      "rank": 11
+    },
+    {
+      "id": "mls-179563",
+      "title": "119 County Road 107",
+      "city": "Lampasas",
+      "county": "Burnet",
+      "zip": "76550",
+      "price": 229500,
+      "acres": 13.54,
+      "status": "Accepting backups / conflicting",
+      "waterType": "other",
+      "water": "Rainwater collection for cabin; no confirmed well/public service",
+      "land": "456 sq ft 2021 bunkhouse cabin, oak trees and views",
+      "access": "Private development road; confirm recorded access",
+      "restrictions": "Light restrictions, road maintenance agreement; barndominiums advertised allowed",
+      "flood": "Not independently checked",
+      "tax": "Agricultural valuation claimed; verify",
+      "utilities": "Electricity in place; rainwater; wastewater system unverified",
+      "strengths": [
+        "Existing basic cabin at relatively low purchase price",
+        "13.54 acres and electricity",
+        "Same parent survey/development as Bluestem Lot 1"
+      ],
+      "risks": [
+        "Zillow accepting backups despite LandSearch active; verify status",
+        "Rainwater-only supply not equivalent to proven well or public water",
+        "Confirm permitted wastewater and year-round habitability, road and restrictions"
+      ],
+      "next": "Watch status; if active, obtain well feasibility, permits, rainwater storage details and road agreement.",
+      "url": "https://www.landsearch.com/properties/119-county-road-107-lampasas-tx-76550/5602186",
+      "source": "LandSearch / HLAR 179563",
+      "extraUrl": "https://www.zillow.com/homedetails/119-County-Road-107-N-Lampasas-TX-76550/2081135611_zpid/",
+      "parcelIds": [
+        "011275 (listing; verify)"
+      ],
+      "track": "improved",
+      "scoreBreakdown": {
+        "water": 1.5,
+        "land": 4,
+        "investment": 2.5,
+        "economics": 4,
+        "location": 2.5,
+        "ownership": 3,
+        "carrying": 3.5
+      },
+      "score": 58,
+      "evidenceConfidence": "Preliminary: MLS/broker claims corroborated where possible; no complete official parcel, title, utility, route or well verification",
+      "asOf": "2026-12-06",
+      "diligenceSources": [
+        "https://www.landsearch.com/properties/119-county-road-107-lampasas-tx-76550/5602186",
+        "https://www.zillow.com/homedetails/119-County-Road-107-N-Lampasas-TX-76550/2081135611_zpid/"
+      ],
+      "rank": 12
+    },
+    {
+      "id": "mls-582687",
+      "title": "County Road 4390 · Tract 5",
+      "city": "Kempner",
+      "county": "Lampasas",
+      "zip": "76539",
+      "price": 170160,
+      "acres": 10.01,
+      "status": "Active reported; confirm stale listing",
+      "waterType": "well",
+      "water": "Old drilled well; unevaluated; claimed static level 130 ft",
+      "land": "Wooded, mature trees",
+      "access": "County road vicinity; verify tract frontage",
+      "restrictions": "No seller restrictions advertised; title not checked",
+      "flood": "MLS zoning field says FEMA; exact flood hazard unknown",
+      "tax": "Agricultural valuation claimed; confirm",
+      "utilities": "Septic needed; power unknown",
+      "strengths": [
+        "Low ask and wooded land",
+        "Existing well bore may have value",
+        "No seller restrictions reported"
+      ],
+      "risks": [
+        "Old well not evaluated; static water level does not establish yield",
+        "Flood designation unclear; obtain precise parcel boundaries",
+        "Confirm active status, restrictions and utility costs"
+      ],
+      "next": "Request well test and driller report, survey, FEMA overlay and CAD record.",
+      "url": "https://www.landsearch.com/properties/county-road-4390-kempner-tx-76539/4537562",
+      "source": "LandSearch / CTXMLS 582687",
+      "extraUrl": "https://www.landsearch.com/properties/county-road-4390-kempner-tx-76539/4537562",
+      "track": "raw",
+      "scoreBreakdown": {
+        "water": 2,
+        "land": 3.5,
+        "investment": 2.5,
+        "economics": 4,
+        "location": 2.5,
+        "ownership": 2.5,
+        "carrying": 3
+      },
+      "score": 57,
+      "evidenceConfidence": "Preliminary: MLS/broker claims corroborated where possible; no complete official parcel, title, utility, route or well verification",
+      "asOf": "2026-12-06",
+      "diligenceSources": [
+        "https://www.landsearch.com/properties/county-road-4390-kempner-tx-76539/4537562",
+        "https://www.landsearch.com/properties/county-road-4390-kempner-tx-76539/4537562"
+      ],
+      "rank": 13
     }
-  ]
+  ],
+  "scoreWeights": {
+    "water": 22,
+    "land": 18,
+    "investment": 15,
+    "economics": 15,
+    "location": 12,
+    "ownership": 12,
+    "carrying": 6
+  }
 }
