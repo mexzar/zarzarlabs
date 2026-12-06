@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "runId": "2026-12-06-v2",
+  "runId": "2026-12-06-v3-east",
   "asOf": "2026-12-06",
   "scoreMethod": "V3.4 recreational acquisition fit (0–5 per category, weighted to 100). Natural beauty and usable terrain are separate dimensions. Readiness measures functional buildings, connected utilities and accommodation capacity; internal recreational access is a separate 10% dimension covering documented trails, usable clearings, internal circulation and practical river access. Terrain measures physical and mapped flood constraints, not trail availability. A gate alone does not establish recreational readiness; economics measures price and remaining development burden, not a guaranteed appraisal. Unknown evidence receives neutral treatment, and confirmed scenic mismatch or pending/backup status is flagged separately. Location uses OSRM Cedar Park city-reference routes: <=45 min 5, <=60 4, <=75 3.5, <=90 2.5, >90 1, unknown 2.5. Older V2 scores retained. Other ratings are documented qualitative screening judgments, not mechanically derived from canopy or appraisal values. No flood safety inferred from unmapped areas; no parcel metrics from parent tracts. Personal ratings/notes remain separate. Negotiability remains 10% of the overall score; current asking-price economics remain independent. N1: 35% observed listing span, 30% documented asking-price reduction, 15% relisting/contract history, 10% documented seller flexibility, 10% comparable market evidence. Unknowns score 2.5/5; evidence coverage is weight of established inputs, not a probability. Historical listing span includes possible gaps. Pending/stale status overrides action priority. No implied discount. Geographic corridor alignment is a separate 7% component, independent of the 7% drive-time score: prioritize east/northeast US-79/Taylor and US-290 corridors, then east TX-71/Bastrop; retain exceptional western candidates. Corridor is a preference heuristic, not predicted appreciation, exact highway proximity, or verified industrial influence. Other weights adjusted to total 100. Assess total site preparation and utility costs against actual asking price without double-counting readiness or assuming a negotiated discount. Unknown internal access is neutral (2.5/5); score lower only where credible screening indicates substantial work, and distinguish subjective judgments from independent evidence. No permanent structure is required for a high recreational access score.",
   "criteria": [
@@ -18,8 +18,492 @@
   ],
   "candidates": [
     {
-      "id": "mls-6454122",
+      "id": "mls-1981953",
+      "title": "492 S Old Potato Road",
+      "city": "Paige",
+      "county": "Bastrop",
+      "zip": "78659",
+      "price": 283000,
+      "acres": 10.989,
+      "track": "premium raw",
+      "waterType": "public",
+      "water": "Water meter at road advertised; Bluebonnet power reportedly on site",
+      "land": "Mature hardwoods and pines; riding trails reported",
+      "access": "Public road frontage; third-party mapped frontage 695 ft",
+      "restrictions": "Advertised unrestricted; no HOA; verify title",
+      "flood": "Texas Parcels reports 2.52 ac (22.9%) FEMA Zone A; independent pipeline overlay pending",
+      "tax": "$4,342.82 (2026 MLS)",
+      "utilities": "Water meter at road and power on site advertised; septic needed",
+      "parcelIds": [
+        "94607"
+      ],
+      "strengths": [
+        "Established riding trails reported",
+        "Water meter and power infrastructure advertised",
+        "Tree cover and privacy; access to Bastrop"
+      ],
+      "risks": [
+        "Approximately 23% Zone A per third-party parcel analysis; validate dry usable area and actual trail routes",
+        "Prior contingencies followed by relisting; ask reason",
+        "Verify meter service, electricity status, no restrictions and current taxes"
+      ],
+      "next": "Obtain survey, utility account confirmation, independent FEMA overlay and trail inspection; determine reason for prior contingencies.",
       "rank": 1,
+      "score": 73,
+      "status": "Active reported",
+      "url": "https://www.redfin.com/TX/Paige/492-S-Old-Potato-Rd-78659/home/113952277",
+      "source": "Unlock MLS 1981953",
+      "extraUrl": "https://www.coldwellbankerhomes.com/tx/paige/492-s-old-potato-rd/pid_72495085/",
+      "diligenceSources": [
+        "https://www.redfin.com/TX/Paige/492-S-Old-Potato-Rd-78659/home/113952277",
+        "https://www.coldwellbankerhomes.com/tx/paige/492-s-old-potato-rd/pid_72495085/",
+        "https://www.texasparcels.com/land/tx/bastrop-county/paige-city/10-99-acres-in-bastrop-309757"
+      ],
+      "asOf": "2026-12-06",
+      "scoreRevision": "V3.4",
+      "screeningStatus": "Eligible",
+      "evidenceConfidence": "Preliminary listing / corroborating source screening; exact route, title, parcel-wide GIS and site conditions require independent verification.",
+      "geo": {
+        "lat": 30.1527,
+        "lng": -97.1596,
+        "source": "Texas Parcels · parcel 94607",
+        "url": "https://www.texasparcels.com/land/tx/bastrop-county/paige-city/10-99-acres-in-bastrop-309757",
+        "note": "Approximate listing or parcel map point; verify exact gate and offered boundaries."
+      },
+      "listing": {
+        "description": "Private wooded 10.989-acre tract with mature pines and hardwoods, public water meter at the road and on-site Bluebonnet electricity advertised. MLS lists equestrian riding trails and no HOA. Third-party parcel screening reports 53% tree cover using 2022 NAIP-derived data, 310 ft of mapped creek, 45 ft elevation relief and 22.9% Zone A. Creek permanence and current trail condition are not established.",
+        "sections": [
+          [
+            "Listing and location",
+            {
+              "MLS": "Unlock MLS 1981953",
+              "Status": "Active reported; verify before visit",
+              "County": "Bastrop",
+              "Asking price": "$283,000"
+            }
+          ],
+          [
+            "Land and access",
+            {
+              "Acreage": "10.989 acres",
+              "Land": "Mature hardwoods and pines; riding trails reported",
+              "Access": "Public road frontage; third-party mapped frontage 695 ft",
+              "Flood exposure": "Texas Parcels reports 2.52 ac (22.9%) FEMA Zone A; independent pipeline overlay pending"
+            }
+          ],
+          [
+            "Utilities and improvements",
+            {
+              "Water": "Water meter at road advertised; Bluebonnet power reportedly on site",
+              "Utilities": "Water meter at road and power on site advertised; septic needed"
+            }
+          ],
+          [
+            "Financial, legal and documents",
+            {
+              "Tax": "$4,342.82 (2026 MLS)",
+              "Restrictions": "Advertised unrestricted; no HOA; verify title",
+              "Parcel ID": "94607"
+            }
+          ]
+        ],
+        "history": [
+          [
+            "Jul 14, 2025",
+            "Listed",
+            "$300,000"
+          ],
+          [
+            "Sep 7, 2025",
+            "Price reduced",
+            "$290,000"
+          ],
+          [
+            "Dec 31, 2025",
+            "Listing removed",
+            "—"
+          ],
+          [
+            "Mar 29, 2026",
+            "Contingent",
+            "—"
+          ],
+          [
+            "Jun 24, 2026",
+            "Contingent",
+            "—"
+          ],
+          [
+            "Jul 13, 2026",
+            "Relisted",
+            "$290,000"
+          ],
+          [
+            "Aug 24, 2026",
+            "Price reduced",
+            "$288,000"
+          ],
+          [
+            "Nov 5, 2026",
+            "Price reduced",
+            "$283,000"
+          ]
+        ],
+        "sourceLinks": [
+          [
+            "Primary listing",
+            "https://www.redfin.com/TX/Paige/492-S-Old-Potato-Rd-78659/home/113952277"
+          ],
+          [
+            "Cross-check",
+            "https://www.coldwellbankerhomes.com/tx/paige/492-s-old-potato-rd/pid_72495085/"
+          ],
+          [
+            "Additional evidence 3",
+            "https://www.texasparcels.com/land/tx/bastrop-county/paige-city/10-99-acres-in-bastrop-309757"
+          ]
+        ],
+        "reviewedOn": "2026-12-06"
+      },
+      "recreation": {
+        "rating": 4,
+        "internalAccess": "Riding trails listed; inspect network, widths and access in wet weather.",
+        "waterAccess": "310 ft creek mapped by third party; flow and access not verified.",
+        "sitePreparation": "Septic, site development and internal trail maintenance; water meter and electricity may reduce costs.",
+        "roadAndTown": "Public road access, near Bastrop and Elgin; route to Cedar Park not yet established.",
+        "evidence": "Listing and Texas Parcels third-party parcel analysis; no site inspection.",
+        "asOf": "2026-12-06",
+        "note": "Qualitative screening, not a survey or inspection. Verify actual paths, permissions and safe access; no assumed development cost or discount."
+      },
+      "scoreRationale": "Potential raw-land alternative with trails, water and power already advertised; partial floodplain and repeat contract history warrant diligence.",
+      "negotiation": {
+        "method": "N1",
+        "asOf": "2026-12-06",
+        "rating": 4.1,
+        "band": "High",
+        "evidenceCoveragePct": 80,
+        "firstObservedListing": "2025-07-14",
+        "latestObservedListingEntry": "2026-07-13",
+        "observedMarketingSpanDays": 510,
+        "daysSinceLatestObservedEntry": 146,
+        "firstObservedAsk": 300000,
+        "currentAsk": 283000,
+        "historicalReductionPct": 5.7,
+        "explicitPriceCutCount": 3,
+        "latestPriceCutDate": "2026-11-05",
+        "daysSinceLatestCut": 31,
+        "relisted": true,
+        "priorContractThenRelisted": true,
+        "signals": [
+          {
+            "key": "marketAge",
+            "label": "Observed marketing span",
+            "weight": 35,
+            "rating": 5,
+            "detail": "510 days since first observed listing (2025-07-14); not continuous active DOM."
+          },
+          {
+            "key": "priceReductions",
+            "label": "Price reductions",
+            "weight": 30,
+            "rating": 3.5,
+            "detail": "5.7% below first observed ask of $300,000; 3 explicitly recorded price cut(s)."
+          },
+          {
+            "key": "relisting",
+            "label": "Relisting / contract history",
+            "weight": 15,
+            "rating": 5,
+            "detail": "Prior contract/contingency followed by documented return to market; cause unknown."
+          },
+          {
+            "key": "sellerFlexibility",
+            "label": "Seller flexibility",
+            "weight": 10,
+            "rating": null,
+            "detail": "No explicit seller signal documented."
+          },
+          {
+            "key": "localMarket",
+            "label": "Comparable market evidence",
+            "weight": 10,
+            "rating": null,
+            "detail": "No matched closed-sale/list-to-sale or segment-specific DOM evidence established."
+          }
+        ],
+        "flags": [
+          "Ask why prior contract ended; do not infer seller distress or inspection failure.",
+          "Relisting may reset portal DOM; observed span includes possible off-market gaps."
+        ],
+        "sourceLinks": [
+          [
+            "Primary listing",
+            "https://www.redfin.com/TX/Paige/492-S-Old-Potato-Rd-78659/home/113952277"
+          ],
+          [
+            "Cross-check",
+            "https://www.coldwellbankerhomes.com/tx/paige/492-s-old-potato-rd/pid_72495085/"
+          ],
+          [
+            "Additional evidence 3",
+            "https://www.texasparcels.com/land/tx/bastrop-county/paige-city/10-99-acres-in-bastrop-309757"
+          ]
+        ],
+        "note": "Heuristic leverage score, not probability of accepting an offer or an estimate of fair value. Listing snapshots may omit events; elapsed span is not MLS cumulative active days. Unknown signals are neutral. No assumed discount is included in economics."
+      },
+      "corridor": {
+        "rating": 5,
+        "band": "East / northeast priority",
+        "detail": "Community in the US-79/Taylor or eastbound US-290 search corridor; exact route and proximity to industrial development require independent verification."
+      },
+      "scoreBreakdown": {
+        "water": 4,
+        "beauty": 4.5,
+        "usable": 2.5,
+        "readiness": 2.5,
+        "recreation": 4,
+        "economics": 3,
+        "investment": 2.5,
+        "location": 2.5,
+        "ownership": 3.5,
+        "carrying": 2.5,
+        "negotiability": 4.1,
+        "corridor": 5
+      }
+    },
+    {
+      "id": "mls-1148245",
+      "title": "667 Paint Creek South Road",
+      "city": "Paige",
+      "county": "Bastrop",
+      "zip": "78659",
+      "price": 289500,
+      "acres": 11.43,
+      "track": "improved infrastructure",
+      "waterType": "public",
+      "water": "Lee County water service installed per listing",
+      "land": "Wooded acreage with gravel drive, cleared trails and three insulated portable buildings",
+      "access": "Public-maintained road; driveway established",
+      "restrictions": "Not established; verify title and allowed uses",
+      "flood": "Parcel-wide FEMA exposure not yet independently established",
+      "tax": "$1,192 (2026 MLS)",
+      "utilities": "Water and Bluebonnet electricity connected; no bathroom or septic; outdoor shower reported",
+      "parcelIds": [
+        "129671"
+      ],
+      "strengths": [
+        "Existing paths, gravel driveway and functional utilities",
+        "Portable buildings provide immediate shelter/storage",
+        "Wildlife valuation advertised"
+      ],
+      "risks": [
+        "No bathroom or septic; not a habitable turnkey home",
+        "Conflicting asking prices across MLS feeds",
+        "Verify tract-wide flood/terrain, building permissions, trail condition and wildlife valuation"
+      ],
+      "next": "Confirm current ask, water/septic and RV/cabin permissions; inspect trails and structures; verify wildfire exposure and annual valuation requirements.",
+      "rank": 2,
+      "score": 71,
+      "status": "Active reported",
+      "url": "https://www.coldwellbankerhomes.com/tx/paige/667-paint-creek-south-rd/pid_74307115/",
+      "source": "Unlock MLS 1148245 / HAR 35168852",
+      "extraUrl": "https://www.land.com/property/667-paint-creek-south-road-paige-texas-78659/29136909/",
+      "diligenceSources": [
+        "https://www.coldwellbankerhomes.com/tx/paige/667-paint-creek-south-rd/pid_74307115/",
+        "https://www.land.com/property/667-paint-creek-south-road-paige-texas-78659/29136909/",
+        "https://www.realtor.com/realestateandhomes-detail/667-Paint-Creek-South-Rd_Paige_TX_78659_M95640-96165",
+        "https://www.curbscout.com/tx/paige/667-paint-creek-south-rd-78659-mls-1148245"
+      ],
+      "asOf": "2026-12-06",
+      "scoreRevision": "V3.4",
+      "screeningStatus": "Eligible",
+      "evidenceConfidence": "Preliminary listing / corroborating source screening; exact route, title, parcel-wide GIS and site conditions require independent verification.",
+      "geo": {
+        "lat": 30.25337,
+        "lng": -97.15733,
+        "source": "Zillow listing pin",
+        "url": "https://www.zillow.com/homedetails/667-Paint-Creek-South-Rd-Paige-TX-78659/214473583_zpid/",
+        "note": "Approximate listing or parcel map point; verify exact gate and offered boundaries."
+      },
+      "listing": {
+        "description": "Established wooded retreat with gravel entry and cleared paths. Listing describes approximately 216 sq ft main living area, a 192 sq ft craft shop and 128 sq ft workshop with kennel, all insulated with window AC. Electricity and water are reported connected, plus an outdoor shower. No bathroom or septic system; wildlife valuation is advertised. The $289,500 HAR feed differs from other portal asking prices ($295,000 and $298,500); reconfirm.",
+        "sections": [
+          [
+            "Listing and location",
+            {
+              "MLS": "Unlock MLS 1148245 / HAR 35168852",
+              "Status": "Active reported; verify before visit",
+              "County": "Bastrop",
+              "Asking price": "$289,500"
+            }
+          ],
+          [
+            "Land and access",
+            {
+              "Acreage": "11.43 acres",
+              "Land": "Wooded acreage with gravel drive, cleared trails and three insulated portable buildings",
+              "Access": "Public-maintained road; driveway established",
+              "Flood exposure": "Parcel-wide FEMA exposure not yet independently established"
+            }
+          ],
+          [
+            "Utilities and improvements",
+            {
+              "Water": "Lee County water service installed per listing",
+              "Utilities": "Water and Bluebonnet electricity connected; no bathroom or septic; outdoor shower reported"
+            }
+          ],
+          [
+            "Financial, legal and documents",
+            {
+              "Tax": "$1,192 (2026 MLS)",
+              "Restrictions": "Not established; verify title and allowed uses",
+              "Parcel ID": "129671"
+            }
+          ]
+        ],
+        "history": [
+          [
+            "Sep 1, 2026",
+            "Listed",
+            "$295,000"
+          ],
+          [
+            "Oct 17, 2026",
+            "Price reduced (HAR feed; other feed conflicts)",
+            "$289,500"
+          ]
+        ],
+        "sourceLinks": [
+          [
+            "Primary listing",
+            "https://www.coldwellbankerhomes.com/tx/paige/667-paint-creek-south-rd/pid_74307115/"
+          ],
+          [
+            "Cross-check",
+            "https://www.land.com/property/667-paint-creek-south-road-paige-texas-78659/29136909/"
+          ],
+          [
+            "Additional evidence 3",
+            "https://www.realtor.com/realestateandhomes-detail/667-Paint-Creek-South-Rd_Paige_TX_78659_M95640-96165"
+          ],
+          [
+            "Additional evidence 4",
+            "https://www.curbscout.com/tx/paige/667-paint-creek-south-rd-78659-mls-1148245"
+          ]
+        ],
+        "reviewedOn": "2026-12-06"
+      },
+      "recreation": {
+        "rating": 4.5,
+        "internalAccess": "Existing cleared paths and trails, gravel driveway reported.",
+        "waterAccess": "No recreational surface water documented.",
+        "sitePreparation": "Septic and bathroom needed; buildings are small and not full living accommodation.",
+        "roadAndTown": "Public road; route and safe highway turn need verification.",
+        "evidence": "Multiple broker feeds; trail condition and utilities not inspected.",
+        "asOf": "2026-12-06",
+        "note": "Qualitative screening, not a survey or inspection. Verify actual paths, permissions and safe access; no assumed development cost or discount."
+      },
+      "scoreRationale": "An infrastructure-ready recreation tract rather than a house; especially interesting for immediate use with less initial trail work.",
+      "negotiation": {
+        "method": "N1",
+        "asOf": "2026-12-06",
+        "rating": 2.5,
+        "band": "Limited",
+        "evidenceCoveragePct": 65,
+        "firstObservedListing": "2026-09-01",
+        "latestObservedListingEntry": "2026-09-01",
+        "observedMarketingSpanDays": 96,
+        "daysSinceLatestObservedEntry": 96,
+        "firstObservedAsk": 295000,
+        "currentAsk": 289500,
+        "historicalReductionPct": 1.9,
+        "explicitPriceCutCount": 1,
+        "latestPriceCutDate": "2026-10-17",
+        "daysSinceLatestCut": 50,
+        "relisted": false,
+        "priorContractThenRelisted": false,
+        "signals": [
+          {
+            "key": "marketAge",
+            "label": "Observed marketing span",
+            "weight": 35,
+            "rating": 3,
+            "detail": "96 days since first observed listing (2026-09-01); not continuous active DOM."
+          },
+          {
+            "key": "priceReductions",
+            "label": "Price reductions",
+            "weight": 30,
+            "rating": 2,
+            "detail": "1.9% below first observed ask of $295,000; 1 explicitly recorded price cut(s)."
+          },
+          {
+            "key": "relisting",
+            "label": "Relisting / contract history",
+            "weight": 15,
+            "rating": null,
+            "detail": "No qualifying relisting signal established in snapshot."
+          },
+          {
+            "key": "sellerFlexibility",
+            "label": "Seller flexibility",
+            "weight": 10,
+            "rating": null,
+            "detail": "No explicit seller signal documented."
+          },
+          {
+            "key": "localMarket",
+            "label": "Comparable market evidence",
+            "weight": 10,
+            "rating": null,
+            "detail": "No matched closed-sale/list-to-sale or segment-specific DOM evidence established."
+          }
+        ],
+        "flags": [],
+        "sourceLinks": [
+          [
+            "Primary listing",
+            "https://www.coldwellbankerhomes.com/tx/paige/667-paint-creek-south-rd/pid_74307115/"
+          ],
+          [
+            "Cross-check",
+            "https://www.land.com/property/667-paint-creek-south-road-paige-texas-78659/29136909/"
+          ],
+          [
+            "Additional evidence 3",
+            "https://www.realtor.com/realestateandhomes-detail/667-Paint-Creek-South-Rd_Paige_TX_78659_M95640-96165"
+          ],
+          [
+            "Additional evidence 4",
+            "https://www.curbscout.com/tx/paige/667-paint-creek-south-rd-78659-mls-1148245"
+          ]
+        ],
+        "note": "Heuristic leverage score, not probability of accepting an offer or an estimate of fair value. Listing snapshots may omit events; elapsed span is not MLS cumulative active days. Unknown signals are neutral. No assumed discount is included in economics."
+      },
+      "corridor": {
+        "rating": 5,
+        "band": "East / northeast priority",
+        "detail": "Community in the US-79/Taylor or eastbound US-290 search corridor; exact route and proximity to industrial development require independent verification."
+      },
+      "scoreBreakdown": {
+        "water": 4,
+        "beauty": 4.5,
+        "usable": 2.5,
+        "readiness": 2.5,
+        "recreation": 4.5,
+        "economics": 3,
+        "investment": 2.5,
+        "location": 2.5,
+        "ownership": 2.5,
+        "carrying": 4,
+        "negotiability": 2.5,
+        "corridor": 5
+      }
+    },
+    {
+      "id": "mls-6454122",
+      "rank": 3,
       "score": 69,
       "title": "314 FM 2571",
       "city": "Smithville",
@@ -280,8 +764,1011 @@
       }
     },
     {
+      "id": "mls-7775127",
+      "title": "10399 County Road 302",
+      "city": "Rockdale",
+      "county": "Burleson",
+      "zip": "76567",
+      "price": 260000,
+      "acres": 10.19,
+      "track": "improved",
+      "waterType": "public",
+      "water": "Public water and connected service reported",
+      "land": "Mature trees, open ground and 1,969 sq ft 4BR/2BA home built 2021 per MLS",
+      "access": "Driveway and full wire fencing reported",
+      "restrictions": "Unverified; review title",
+      "flood": "Independent parcel-wide FEMA check pending",
+      "tax": "$2,867 (2026 Redfin); verify CAD",
+      "utilities": "Electric, public water, central HVAC; septic fields conflict; interior completion needed",
+      "parcelIds": [
+        "130738"
+      ],
+      "strengths": [
+        "Substantially more accommodation space for $260k",
+        "Existing utilities and mature trees reported",
+        "Returned to active after contingency; substantial historical asking-price reductions"
+      ],
+      "risks": [
+        "NOT turnkey: interior completion and possibly septic work; independent inspection and fixed-price bids essential",
+        "Long listing history and prior contract fallout; confirm unchanged offering",
+        "Likely long drive to Cedar Park; verify against 90-minute limit"
+      ],
+      "next": "Confirm active status, occupancy/permits and septic condition; obtain independent inspection and cost-to-complete scope before considering an offer; verify road route.",
+      "rank": 4,
+      "score": 68,
+      "status": "Active reported",
+      "url": "https://www.zillow.com/homedetails/10399-County-Road-302-Rockdale-TX-76567/2056285566_zpid/",
+      "source": "Unlock MLS 7775127",
+      "extraUrl": "https://www.redfin.com/TX/Rockdale/10399-County-Road-302-76567/home/186215487",
+      "diligenceSources": [
+        "https://www.zillow.com/homedetails/10399-County-Road-302-Rockdale-TX-76567/2056285566_zpid/",
+        "https://www.redfin.com/TX/Rockdale/10399-County-Road-302-76567/home/186215487",
+        "https://www.har.com/homedetail/10399-county-road-302-rockdale-tx-76567/16028300",
+        "https://www.movoto.com/rockdale-tx/10399-county-road-302-rockdale-tx-76567-403_68941319/"
+      ],
+      "asOf": "2026-12-06",
+      "scoreRevision": "V3.4",
+      "screeningStatus": "Eligible",
+      "evidenceConfidence": "Preliminary listing / corroborating source screening; exact route, title, parcel-wide GIS and site conditions require independent verification.",
+      "geo": {
+        "lat": 30.557247,
+        "lng": -96.94219,
+        "source": "Zillow listing pin",
+        "url": "https://www.zillow.com/homedetails/10399-County-Road-302-Rockdale-TX-76567/2056285566_zpid/",
+        "note": "Approximate listing or parcel map point; verify exact gate and offered boundaries."
+      },
+      "listing": {
+        "description": "A four-bedroom, two-bath house with 1,969 sq ft, advertised as built in 2021, occupies a 10.19-acre tract with open areas, mature trees and full fencing. Listing expressly states interior completion/remaining improvements are needed. Public water, electricity, central heating/cooling and septic are reported in varying MLS fields. The parcel is in Burleson County despite its Rockdale mailing address. Current listing reported active after October contingency; confirm exact status.",
+        "sections": [
+          [
+            "Listing and location",
+            {
+              "MLS": "Unlock MLS 7775127",
+              "Status": "Active reported; verify before visit",
+              "County": "Burleson",
+              "Asking price": "$260,000"
+            }
+          ],
+          [
+            "Land and access",
+            {
+              "Acreage": "10.19 acres",
+              "Land": "Mature trees, open ground and 1,969 sq ft 4BR/2BA home built 2021 per MLS",
+              "Access": "Driveway and full wire fencing reported",
+              "Flood exposure": "Independent parcel-wide FEMA check pending"
+            }
+          ],
+          [
+            "Utilities and improvements",
+            {
+              "Water": "Public water and connected service reported",
+              "Utilities": "Electric, public water, central HVAC; septic fields conflict; interior completion needed"
+            }
+          ],
+          [
+            "Financial, legal and documents",
+            {
+              "Tax": "$2,867 (2026 Redfin); verify CAD",
+              "Restrictions": "Unverified; review title",
+              "Parcel ID": "130738"
+            }
+          ]
+        ],
+        "history": [
+          [
+            "Jul 26, 2023",
+            "Listed",
+            "$500,000"
+          ],
+          [
+            "Aug 21, 2023",
+            "Price reduced",
+            "$475,000"
+          ],
+          [
+            "Dec 4, 2023",
+            "Price reduced",
+            "$450,000"
+          ],
+          [
+            "Jan 1, 2024",
+            "Listing removed",
+            "—"
+          ],
+          [
+            "May 3, 2024",
+            "Relisted",
+            "$449,000"
+          ],
+          [
+            "Jun 11, 2024",
+            "Price reduced",
+            "$399,000"
+          ],
+          [
+            "Sep 25, 2024",
+            "Price reduced",
+            "$379,000"
+          ],
+          [
+            "Feb 11, 2025",
+            "Price reduced",
+            "$350,000"
+          ],
+          [
+            "Jun 23, 2025",
+            "Listing removed",
+            "—"
+          ],
+          [
+            "Jun 22, 2026",
+            "Relisted",
+            "$285,000"
+          ],
+          [
+            "Aug 19, 2026",
+            "Price reduced",
+            "$280,000"
+          ],
+          [
+            "Sep 22, 2026",
+            "Price reduced",
+            "$260,000"
+          ],
+          [
+            "Oct 11, 2026",
+            "Contingent",
+            "$260,000"
+          ],
+          [
+            "Oct 25, 2026",
+            "Back on market",
+            "$260,000"
+          ]
+        ],
+        "sourceLinks": [
+          [
+            "Primary listing",
+            "https://www.zillow.com/homedetails/10399-County-Road-302-Rockdale-TX-76567/2056285566_zpid/"
+          ],
+          [
+            "Cross-check",
+            "https://www.redfin.com/TX/Rockdale/10399-County-Road-302-76567/home/186215487"
+          ],
+          [
+            "Additional evidence 3",
+            "https://www.har.com/homedetail/10399-county-road-302-rockdale-tx-76567/16028300"
+          ],
+          [
+            "Additional evidence 4",
+            "https://www.movoto.com/rockdale-tx/10399-county-road-302-rockdale-tx-76567-403_68941319/"
+          ]
+        ],
+        "reviewedOn": "2026-12-06"
+      },
+      "recreation": {
+        "rating": 2.5,
+        "internalAccess": "Mature trees, open areas and fencing; no documented trail network.",
+        "waterAccess": "No perennial water feature established.",
+        "sitePreparation": "Interior finish, wastewater, permitted occupancy and mechanical condition must be verified.",
+        "roadAndTown": "Drive to Cedar Park unverified; property in Burleson County, not central Rockdale.",
+        "evidence": "Multiple dated listing feeds; unfinished work expressly disclosed.",
+        "asOf": "2026-12-06",
+        "note": "Qualitative screening, not a survey or inspection. Verify actual paths, permissions and safe access; no assumed development cost or discount."
+      },
+      "scoreRationale": "High-potential larger-home alternative but unfinished, not turnkey; cost-to-complete, contract history and distance determine viability.",
+      "negotiation": {
+        "method": "N1",
+        "asOf": "2026-12-06",
+        "rating": 4.5,
+        "band": "High",
+        "evidenceCoveragePct": 80,
+        "firstObservedListing": "2023-07-26",
+        "latestObservedListingEntry": "2026-10-25",
+        "observedMarketingSpanDays": 1229,
+        "daysSinceLatestObservedEntry": 42,
+        "firstObservedAsk": 500000,
+        "currentAsk": 260000,
+        "historicalReductionPct": 48,
+        "explicitPriceCutCount": 7,
+        "latestPriceCutDate": "2026-09-22",
+        "daysSinceLatestCut": 75,
+        "relisted": true,
+        "priorContractThenRelisted": true,
+        "signals": [
+          {
+            "key": "marketAge",
+            "label": "Observed marketing span",
+            "weight": 35,
+            "rating": 5,
+            "detail": "1229 days since first observed listing (2023-07-26); not continuous active DOM."
+          },
+          {
+            "key": "priceReductions",
+            "label": "Price reductions",
+            "weight": 30,
+            "rating": 5,
+            "detail": "48% below first observed ask of $500,000; 7 explicitly recorded price cut(s)."
+          },
+          {
+            "key": "relisting",
+            "label": "Relisting / contract history",
+            "weight": 15,
+            "rating": 5,
+            "detail": "Prior contract/contingency followed by documented return to market; cause unknown."
+          },
+          {
+            "key": "sellerFlexibility",
+            "label": "Seller flexibility",
+            "weight": 10,
+            "rating": null,
+            "detail": "No explicit seller signal documented."
+          },
+          {
+            "key": "localMarket",
+            "label": "Comparable market evidence",
+            "weight": 10,
+            "rating": null,
+            "detail": "No matched closed-sale/list-to-sale or segment-specific DOM evidence established."
+          }
+        ],
+        "flags": [
+          "Large historical price decline: confirm identical tract, reasons, title/access and other defects; not a discount to appraised value.",
+          "Ask why prior contract ended; do not infer seller distress or inspection failure.",
+          "Relisting may reset portal DOM; observed span includes possible off-market gaps."
+        ],
+        "sourceLinks": [
+          [
+            "Primary listing",
+            "https://www.zillow.com/homedetails/10399-County-Road-302-Rockdale-TX-76567/2056285566_zpid/"
+          ],
+          [
+            "Cross-check",
+            "https://www.redfin.com/TX/Rockdale/10399-County-Road-302-76567/home/186215487"
+          ],
+          [
+            "Additional evidence 3",
+            "https://www.har.com/homedetail/10399-county-road-302-rockdale-tx-76567/16028300"
+          ],
+          [
+            "Additional evidence 4",
+            "https://www.movoto.com/rockdale-tx/10399-county-road-302-rockdale-tx-76567-403_68941319/"
+          ]
+        ],
+        "note": "Heuristic leverage score, not probability of accepting an offer or an estimate of fair value. Listing snapshots may omit events; elapsed span is not MLS cumulative active days. Unknown signals are neutral. No assumed discount is included in economics."
+      },
+      "corridor": {
+        "rating": 5,
+        "band": "East / northeast priority",
+        "detail": "Community in the US-79/Taylor or eastbound US-290 search corridor; exact route and proximity to industrial development require independent verification."
+      },
+      "scoreBreakdown": {
+        "water": 4,
+        "beauty": 3.5,
+        "usable": 2.5,
+        "readiness": 2.5,
+        "recreation": 2.5,
+        "economics": 3.5,
+        "investment": 2.5,
+        "location": 2.5,
+        "ownership": 2.5,
+        "carrying": 3,
+        "negotiability": 4.5,
+        "corridor": 5
+      }
+    },
+    {
+      "id": "mls-1522330",
+      "title": "242 Cody Lane",
+      "city": "Bastrop",
+      "county": "Bastrop",
+      "zip": "78602",
+      "price": 350000,
+      "acres": 15,
+      "track": "improved",
+      "waterType": "other",
+      "water": "10,000-gallon rainwater collection system reported; wet-weather creek",
+      "land": "Mixed pine/oak woodland, elevation and recently cleared trails; 640 sq ft loft cabin",
+      "access": "Near end of Cody Lane; inspect legal access and driveway",
+      "restrictions": "Verify title and building/expansion rules",
+      "flood": "Wet-weather creek and raised cabin; FEMA parcel overlay not yet verified",
+      "tax": "$7,119 (2026 Redfin history)",
+      "utilities": "Bluebonnet power, conventional septic, rainwater supply, Starlink reported",
+      "parcelIds": [
+        "24165"
+      ],
+      "strengths": [
+        "Cleared trails and 15 acres of wooded recreational setting",
+        "Functional cabin with bathroom, kitchen and electricity advertised",
+        "Several listing episodes and lower asking price"
+      ],
+      "risks": [
+        "Rainwater-only service; independent well or public service feasibility unknown",
+        "Very small cabin and older raised construction; inspect",
+        "Reported annual taxes over $7,000; wildfire, flood and expansion restrictions need diligence"
+      ],
+      "next": "Inspect cabin/structure, trail network, septic and rainwater; check public water availability and well records, legal expansion and tax options.",
+      "rank": 5,
+      "score": 67,
+      "status": "Active reported",
+      "url": "https://www.redfin.com/TX/Bastrop/242-Cody-Ln-78602/home/40132210",
+      "source": "Unlock MLS 1522330",
+      "extraUrl": "https://www.compass.com/homedetails/242-Cody-Ln-Bastrop-TX-78602/1FSU8B_pid/",
+      "diligenceSources": [
+        "https://www.redfin.com/TX/Bastrop/242-Cody-Ln-78602/home/40132210",
+        "https://www.compass.com/homedetails/242-Cody-Ln-Bastrop-TX-78602/1FSU8B_pid/",
+        "https://www.trulia.com/home/242-cody-ln-bastrop-tx-78602-84370738"
+      ],
+      "asOf": "2026-12-06",
+      "scoreRevision": "V3.4",
+      "screeningStatus": "Eligible",
+      "evidenceConfidence": "Preliminary listing / corroborating source screening; exact route, title, parcel-wide GIS and site conditions require independent verification.",
+      "geo": {
+        "lat": 30.210302,
+        "lng": -97.2729,
+        "source": "Zillow listing pin",
+        "url": "https://www.zillow.com/homedetails/242-Cody-Ln-Bastrop-TX-78602/84370738_zpid/",
+        "note": "Approximate listing or parcel map point; verify exact gate and offered boundaries."
+      },
+      "listing": {
+        "description": "Almost 15 acres near Lake Bastrop, with mature pines and hardwoods, wet-weather creek and recent selective clearing. The 1988 raised loft cabin is advertised with a full kitchen, bathroom, covered parking and an additional lower room. Rainwater storage, septic and electricity already serve the cabin. Confirm usable and permitted living space, maintenance and year-round water reliability.",
+        "sections": [
+          [
+            "Listing and location",
+            {
+              "MLS": "Unlock MLS 1522330",
+              "Status": "Active reported; verify before visit",
+              "County": "Bastrop",
+              "Asking price": "$350,000"
+            }
+          ],
+          [
+            "Land and access",
+            {
+              "Acreage": "15 acres",
+              "Land": "Mixed pine/oak woodland, elevation and recently cleared trails; 640 sq ft loft cabin",
+              "Access": "Near end of Cody Lane; inspect legal access and driveway",
+              "Flood exposure": "Wet-weather creek and raised cabin; FEMA parcel overlay not yet verified"
+            }
+          ],
+          [
+            "Utilities and improvements",
+            {
+              "Water": "10,000-gallon rainwater collection system reported; wet-weather creek",
+              "Utilities": "Bluebonnet power, conventional septic, rainwater supply, Starlink reported"
+            }
+          ],
+          [
+            "Financial, legal and documents",
+            {
+              "Tax": "$7,119 (2026 Redfin history)",
+              "Restrictions": "Verify title and building/expansion rules",
+              "Parcel ID": "24165"
+            }
+          ]
+        ],
+        "history": [
+          [
+            "Jul 25, 2025",
+            "Listed",
+            "$484,000"
+          ],
+          [
+            "Dec 19, 2025",
+            "Price reduced",
+            "$449,000"
+          ],
+          [
+            "May 1, 2026",
+            "Listing removed",
+            "—"
+          ],
+          [
+            "May 8, 2026",
+            "Relisted",
+            "$399,000"
+          ],
+          [
+            "Aug 9, 2026",
+            "Listing removed",
+            "—"
+          ],
+          [
+            "Sep 18, 2026",
+            "Relisted",
+            "$350,000"
+          ]
+        ],
+        "sourceLinks": [
+          [
+            "Primary listing",
+            "https://www.redfin.com/TX/Bastrop/242-Cody-Ln-78602/home/40132210"
+          ],
+          [
+            "Cross-check",
+            "https://www.compass.com/homedetails/242-Cody-Ln-Bastrop-TX-78602/1FSU8B_pid/"
+          ],
+          [
+            "Additional evidence 3",
+            "https://www.trulia.com/home/242-cody-ln-bastrop-tx-78602-84370738"
+          ]
+        ],
+        "reviewedOn": "2026-12-06"
+      },
+      "recreation": {
+        "rating": 4.5,
+        "internalAccess": "Recently cleared trails and brush management; inspect usable access.",
+        "waterAccess": "Wet-weather creek only; no proven perennial water.",
+        "sitePreparation": "Cabin, septic and electricity in place per listing; water resilience, size and structural inspection remain priorities.",
+        "roadAndTown": "Near Lake Bastrop; exact drive time pending.",
+        "evidence": "Listing and dated price records; no independent physical inspection.",
+        "asOf": "2026-12-06",
+        "note": "Qualitative screening, not a survey or inspection. Verify actual paths, permissions and safe access; no assumed development cost or discount."
+      },
+      "scoreRationale": "Strong eastern cabin-and-trails candidate; water resilience, tiny accommodation and high taxes constrain overall value.",
+      "negotiation": {
+        "method": "N1",
+        "asOf": "2026-12-06",
+        "rating": 4.4,
+        "band": "High",
+        "evidenceCoveragePct": 80,
+        "firstObservedListing": "2025-07-25",
+        "latestObservedListingEntry": "2026-09-18",
+        "observedMarketingSpanDays": 499,
+        "daysSinceLatestObservedEntry": 79,
+        "firstObservedAsk": 484000,
+        "currentAsk": 350000,
+        "historicalReductionPct": 27.7,
+        "explicitPriceCutCount": 1,
+        "latestPriceCutDate": "2025-12-19",
+        "daysSinceLatestCut": 352,
+        "relisted": true,
+        "priorContractThenRelisted": false,
+        "signals": [
+          {
+            "key": "marketAge",
+            "label": "Observed marketing span",
+            "weight": 35,
+            "rating": 5,
+            "detail": "499 days since first observed listing (2025-07-25); not continuous active DOM."
+          },
+          {
+            "key": "priceReductions",
+            "label": "Price reductions",
+            "weight": 30,
+            "rating": 5,
+            "detail": "27.7% below first observed ask of $484,000; 1 explicitly recorded price cut(s)."
+          },
+          {
+            "key": "relisting",
+            "label": "Relisting / contract history",
+            "weight": 15,
+            "rating": 4,
+            "detail": "Prior listing and later listing/relisting recorded; continuity and reason need confirmation."
+          },
+          {
+            "key": "sellerFlexibility",
+            "label": "Seller flexibility",
+            "weight": 10,
+            "rating": null,
+            "detail": "No explicit seller signal documented."
+          },
+          {
+            "key": "localMarket",
+            "label": "Comparable market evidence",
+            "weight": 10,
+            "rating": null,
+            "detail": "No matched closed-sale/list-to-sale or segment-specific DOM evidence established."
+          }
+        ],
+        "flags": [
+          "Large historical price decline: confirm identical tract, reasons, title/access and other defects; not a discount to appraised value.",
+          "Relisting may reset portal DOM; observed span includes possible off-market gaps."
+        ],
+        "sourceLinks": [
+          [
+            "Primary listing",
+            "https://www.redfin.com/TX/Bastrop/242-Cody-Ln-78602/home/40132210"
+          ],
+          [
+            "Cross-check",
+            "https://www.compass.com/homedetails/242-Cody-Ln-Bastrop-TX-78602/1FSU8B_pid/"
+          ],
+          [
+            "Additional evidence 3",
+            "https://www.trulia.com/home/242-cody-ln-bastrop-tx-78602-84370738"
+          ]
+        ],
+        "note": "Heuristic leverage score, not probability of accepting an offer or an estimate of fair value. Listing snapshots may omit events; elapsed span is not MLS cumulative active days. Unknown signals are neutral. No assumed discount is included in economics."
+      },
+      "corridor": {
+        "rating": 4,
+        "band": "East corridor",
+        "detail": "Eastern Central Texas search area (including the TX-71/Bastrop corridor); geographic screening, not an estimate of appreciation."
+      },
+      "scoreBreakdown": {
+        "water": 2,
+        "beauty": 4.5,
+        "usable": 2.5,
+        "readiness": 3.5,
+        "recreation": 4.5,
+        "economics": 3,
+        "investment": 2.5,
+        "location": 2.5,
+        "ownership": 2.5,
+        "carrying": 1.5,
+        "negotiability": 4.4,
+        "corridor": 4
+      }
+    },
+    {
+      "id": "mls-4650541",
+      "title": "118 Edmonson Ranch Road",
+      "city": "McDade",
+      "county": "Bastrop",
+      "zip": "78650",
+      "price": 320000,
+      "acres": 12.5,
+      "track": "premium raw",
+      "waterType": "public",
+      "water": "Public water connected per structured MLS; pond/wetlands",
+      "land": "Heavy mature trees, pond, gently sloping and wetland areas",
+      "access": "Corner lot, public-maintained road per listing",
+      "restrictions": "No restrictions/no HOA advertised; verify title, wetlands and regulatory limits",
+      "flood": "MLS indicates partial FEMA floodplain; wetlands reported; exact extent unknown",
+      "tax": "$5,198.19 (2025 listing)",
+      "utilities": "Water connected; electric available; septic needed",
+      "parcelIds": [
+        "10250"
+      ],
+      "strengths": [
+        "Public water connected advertised",
+        "Scenic mature trees and pond",
+        "Preferred eastern corridor"
+      ],
+      "risks": [
+        "Partial floodplain, wetland and reported endangered-species field require review",
+        "Premium price for raw land; trail access and clearing costs unknown",
+        "Higher carrying costs, verify ag eligibility and meter"
+      ],
+      "next": "Run exact parcel FEMA/wetland review, verify water meter and power, inspect existing trail access and dry homesite; assess regulatory and site-work burden.",
+      "rank": 6,
+      "score": 65,
+      "status": "Active reported",
+      "url": "https://www.redfin.com/TX/McDade/118-Edmonson-Ranch-Rd-78650/home/201105598",
+      "source": "Unlock MLS 4650541",
+      "extraUrl": "https://www.compass.com/homedetails/118-Edmonson-Ranch-Rd-McDade-TX-78650/277UKQ_pid/",
+      "diligenceSources": [
+        "https://www.redfin.com/TX/McDade/118-Edmonson-Ranch-Rd-78650/home/201105598",
+        "https://www.compass.com/homedetails/118-Edmonson-Ranch-Rd-McDade-TX-78650/277UKQ_pid/",
+        "https://www.homes.com/property/118-edmonson-ranch-rd-mcdade-tx/fzppb4s37xq9f/"
+      ],
+      "asOf": "2026-12-06",
+      "scoreRevision": "V3.4",
+      "screeningStatus": "Eligible",
+      "evidenceConfidence": "Preliminary listing / corroborating source screening; exact route, title, parcel-wide GIS and site conditions require independent verification.",
+      "geo": {
+        "lat": 30.29797,
+        "lng": -97.19612,
+        "source": "Zillow listing pin",
+        "url": "https://www.zillow.com/homedetails/118-Edmonson-Ranch-Rd-Mc-Dade-TX-78650/461477591_zpid/",
+        "note": "Approximate listing or parcel map point; verify exact gate and offered boundaries."
+      },
+      "listing": {
+        "description": "Mature mixed pine and hardwood canopy with a pond/wetland area, located on a public road east of Elgin. Structured listing reports public water connected, electric available, no HOA, no restrictions and septic needed. Partial FEMA floodplain and wetlands are reported, requiring independent dry buildable-area and environmental verification.",
+        "sections": [
+          [
+            "Listing and location",
+            {
+              "MLS": "Unlock MLS 4650541",
+              "Status": "Active reported; verify before visit",
+              "County": "Bastrop",
+              "Asking price": "$320,000"
+            }
+          ],
+          [
+            "Land and access",
+            {
+              "Acreage": "12.5 acres",
+              "Land": "Heavy mature trees, pond, gently sloping and wetland areas",
+              "Access": "Corner lot, public-maintained road per listing",
+              "Flood exposure": "MLS indicates partial FEMA floodplain; wetlands reported; exact extent unknown"
+            }
+          ],
+          [
+            "Utilities and improvements",
+            {
+              "Water": "Public water connected per structured MLS; pond/wetlands",
+              "Utilities": "Water connected; electric available; septic needed"
+            }
+          ],
+          [
+            "Financial, legal and documents",
+            {
+              "Tax": "$5,198.19 (2025 listing)",
+              "Restrictions": "No restrictions/no HOA advertised; verify title, wetlands and regulatory limits",
+              "Parcel ID": "10250"
+            }
+          ]
+        ],
+        "history": [
+          [
+            "Apr 2, 2026",
+            "Listed",
+            "$345,000"
+          ],
+          [
+            "Aug 12, 2026",
+            "Price reduced",
+            "$320,000"
+          ]
+        ],
+        "sourceLinks": [
+          [
+            "Primary listing",
+            "https://www.redfin.com/TX/McDade/118-Edmonson-Ranch-Rd-78650/home/201105598"
+          ],
+          [
+            "Cross-check",
+            "https://www.compass.com/homedetails/118-Edmonson-Ranch-Rd-McDade-TX-78650/277UKQ_pid/"
+          ],
+          [
+            "Additional evidence 3",
+            "https://www.homes.com/property/118-edmonson-ranch-rd-mcdade-tx/fzppb4s37xq9f/"
+          ]
+        ],
+        "reviewedOn": "2026-12-06"
+      },
+      "recreation": {
+        "rating": 2.5,
+        "internalAccess": "Dense mature woods, but interior trails not documented.",
+        "waterAccess": "Pond/wetland amenity; verify safe access and water permanence.",
+        "sitePreparation": "Selective clearing, trails, septic and dry homesite likely needed; obtain bids.",
+        "roadAndTown": "Public road near McDade; actual route pending.",
+        "evidence": "Listing; no parcel-scale flood result yet.",
+        "asOf": "2026-12-06",
+        "note": "Qualitative screening, not a survey or inspection. Verify actual paths, permissions and safe access; no assumed development cost or discount."
+      },
+      "scoreRationale": "Attractive tree and water combination, but the premium and partial flood/wetlands make it a conditional rather than leading opportunity.",
+      "negotiation": {
+        "method": "N1",
+        "asOf": "2026-12-06",
+        "rating": 3.2,
+        "band": "Moderate",
+        "evidenceCoveragePct": 65,
+        "firstObservedListing": "2026-04-02",
+        "latestObservedListingEntry": "2026-04-02",
+        "observedMarketingSpanDays": 248,
+        "daysSinceLatestObservedEntry": 248,
+        "firstObservedAsk": 345000,
+        "currentAsk": 320000,
+        "historicalReductionPct": 7.2,
+        "explicitPriceCutCount": 1,
+        "latestPriceCutDate": "2026-08-12",
+        "daysSinceLatestCut": 116,
+        "relisted": false,
+        "priorContractThenRelisted": false,
+        "signals": [
+          {
+            "key": "marketAge",
+            "label": "Observed marketing span",
+            "weight": 35,
+            "rating": 4,
+            "detail": "248 days since first observed listing (2026-04-02); not continuous active DOM."
+          },
+          {
+            "key": "priceReductions",
+            "label": "Price reductions",
+            "weight": 30,
+            "rating": 3,
+            "detail": "7.2% below first observed ask of $345,000; 1 explicitly recorded price cut(s)."
+          },
+          {
+            "key": "relisting",
+            "label": "Relisting / contract history",
+            "weight": 15,
+            "rating": null,
+            "detail": "No qualifying relisting signal established in snapshot."
+          },
+          {
+            "key": "sellerFlexibility",
+            "label": "Seller flexibility",
+            "weight": 10,
+            "rating": null,
+            "detail": "No explicit seller signal documented."
+          },
+          {
+            "key": "localMarket",
+            "label": "Comparable market evidence",
+            "weight": 10,
+            "rating": null,
+            "detail": "No matched closed-sale/list-to-sale or segment-specific DOM evidence established."
+          }
+        ],
+        "flags": [],
+        "sourceLinks": [
+          [
+            "Primary listing",
+            "https://www.redfin.com/TX/McDade/118-Edmonson-Ranch-Rd-78650/home/201105598"
+          ],
+          [
+            "Cross-check",
+            "https://www.compass.com/homedetails/118-Edmonson-Ranch-Rd-McDade-TX-78650/277UKQ_pid/"
+          ],
+          [
+            "Additional evidence 3",
+            "https://www.homes.com/property/118-edmonson-ranch-rd-mcdade-tx/fzppb4s37xq9f/"
+          ]
+        ],
+        "note": "Heuristic leverage score, not probability of accepting an offer or an estimate of fair value. Listing snapshots may omit events; elapsed span is not MLS cumulative active days. Unknown signals are neutral. No assumed discount is included in economics."
+      },
+      "corridor": {
+        "rating": 5,
+        "band": "East / northeast priority",
+        "detail": "Community in the US-79/Taylor or eastbound US-290 search corridor; exact route and proximity to industrial development require independent verification."
+      },
+      "scoreBreakdown": {
+        "water": 4,
+        "beauty": 4.5,
+        "usable": 2,
+        "readiness": 2,
+        "recreation": 2.5,
+        "economics": 2.5,
+        "investment": 2.5,
+        "location": 2.5,
+        "ownership": 2.5,
+        "carrying": 2,
+        "negotiability": 3.2,
+        "corridor": 5
+      }
+    },
+    {
+      "id": "mls-4453665",
+      "title": "333 County Road 250A",
+      "city": "Cameron",
+      "county": "Milam",
+      "zip": "76520",
+      "price": 195000,
+      "acres": 13.376,
+      "track": "raw",
+      "waterType": "well",
+      "water": "Broker says private well can be added; structured MLS well field conflicts",
+      "land": "Predominantly wooded, scattered clearings, generally flat and small creek draws",
+      "access": "Dead-end county road; fenced; extensive ATV/UTV/horse trails reported",
+      "restrictions": "Verify recorded title and access",
+      "flood": "Independent parcel overlay pending; creek draws reported",
+      "tax": "$2,218.50 (2026 MLS)",
+      "utilities": "Electric and well service not confirmed in place; no sewer",
+      "parcelIds": [
+        "R61826"
+      ],
+      "strengths": [
+        "Outstanding documented internal trail appeal for raw land",
+        "13.376 acres at $195,000",
+        "County-road approach, privacy and wooded character"
+      ],
+      "risks": [
+        "Likely near or beyond outer driving limit; no verified route yet",
+        "No reliable water or power established; verify quotes and well feasibility",
+        "Confirm parcel flood exposure, rights and current trail condition"
+      ],
+      "next": "First verify road driving time from Cedar Park; if within limits, inspect trails and obtain water/power quotes, survey, title and flood overlay.",
+      "rank": 7,
+      "score": 64,
+      "status": "Active reported",
+      "url": "https://txrecland.com/property/13-376-acres-in-milam-county",
+      "source": "Unlock MLS 4453665",
+      "extraUrl": "https://www.redfin.com/TX/Cameron/333-County-Road-250A-76520/home/185915699",
+      "diligenceSources": [
+        "https://txrecland.com/property/13-376-acres-in-milam-county",
+        "https://www.redfin.com/TX/Cameron/333-County-Road-250A-76520/home/185915699",
+        "https://www.coldwellbankerhomes.com/tx/cameron/333-county-road-250a/pid_74759909/",
+        "https://www.texasparcels.com/land/tx/milam-county/cameron-city/13-38-acres-in-milam-9591217"
+      ],
+      "asOf": "2026-12-06",
+      "scoreRevision": "V3.4",
+      "screeningStatus": "Eligible",
+      "evidenceConfidence": "Preliminary listing / corroborating source screening; exact route, title, parcel-wide GIS and site conditions require independent verification.",
+      "geo": {
+        "lat": 30.9182,
+        "lng": -96.8315,
+        "source": "Texas Parcels · parcel 61826",
+        "url": "https://www.texasparcels.com/land/tx/milam-county/cameron-city/13-38-acres-in-milam-9591217",
+        "note": "Approximate listing or parcel map point; verify exact gate and offered boundaries."
+      },
+      "listing": {
+        "description": "Broker describes nearly fully wooded land, scattered openings, gentle terrain, small creek draws, fencing and an extensive established trail system for ATVs, UTVs and horseback exploration. Well and power can be added; conflicting structured well field does not establish current functioning service. The last ownership episode starts August 2025 after a reported November 2024 sale. Owner financing may be considered.",
+        "sections": [
+          [
+            "Listing and location",
+            {
+              "MLS": "Unlock MLS 4453665",
+              "Status": "Active reported; verify before visit",
+              "County": "Milam",
+              "Asking price": "$195,000"
+            }
+          ],
+          [
+            "Land and access",
+            {
+              "Acreage": "13.376 acres",
+              "Land": "Predominantly wooded, scattered clearings, generally flat and small creek draws",
+              "Access": "Dead-end county road; fenced; extensive ATV/UTV/horse trails reported",
+              "Flood exposure": "Independent parcel overlay pending; creek draws reported"
+            }
+          ],
+          [
+            "Utilities and improvements",
+            {
+              "Water": "Broker says private well can be added; structured MLS well field conflicts",
+              "Utilities": "Electric and well service not confirmed in place; no sewer"
+            }
+          ],
+          [
+            "Financial, legal and documents",
+            {
+              "Tax": "$2,218.50 (2026 MLS)",
+              "Restrictions": "Verify recorded title and access",
+              "Parcel ID": "R61826"
+            }
+          ]
+        ],
+        "history": [
+          [
+            "Aug 13, 2025",
+            "Listed",
+            "$199,000"
+          ],
+          [
+            "Jul 10, 2026",
+            "Listing removed",
+            "—"
+          ],
+          [
+            "Nov 13, 2026",
+            "Relisted",
+            "$195,000"
+          ]
+        ],
+        "sourceLinks": [
+          [
+            "Primary listing",
+            "https://txrecland.com/property/13-376-acres-in-milam-county"
+          ],
+          [
+            "Cross-check",
+            "https://www.redfin.com/TX/Cameron/333-County-Road-250A-76520/home/185915699"
+          ],
+          [
+            "Additional evidence 3",
+            "https://www.coldwellbankerhomes.com/tx/cameron/333-county-road-250a/pid_74759909/"
+          ],
+          [
+            "Additional evidence 4",
+            "https://www.texasparcels.com/land/tx/milam-county/cameron-city/13-38-acres-in-milam-9591217"
+          ]
+        ],
+        "reviewedOn": "2026-12-06"
+      },
+      "recreation": {
+        "rating": 5,
+        "internalAccess": "Extensive ATV/UTV and horse trails reported by broker; scattered clearings.",
+        "waterAccess": "Small creek draws; no evidence of perennial flow.",
+        "sitePreparation": "Well, power and any accommodation require development; trails may avoid significant site work.",
+        "roadAndTown": "Dead-end county road north/east of Cameron; exact drive time priority.",
+        "evidence": "Broker plus parcel identity and listing histories; route not yet established.",
+        "asOf": "2026-12-06",
+        "note": "Qualitative screening, not a survey or inspection. Verify actual paths, permissions and safe access; no assumed development cost or discount."
+      },
+      "scoreRationale": "Highly aligned recreation profile, but distance and water availability must be verified before treating it as a core candidate.",
+      "negotiationEvidence": {
+        "sellerSignal": {
+          "rating": 3,
+          "detail": "Broker says owner financing may be considered; does not establish cash price flexibility.",
+          "source": "https://txrecland.com/property/13-376-acres-in-milam-county"
+        }
+      },
+      "negotiation": {
+        "method": "N1",
+        "asOf": "2026-12-06",
+        "rating": 3.5,
+        "band": "Moderate",
+        "evidenceCoveragePct": 90,
+        "firstObservedListing": "2025-08-13",
+        "latestObservedListingEntry": "2026-11-13",
+        "observedMarketingSpanDays": 480,
+        "daysSinceLatestObservedEntry": 23,
+        "firstObservedAsk": 199000,
+        "currentAsk": 195000,
+        "historicalReductionPct": 2,
+        "explicitPriceCutCount": 0,
+        "latestPriceCutDate": null,
+        "daysSinceLatestCut": null,
+        "relisted": true,
+        "priorContractThenRelisted": false,
+        "signals": [
+          {
+            "key": "marketAge",
+            "label": "Observed marketing span",
+            "weight": 35,
+            "rating": 5,
+            "detail": "480 days since first observed listing (2025-08-13); not continuous active DOM."
+          },
+          {
+            "key": "priceReductions",
+            "label": "Price reductions",
+            "weight": 30,
+            "rating": 2,
+            "detail": "2% below first observed ask of $199,000; 0 explicitly recorded price cut(s)."
+          },
+          {
+            "key": "relisting",
+            "label": "Relisting / contract history",
+            "weight": 15,
+            "rating": 4,
+            "detail": "Prior listing and later listing/relisting recorded; continuity and reason need confirmation."
+          },
+          {
+            "key": "sellerFlexibility",
+            "label": "Seller flexibility",
+            "weight": 10,
+            "rating": 3,
+            "detail": "Broker says owner financing may be considered; does not establish cash price flexibility."
+          },
+          {
+            "key": "localMarket",
+            "label": "Comparable market evidence",
+            "weight": 10,
+            "rating": null,
+            "detail": "No matched closed-sale/list-to-sale or segment-specific DOM evidence established."
+          }
+        ],
+        "flags": [
+          "Relisting may reset portal DOM; observed span includes possible off-market gaps."
+        ],
+        "sourceLinks": [
+          [
+            "Primary listing",
+            "https://txrecland.com/property/13-376-acres-in-milam-county"
+          ],
+          [
+            "Cross-check",
+            "https://www.redfin.com/TX/Cameron/333-County-Road-250A-76520/home/185915699"
+          ],
+          [
+            "Additional evidence 3",
+            "https://www.coldwellbankerhomes.com/tx/cameron/333-county-road-250a/pid_74759909/"
+          ],
+          [
+            "Additional evidence 4",
+            "https://www.texasparcels.com/land/tx/milam-county/cameron-city/13-38-acres-in-milam-9591217"
+          ]
+        ],
+        "note": "Heuristic leverage score, not probability of accepting an offer or an estimate of fair value. Listing snapshots may omit events; elapsed span is not MLS cumulative active days. Unknown signals are neutral. No assumed discount is included in economics."
+      },
+      "corridor": {
+        "rating": 4,
+        "band": "East corridor",
+        "detail": "Eastern Central Texas search area (including the TX-71/Bastrop corridor); geographic screening, not an estimate of appreciation."
+      },
+      "scoreBreakdown": {
+        "water": 1.5,
+        "beauty": 4.5,
+        "usable": 3.5,
+        "readiness": 1,
+        "recreation": 5,
+        "economics": 4,
+        "investment": 2.5,
+        "location": 2.5,
+        "ownership": 2.5,
+        "carrying": 3,
+        "negotiability": 3.5,
+        "corridor": 4
+      }
+    },
+    {
       "id": "mls-8022483",
-      "rank": 2,
+      "rank": 8,
       "score": 63,
       "title": "221 Fawn Ridge Road",
       "city": "Cedar Creek",
@@ -582,7 +2069,7 @@
     },
     {
       "id": "mls-620504",
-      "rank": 3,
+      "rank": 9,
       "score": 63,
       "title": "2099 FM 2313",
       "city": "Kempner",
@@ -835,7 +2322,7 @@
     },
     {
       "id": "mls-8108081",
-      "rank": 4,
+      "rank": 10,
       "score": 63,
       "title": "Lot 1 Bluestem Lane",
       "city": "Lampasas",
@@ -1169,7 +2656,7 @@
         "https://www.saratogauwcd.org/new-well-information.html",
         "https://kempnerwsc.com/current-rates"
       ],
-      "rank": 5,
+      "rank": 11,
       "geo": {
         "lat": 31.1846,
         "lng": -98.0023,
@@ -1357,6 +2844,471 @@
       }
     },
     {
+      "id": "mls-8400919",
+      "title": "FM 3000 · Tract 1",
+      "city": "Elgin",
+      "county": "Bastrop",
+      "zip": "78621",
+      "price": 210000,
+      "acres": 13,
+      "track": "raw",
+      "waterType": "well",
+      "water": "New private well required; no existing well",
+      "land": "Mature trees, open clearings and cleared boundary lines reported",
+      "access": "Private entrance off FM 3000, chip-seal road listed; ~3 miles east of town per broker",
+      "restrictions": "Site-built homes; no mobile or modular homes advertised; verify actual documents",
+      "flood": "Independent parcel-wide FEMA check pending",
+      "tax": "Wildlife valuation claimed; exact amount unverified",
+      "utilities": "Power nearby, well and septic required",
+      "parcelIds": [],
+      "strengths": [
+        "Priority US-290 corridor close to Elgin",
+        "13 acres, mixed woodland and open ground; perimeter paths reported",
+        "Explicit seller concession and long observed marketing span"
+      ],
+      "risks": [
+        "No installed water; check groundwater availability, yield and actual drilling quote",
+        "Restrictions may limit flexible accommodation",
+        "Confirm exact parcel ID, access easement, trails and concession terms; not a guaranteed cash discount"
+      ],
+      "next": "Obtain CAD ID and tract survey, groundwater/utility quotes, recorded restrictions, interior trail evidence and written cash-buyer concession terms.",
+      "rank": 12,
+      "score": 62,
+      "status": "Active reported",
+      "url": "https://www.realtor.com/realestateandhomes-detail/Fm-3000-Tract-1_Elgin_TX_78621_M95849-23096",
+      "source": "Unlock MLS 8400919; prior 3957478",
+      "extraUrl": "https://www.compass.com/homedetails/3000-Tract-1-Elgin-TX-78621/1F0P4K_pid/",
+      "diligenceSources": [
+        "https://www.realtor.com/realestateandhomes-detail/Fm-3000-Tract-1_Elgin_TX_78621_M95849-23096",
+        "https://www.compass.com/homedetails/3000-Tract-1-Elgin-TX-78621/1F0P4K_pid/",
+        "https://www.har.com/homedetail/0-fm-3000-elgin-tx-78621/200181",
+        "https://www.land.com/property/13-acres-in-bastrop-county-texas/28104616/"
+      ],
+      "asOf": "2026-12-06",
+      "scoreRevision": "V3.4",
+      "screeningStatus": "Eligible",
+      "evidenceConfidence": "Preliminary listing / corroborating source screening; exact route, title, parcel-wide GIS and site conditions require independent verification.",
+      "geo": {
+        "lat": 30.366222,
+        "lng": -97.32323,
+        "source": "Zillow listing pin for tract 1",
+        "url": "https://www.zillow.com/homedetails/Fm-3000-Tract-1-Elgin-TX-78621/454893632_zpid/",
+        "note": "Approximate listing or parcel map point; verify exact gate and offered boundaries."
+      },
+      "listing": {
+        "description": "Thirteen acres in Estates at Sandy Creek, advertised with mature trees interspersed with open clearings and marked cleared boundaries. Wildlife valuation reported. Power nearby, well and septic not installed. Mobile and modular homes are prohibited according to listing, and the seller advertises a concession up to $10,000 subject to terms.",
+        "sections": [
+          [
+            "Listing and location",
+            {
+              "MLS": "Unlock MLS 8400919; prior 3957478",
+              "Status": "Active reported; verify before visit",
+              "County": "Bastrop",
+              "Asking price": "$210,000"
+            }
+          ],
+          [
+            "Land and access",
+            {
+              "Acreage": "13 acres",
+              "Land": "Mature trees, open clearings and cleared boundary lines reported",
+              "Access": "Private entrance off FM 3000, chip-seal road listed; ~3 miles east of town per broker",
+              "Flood exposure": "Independent parcel-wide FEMA check pending"
+            }
+          ],
+          [
+            "Utilities and improvements",
+            {
+              "Water": "New private well required; no existing well",
+              "Utilities": "Power nearby, well and septic required"
+            }
+          ],
+          [
+            "Financial, legal and documents",
+            {
+              "Tax": "Wildlife valuation claimed; exact amount unverified",
+              "Restrictions": "Site-built homes; no mobile or modular homes advertised; verify actual documents",
+              "Parcel ID": "Not established"
+            }
+          ]
+        ],
+        "history": [
+          [
+            "Jul 10, 2025",
+            "Listed",
+            "$225,000"
+          ],
+          [
+            "Oct 21, 2025",
+            "Price reduced",
+            "$210,000"
+          ],
+          [
+            "Jul 16, 2026",
+            "Relisted",
+            "$210,000"
+          ]
+        ],
+        "sourceLinks": [
+          [
+            "Primary listing",
+            "https://www.realtor.com/realestateandhomes-detail/Fm-3000-Tract-1_Elgin_TX_78621_M95849-23096"
+          ],
+          [
+            "Cross-check",
+            "https://www.compass.com/homedetails/3000-Tract-1-Elgin-TX-78621/1F0P4K_pid/"
+          ],
+          [
+            "Additional evidence 3",
+            "https://www.har.com/homedetail/0-fm-3000-elgin-tx-78621/200181"
+          ],
+          [
+            "Additional evidence 4",
+            "https://www.land.com/property/13-acres-in-bastrop-county-texas/28104616/"
+          ]
+        ],
+        "reviewedOn": "2026-12-06"
+      },
+      "recreation": {
+        "rating": 3.5,
+        "internalAccess": "Mature trees, clearings and marked cleared boundaries; prior MLS lists riding trail; inspect.",
+        "waterAccess": "No verified surface-water access.",
+        "sitePreparation": "Well, septic, power connection and dwelling development needed.",
+        "roadAndTown": "Close to Elgin per broker; exact route pending.",
+        "evidence": "Listing and previous listing details; no independently verified tract boundary.",
+        "asOf": "2026-12-06",
+        "note": "Qualitative screening, not a survey or inspection. Verify actual paths, permissions and safe access; no assumed development cost or discount."
+      },
+      "scoreRationale": "Appealing eastern raw-land price and negotiability, but lack of reliable water and restrictive building options are material drawbacks.",
+      "negotiationEvidence": {
+        "sellerSignal": {
+          "rating": 5,
+          "detail": "Broker explicitly advertises up to $10,000 seller concession; terms and applicability to cash purchase unverified.",
+          "source": "https://www.land.com/property/13-acres-in-bastrop-county-texas/28104616/"
+        }
+      },
+      "negotiation": {
+        "method": "N1",
+        "asOf": "2026-12-06",
+        "rating": 4,
+        "band": "High",
+        "evidenceCoveragePct": 90,
+        "firstObservedListing": "2025-07-10",
+        "latestObservedListingEntry": "2026-07-16",
+        "observedMarketingSpanDays": 514,
+        "daysSinceLatestObservedEntry": 143,
+        "firstObservedAsk": 225000,
+        "currentAsk": 210000,
+        "historicalReductionPct": 6.7,
+        "explicitPriceCutCount": 1,
+        "latestPriceCutDate": "2025-10-21",
+        "daysSinceLatestCut": 411,
+        "relisted": true,
+        "priorContractThenRelisted": false,
+        "signals": [
+          {
+            "key": "marketAge",
+            "label": "Observed marketing span",
+            "weight": 35,
+            "rating": 5,
+            "detail": "514 days since first observed listing (2025-07-10); not continuous active DOM."
+          },
+          {
+            "key": "priceReductions",
+            "label": "Price reductions",
+            "weight": 30,
+            "rating": 3,
+            "detail": "6.7% below first observed ask of $225,000; 1 explicitly recorded price cut(s)."
+          },
+          {
+            "key": "relisting",
+            "label": "Relisting / contract history",
+            "weight": 15,
+            "rating": 4,
+            "detail": "Prior listing and later listing/relisting recorded; continuity and reason need confirmation."
+          },
+          {
+            "key": "sellerFlexibility",
+            "label": "Seller flexibility",
+            "weight": 10,
+            "rating": 5,
+            "detail": "Broker explicitly advertises up to $10,000 seller concession; terms and applicability to cash purchase unverified."
+          },
+          {
+            "key": "localMarket",
+            "label": "Comparable market evidence",
+            "weight": 10,
+            "rating": null,
+            "detail": "No matched closed-sale/list-to-sale or segment-specific DOM evidence established."
+          }
+        ],
+        "flags": [
+          "Relisting may reset portal DOM; observed span includes possible off-market gaps."
+        ],
+        "sourceLinks": [
+          [
+            "Primary listing",
+            "https://www.realtor.com/realestateandhomes-detail/Fm-3000-Tract-1_Elgin_TX_78621_M95849-23096"
+          ],
+          [
+            "Cross-check",
+            "https://www.compass.com/homedetails/3000-Tract-1-Elgin-TX-78621/1F0P4K_pid/"
+          ],
+          [
+            "Additional evidence 3",
+            "https://www.har.com/homedetail/0-fm-3000-elgin-tx-78621/200181"
+          ],
+          [
+            "Additional evidence 4",
+            "https://www.land.com/property/13-acres-in-bastrop-county-texas/28104616/"
+          ]
+        ],
+        "note": "Heuristic leverage score, not probability of accepting an offer or an estimate of fair value. Listing snapshots may omit events; elapsed span is not MLS cumulative active days. Unknown signals are neutral. No assumed discount is included in economics."
+      },
+      "corridor": {
+        "rating": 5,
+        "band": "East / northeast priority",
+        "detail": "Community in the US-79/Taylor or eastbound US-290 search corridor; exact route and proximity to industrial development require independent verification."
+      },
+      "scoreBreakdown": {
+        "water": 1.5,
+        "beauty": 4,
+        "usable": 2.5,
+        "readiness": 1.5,
+        "recreation": 3.5,
+        "economics": 4,
+        "investment": 2.5,
+        "location": 2.5,
+        "ownership": 2,
+        "carrying": 4,
+        "negotiability": 4,
+        "corridor": 5
+      }
+    },
+    {
+      "id": "mls-5717660",
+      "title": "550 County Road 471",
+      "city": "Thrall",
+      "county": "Williamson",
+      "zip": "76578",
+      "price": 399000,
+      "acres": 10.01,
+      "track": "improved",
+      "waterType": "public",
+      "water": "MUD water connected; seasonal creek reported",
+      "land": "Pasture/bottomland and medium trees; 1,440 sq ft 2BR/2BA house, garage and shed",
+      "access": "Gravel road, fenced/partly fenced livestock areas",
+      "restrictions": "Easement listed; no HOA; verify title",
+      "flood": "MLS reports partial 100-year floodplain; house and dry access exposure unverified",
+      "tax": "$1,330.50 (2026 listing); ag valuation reported; parent assessment discrepancy",
+      "utilities": "Water, electricity, septic and propane reported",
+      "parcelIds": [
+        "01024900000005"
+      ],
+      "strengths": [
+        "Existing functional house and connected utilities advertised",
+        "Preferred Taylor/Thrall corridor",
+        "Garage, porch and pasture provide useful infrastructure"
+      ],
+      "risks": [
+        "At upper improved-property price limit; only two bedrooms",
+        "Partial floodplain may affect house/access; year-built and tax discrepancies",
+        "Prior higher-price history may be a different offering; inspect septic, foundation, roof and restrictions"
+      ],
+      "next": "Confirm current surveyed 10.01 acres and exact previous offering, year-built/renovation and permits, FEMA house/road overlay, utility/septic functionality and price flexibility.",
+      "rank": 13,
+      "score": 62,
+      "status": "Active reported",
+      "url": "https://knoxre.com/home/550-county-road-471-thrall-tx-76578-48d14f7a",
+      "source": "Unlock MLS 5717660",
+      "extraUrl": "https://www.zillow.com/homedetails/550-County-Road-471-Thrall-TX-76578/29521049_zpid/",
+      "diligenceSources": [
+        "https://knoxre.com/home/550-county-road-471-thrall-tx-76578-48d14f7a",
+        "https://www.zillow.com/homedetails/550-County-Road-471-Thrall-TX-76578/29521049_zpid/",
+        "https://www.realtor.com/realestateandhomes-detail/550-County-Road-471_Thrall_TX_76578_M82147-15499"
+      ],
+      "asOf": "2026-12-06",
+      "scoreRevision": "V3.4",
+      "screeningStatus": "Eligible",
+      "evidenceConfidence": "Preliminary listing / corroborating source screening; exact route, title, parcel-wide GIS and site conditions require independent verification.",
+      "geo": {
+        "lat": 30.516848,
+        "lng": -97.27238,
+        "source": "Zillow listing pin",
+        "url": "https://www.zillow.com/homedetails/550-County-Road-471-Thrall-TX-76578/29521049_zpid/",
+        "note": "Approximate listing or parcel map point; verify exact gate and offered boundaries."
+      },
+      "listing": {
+        "description": "A 10.01-acre farm with a single-story 1,440 sq ft two-bedroom, two-bath house, covered porch, garage and shed. MUD water, power, propane and septic are reported. Pasture/bottomland, medium trees and a seasonal creek are listed. Year built differs across sources (1912 vs 2002); verify original build and renovation. Listing says partial 100-year floodplain. Earlier listing IDs at $625k–$895k may include a larger/different offering; not counted in negotiation until confirmed.",
+        "sections": [
+          [
+            "Listing and location",
+            {
+              "MLS": "Unlock MLS 5717660",
+              "Status": "Active reported; verify before visit",
+              "County": "Williamson",
+              "Asking price": "$399,000"
+            }
+          ],
+          [
+            "Land and access",
+            {
+              "Acreage": "10.01 acres",
+              "Land": "Pasture/bottomland and medium trees; 1,440 sq ft 2BR/2BA house, garage and shed",
+              "Access": "Gravel road, fenced/partly fenced livestock areas",
+              "Flood exposure": "MLS reports partial 100-year floodplain; house and dry access exposure unverified"
+            }
+          ],
+          [
+            "Utilities and improvements",
+            {
+              "Water": "MUD water connected; seasonal creek reported",
+              "Utilities": "Water, electricity, septic and propane reported"
+            }
+          ],
+          [
+            "Financial, legal and documents",
+            {
+              "Tax": "$1,330.50 (2026 listing); ag valuation reported; parent assessment discrepancy",
+              "Restrictions": "Easement listed; no HOA; verify title",
+              "Parcel ID": "01024900000005"
+            }
+          ]
+        ],
+        "history": [
+          [
+            "Oct 2, 2026",
+            "Listed",
+            "$400,000"
+          ],
+          [
+            "Nov 25, 2026",
+            "Price reduced",
+            "$399,000"
+          ]
+        ],
+        "sourceLinks": [
+          [
+            "Primary listing",
+            "https://knoxre.com/home/550-county-road-471-thrall-tx-76578-48d14f7a"
+          ],
+          [
+            "Cross-check",
+            "https://www.zillow.com/homedetails/550-County-Road-471-Thrall-TX-76578/29521049_zpid/"
+          ],
+          [
+            "Additional evidence 3",
+            "https://www.realtor.com/realestateandhomes-detail/550-County-Road-471_Thrall_TX_76578_M82147-15499"
+          ]
+        ],
+        "reviewedOn": "2026-12-06"
+      },
+      "recreation": {
+        "rating": 3,
+        "internalAccess": "Pasture and covered porch; internal trails not documented.",
+        "waterAccess": "Seasonal creek, not reliable live water; safe access unverified.",
+        "sitePreparation": "Older dwelling and existing utility infrastructure; confirm condition and expansion.",
+        "roadAndTown": "Near Thrall/Taylor; exact road distance pending.",
+        "evidence": "Listing and corroborating broker; no verified flood overlay or inspection.",
+        "asOf": "2026-12-06",
+        "note": "Qualitative screening, not a survey or inspection. Verify actual paths, permissions and safe access; no assumed development cost or discount."
+      },
+      "scoreRationale": "An eastern improved-property alternative, with significant flood and condition checks and a high asking price.",
+      "negotiation": {
+        "method": "N1",
+        "asOf": "2026-12-06",
+        "rating": 2.2,
+        "band": "Limited",
+        "evidenceCoveragePct": 65,
+        "firstObservedListing": "2026-10-02",
+        "latestObservedListingEntry": "2026-10-02",
+        "observedMarketingSpanDays": 65,
+        "daysSinceLatestObservedEntry": 65,
+        "firstObservedAsk": 400000,
+        "currentAsk": 399000,
+        "historicalReductionPct": 0.3,
+        "explicitPriceCutCount": 1,
+        "latestPriceCutDate": "2026-11-25",
+        "daysSinceLatestCut": 11,
+        "relisted": false,
+        "priorContractThenRelisted": false,
+        "signals": [
+          {
+            "key": "marketAge",
+            "label": "Observed marketing span",
+            "weight": 35,
+            "rating": 2,
+            "detail": "65 days since first observed listing (2026-10-02); not continuous active DOM."
+          },
+          {
+            "key": "priceReductions",
+            "label": "Price reductions",
+            "weight": 30,
+            "rating": 2,
+            "detail": "0.3% below first observed ask of $400,000; 1 explicitly recorded price cut(s)."
+          },
+          {
+            "key": "relisting",
+            "label": "Relisting / contract history",
+            "weight": 15,
+            "rating": null,
+            "detail": "No qualifying relisting signal established in snapshot."
+          },
+          {
+            "key": "sellerFlexibility",
+            "label": "Seller flexibility",
+            "weight": 10,
+            "rating": null,
+            "detail": "No explicit seller signal documented."
+          },
+          {
+            "key": "localMarket",
+            "label": "Comparable market evidence",
+            "weight": 10,
+            "rating": null,
+            "detail": "No matched closed-sale/list-to-sale or segment-specific DOM evidence established."
+          }
+        ],
+        "flags": [
+          "Recent price cut: additional immediate concessions are uncertain."
+        ],
+        "sourceLinks": [
+          [
+            "Primary listing",
+            "https://knoxre.com/home/550-county-road-471-thrall-tx-76578-48d14f7a"
+          ],
+          [
+            "Cross-check",
+            "https://www.zillow.com/homedetails/550-County-Road-471-Thrall-TX-76578/29521049_zpid/"
+          ],
+          [
+            "Additional evidence 3",
+            "https://www.realtor.com/realestateandhomes-detail/550-County-Road-471_Thrall_TX_76578_M82147-15499"
+          ]
+        ],
+        "note": "Heuristic leverage score, not probability of accepting an offer or an estimate of fair value. Listing snapshots may omit events; elapsed span is not MLS cumulative active days. Unknown signals are neutral. No assumed discount is included in economics."
+      },
+      "corridor": {
+        "rating": 5,
+        "band": "East / northeast priority",
+        "detail": "Community in the US-79/Taylor or eastbound US-290 search corridor; exact route and proximity to industrial development require independent verification."
+      },
+      "scoreBreakdown": {
+        "water": 4,
+        "beauty": 3,
+        "usable": 2,
+        "readiness": 3.5,
+        "recreation": 3,
+        "economics": 2.5,
+        "investment": 2.5,
+        "location": 2.5,
+        "ownership": 2.5,
+        "carrying": 3.5,
+        "negotiability": 2.2,
+        "corridor": 5
+      }
+    },
+    {
       "id": "mls-606340",
       "title": "770 Private Road 3447",
       "city": "Kempner",
@@ -1409,7 +3361,7 @@
         "https://www.redfin.com/TX/Kempner/770-Private-Road-3447-76539/home/136496449",
         "https://www.landsearch.com/properties/770-private-rd-3447-kempner-tx-76539/5101170"
       ],
-      "rank": 6,
+      "rank": 14,
       "geo": {
         "lat": 31.1235,
         "lng": -98.0988,
@@ -1679,7 +3631,7 @@
         "https://www.saratogauwcd.org/new-well-information.html",
         "https://kempnerwsc.com/current-rates"
       ],
-      "rank": 7,
+      "rank": 15,
       "geo": null,
       "listing": {
         "description": "A heavily wooded 10.1-acre portion of a larger tract, marketed as a private rural homesite, workshop location, recreational retreat or land investment. Co-op water from Kempner Water Supply is advertised as available, but installation of a meter is not established. Outside city limits in Lampasas ISD, the tract is described as accessible to Copperas Cove, Fort Hood, Lampasas and Austin. Septic installation and verification of legal access, utilities and the specific surveyed lot are needed.",
@@ -1860,7 +3812,7 @@
     },
     {
       "id": "mls-4501980",
-      "rank": 8,
+      "rank": 16,
       "score": 58,
       "title": "4772-1 County Road 340",
       "city": "Burnet",
@@ -2205,7 +4157,7 @@
         "https://www.landsearch.com/properties/county-road-4390-kempner-tx-76539/4537562",
         "https://www.saratogauwcd.org/new-well-information.html"
       ],
-      "rank": 9,
+      "rank": 17,
       "geo": {
         "lat": 31.0499,
         "lng": -98.0388,
@@ -2383,6 +4335,222 @@
       }
     },
     {
+      "id": "mls-6675364",
+      "title": "Oakview Lane · Lot 36",
+      "city": "Thrall",
+      "county": "Lee",
+      "zip": "76578",
+      "price": 190000,
+      "acres": 10.01,
+      "track": "raw",
+      "waterType": "well",
+      "water": "MLS lists well as source; installed/producing well not established",
+      "land": "Level/gentle slope and large trees advertised",
+      "access": "Asphalt/gravel; community trails advertised; private lot trails unverified",
+      "restrictions": "Oak View Ranch HOA $600 annually; obtain restrictions",
+      "flood": "Earlier MLS says no FEMA floodplain; independent overlay pending",
+      "tax": "$4 (2023 listing; wildlife valuation continuity unverified)",
+      "utilities": "Electricity available; septic required; verify water",
+      "parcelIds": [
+        "206823"
+      ],
+      "strengths": [
+        "Lower asking price, wooded-land potential in priority corridor",
+        "Same parcel and lot identified across listings",
+        "Fresh December listing after earlier marketing"
+      ],
+      "risks": [
+        "Community trails do not establish private trail network; confirm actual lot",
+        "Well field is not proof of a completed well",
+        "HOA restrictions and tax basis; county/coordinates need validation"
+      ],
+      "next": "Request recorded lot survey and restrictions, parcel ID county confirmation, water infrastructure and interior trail photos; independently map floodplain.",
+      "rank": 18,
+      "score": 55,
+      "status": "Active reported",
+      "url": "https://www.coldwellbankerhomes.com/austin-houston/tbd-oakview-ln/pid_74997276/",
+      "source": "Unlock MLS 6675364; prior 2114695",
+      "extraUrl": "https://tinsleyhomesforsale.com/listing/actris/2114695/Thrall/TBD-OakView-Lane/",
+      "diligenceSources": [
+        "https://www.coldwellbankerhomes.com/austin-houston/tbd-oakview-ln/pid_74997276/",
+        "https://tinsleyhomesforsale.com/listing/actris/2114695/Thrall/TBD-OakView-Lane/",
+        "https://www.compass.com/homedetails/Tbd-Tbd-Oakview-Ln-Thrall-TX-76578/1BZ9VP_pid/"
+      ],
+      "asOf": "2026-12-06",
+      "scoreRevision": "V3.4",
+      "screeningStatus": "Eligible",
+      "evidenceConfidence": "Preliminary listing / corroborating source screening; exact route, title, parcel-wide GIS and site conditions require independent verification.",
+      "geo": {
+        "lat": 30.43981,
+        "lng": -97.2137,
+        "source": "Zillow listing pin for Oakview Lane; verify lot 36",
+        "url": "https://www.zillow.com/homedetails/Oakview-Ln-Thrall-TX-76578/2054345019_zpid/",
+        "note": "Approximate listing or parcel map point; verify exact gate and offered boundaries."
+      },
+      "listing": {
+        "description": "Ten-acre Lot 36 in Oak View Ranch, Lee County, with trees and generally level terrain described in prior MLS. The December 4 listing uses a new MLS ID and advertises $190,000. HOA $600/year, community trails and well water source are listed, but existence of an equipped private well or interior trails is not established. Some syndication fields give Williamson County; current broker identifies Lee County.",
+        "sections": [
+          [
+            "Listing and location",
+            {
+              "MLS": "Unlock MLS 6675364; prior 2114695",
+              "Status": "Active reported; verify before visit",
+              "County": "Lee",
+              "Asking price": "$190,000"
+            }
+          ],
+          [
+            "Land and access",
+            {
+              "Acreage": "10.01 acres",
+              "Land": "Level/gentle slope and large trees advertised",
+              "Access": "Asphalt/gravel; community trails advertised; private lot trails unverified",
+              "Flood exposure": "Earlier MLS says no FEMA floodplain; independent overlay pending"
+            }
+          ],
+          [
+            "Utilities and improvements",
+            {
+              "Water": "MLS lists well as source; installed/producing well not established",
+              "Utilities": "Electricity available; septic required; verify water"
+            }
+          ],
+          [
+            "Financial, legal and documents",
+            {
+              "Tax": "$4 (2023 listing; wildlife valuation continuity unverified)",
+              "Restrictions": "Oak View Ranch HOA $600 annually; obtain restrictions",
+              "Parcel ID": "206823"
+            }
+          ]
+        ],
+        "history": [
+          [
+            "Dec 4, 2026",
+            "Listed under current MLS",
+            "$190,000"
+          ]
+        ],
+        "sourceLinks": [
+          [
+            "Primary listing",
+            "https://www.coldwellbankerhomes.com/austin-houston/tbd-oakview-ln/pid_74997276/"
+          ],
+          [
+            "Cross-check",
+            "https://tinsleyhomesforsale.com/listing/actris/2114695/Thrall/TBD-OakView-Lane/"
+          ],
+          [
+            "Additional evidence 3",
+            "https://www.compass.com/homedetails/Tbd-Tbd-Oakview-Ln-Thrall-TX-76578/1BZ9VP_pid/"
+          ]
+        ],
+        "reviewedOn": "2026-12-06"
+      },
+      "recreation": {
+        "rating": 2.5,
+        "internalAccess": "Community paths reported; no confirmed internal paths.",
+        "waterAccess": "No verified surface-water frontage.",
+        "sitePreparation": "Utilities, septic and future accommodation required; verify well.",
+        "roadAndTown": "Asphalt/gravel road, route pending.",
+        "evidence": "Current and previous MLS; earlier marketing start not precisely established.",
+        "asOf": "2026-12-06",
+        "note": "Qualitative screening, not a survey or inspection. Verify actual paths, permissions and safe access; no assumed development cost or discount."
+      },
+      "scoreRationale": "Interesting lower-price wooded tract, but avoid treating community paths and the well field as existing private improvements.",
+      "negotiation": {
+        "method": "N1",
+        "asOf": "2026-12-06",
+        "rating": 2,
+        "band": "Limited",
+        "evidenceCoveragePct": 35,
+        "firstObservedListing": "2026-12-04",
+        "latestObservedListingEntry": "2026-12-04",
+        "observedMarketingSpanDays": 2,
+        "daysSinceLatestObservedEntry": 2,
+        "firstObservedAsk": 190000,
+        "currentAsk": 190000,
+        "historicalReductionPct": null,
+        "explicitPriceCutCount": 0,
+        "latestPriceCutDate": null,
+        "daysSinceLatestCut": null,
+        "relisted": false,
+        "priorContractThenRelisted": false,
+        "signals": [
+          {
+            "key": "marketAge",
+            "label": "Observed marketing span",
+            "weight": 35,
+            "rating": 1,
+            "detail": "2 days since first observed listing (2026-12-04); not continuous active DOM."
+          },
+          {
+            "key": "priceReductions",
+            "label": "Price reductions",
+            "weight": 30,
+            "rating": null,
+            "detail": "0% below first observed ask of $190,000; 0 explicitly recorded price cut(s)."
+          },
+          {
+            "key": "relisting",
+            "label": "Relisting / contract history",
+            "weight": 15,
+            "rating": null,
+            "detail": "No qualifying relisting signal established in snapshot."
+          },
+          {
+            "key": "sellerFlexibility",
+            "label": "Seller flexibility",
+            "weight": 10,
+            "rating": null,
+            "detail": "No explicit seller signal documented."
+          },
+          {
+            "key": "localMarket",
+            "label": "Comparable market evidence",
+            "weight": 10,
+            "rating": null,
+            "detail": "No matched closed-sale/list-to-sale or segment-specific DOM evidence established."
+          }
+        ],
+        "flags": [],
+        "sourceLinks": [
+          [
+            "Primary listing",
+            "https://www.coldwellbankerhomes.com/austin-houston/tbd-oakview-ln/pid_74997276/"
+          ],
+          [
+            "Cross-check",
+            "https://tinsleyhomesforsale.com/listing/actris/2114695/Thrall/TBD-OakView-Lane/"
+          ],
+          [
+            "Additional evidence 3",
+            "https://www.compass.com/homedetails/Tbd-Tbd-Oakview-Ln-Thrall-TX-76578/1BZ9VP_pid/"
+          ]
+        ],
+        "note": "Heuristic leverage score, not probability of accepting an offer or an estimate of fair value. Listing snapshots may omit events; elapsed span is not MLS cumulative active days. Unknown signals are neutral. No assumed discount is included in economics."
+      },
+      "corridor": {
+        "rating": 5,
+        "band": "East / northeast priority",
+        "detail": "Community in the US-79/Taylor or eastbound US-290 search corridor; exact route and proximity to industrial development require independent verification."
+      },
+      "scoreBreakdown": {
+        "water": 2,
+        "beauty": 3.5,
+        "usable": 3,
+        "readiness": 1,
+        "recreation": 2.5,
+        "economics": 4,
+        "investment": 2.5,
+        "location": 2.5,
+        "ownership": 2,
+        "carrying": 3.5,
+        "negotiability": 2,
+        "corridor": 5
+      }
+    },
+    {
       "id": "mls-179563",
       "title": "119 County Road 107",
       "city": "Lampasas",
@@ -2438,7 +4606,7 @@
         "https://www.landsearch.com/properties/119-county-road-107-lampasas-tx-76550/5602186",
         "https://www.zillow.com/homedetails/119-County-Road-107-N-Lampasas-TX-76550/2081135611_zpid/"
       ],
-      "rank": 10,
+      "rank": 19,
       "geo": {
         "lat": 30.97,
         "lng": -98.3178,
@@ -2621,7 +4789,7 @@
     },
     {
       "id": "mls-8081558",
-      "rank": 11,
+      "rank": 20,
       "score": 57,
       "title": "12291 FM 2657 · Shady Oaks",
       "city": "Kempner",
@@ -2868,7 +5036,7 @@
     },
     {
       "id": "mls-626398",
-      "rank": 12,
+      "rank": 21,
       "score": 58,
       "title": "TBD CR 3061",
       "city": "Thorndale",
@@ -3172,7 +5340,7 @@
         "https://www.landsearch.com/properties/240-cummings-rd-thorndale-tx-76577/5364720",
         "https://www.coldwellbankerhomes.com/tx/thorndale/240-cummings-rd/pid_72188653/"
       ],
-      "rank": 13,
+      "rank": 22,
       "geo": {
         "lat": 30.7444,
         "lng": -97.2084,
@@ -3395,5 +5563,20 @@
   },
   "scoreRevision": "V3.4",
   "scoreRevisedOn": "2026-12-06",
-  "negotiationMethod": "N1: 35% observed listing span, 30% documented asking-price reduction, 15% relisting/contract history, 10% documented seller flexibility, 10% comparable market evidence. Unknowns score 2.5/5; evidence coverage is weight of established inputs, not a probability. Historical listing span includes possible gaps. Pending/stale status overrides action priority. No implied discount."
+  "negotiationMethod": "N1: 35% observed listing span, 30% documented asking-price reduction, 15% relisting/contract history, 10% documented seller flexibility, 10% comparable market evidence. Unknowns score 2.5/5; evidence coverage is weight of established inputs, not a probability. Historical listing span includes possible gaps. Pending/stale status overrides action priority. No implied discount.",
+  "lastDiscovery": {
+    "asOf": "2026-12-06",
+    "method": "Targeted east/northeast corridor search; separate broad land and improved-property queries with regional and listing-source cross-checks. New candidate-specific site access and negotiation evidence. Route and independent GIS verification pending for newly added properties.",
+    "addedIds": [
+      "mls-1981953",
+      "mls-1148245",
+      "mls-1522330",
+      "mls-7775127",
+      "mls-8400919",
+      "mls-4650541",
+      "mls-6675364",
+      "mls-5717660",
+      "mls-4453665"
+    ]
+  }
 }
