@@ -43,6 +43,17 @@ function calculateNegotiation(p,asOf){
   if(age!==null&&currentAge!==null&&age!==currentAge)flags.push("Relisting may reset portal DOM; observed span includes possible off-market gaps.");
   return {method:"N1",asOf:date,rating,band,evidenceCoveragePct:coverage,firstObservedListing:first,latestObservedListingEntry:last,observedMarketingSpanDays:age,daysSinceLatestObservedEntry:currentAge,firstObservedAsk:initial,currentAsk:p.price,historicalReductionPct:distinctPriceDates>=2?reduction:null,explicitPriceCutCount:cutDates.length,latestPriceCutDate:lastCut,daysSinceLatestCut:days(lastCut),relisted:historyRelisted,priorContractThenRelisted:priorContract,signals:evidence,flags,sourceLinks:p.listing?.sourceLinks||[],note:"Heuristic leverage score, not probability of accepting an offer or an estimate of fair value. Listing snapshots may omit events; elapsed span is not MLS cumulative active days. Unknown signals are neutral. No assumed discount is included in economics."};
 }
-const weights={"water":18,"beauty":18,"usable":9,"readiness":13,"economics":11,"investment":5,"location":7,"ownership":6,"carrying":3,"negotiability":10};
+const weights={"water":17,"beauty":17,"usable":8,"readiness":12,"economics":10,"investment":4,"location":7,"ownership":5,"carrying":3,"negotiability":10,"corridor":7};
 function weightedScore(b){for(const k of Object.keys(weights))if(!Number.isFinite(b[k])||b[k]<0||b[k]>5)throw Error("Invalid rating: "+k);return Math.round(Object.entries(weights).reduce((s,[k,w])=>s+w*b[k]/5,0));}
-module.exports={calculateNegotiation,weights,weightedScore};
+function corridorAssessment(p){
+ const city=String(p.city||"").toLowerCase().trim(),county=String(p.county||"").toLowerCase().split(/[;(]/)[0].trim(),lng=p.geo?.lng;
+ const core=["taylor","hutto","coupland","thrall","thorndale","rockdale","elgin","manor","mcdade","mc dade","paige","giddings","lexington","dime box"];
+ if(core.includes(city))return {rating:5,band:"East / northeast priority",detail:"Community in the US-79/Taylor or eastbound US-290 search corridor; exact route and proximity to industrial development require independent verification."};
+ if(county==="lee")return {rating:5,band:"East / northeast priority",detail:"Lee County eastbound search corridor; verify actual road access and driving time."};
+ if(county==="bastrop"||county==="milam"||(county==="williamson"&&Number.isFinite(lng)&&lng>=-97.65)||(county==="travis"&&Number.isFinite(lng)&&lng>=-97.55))return {rating:4,band:"East corridor",detail:"Eastern Central Texas search area (including the TX-71/Bastrop corridor); geographic screening, not an estimate of appreciation."};
+ if(county==="caldwell"||["lockhart","luling","dale"].includes(city))return {rating:3.5,band:"Southeast secondary",detail:"Southeastern secondary search corridor; assess travel time and property-specific quality."};
+ if(["burnet","lampasas","llano","blanco","gillespie","san saba","mason","coryell"].includes(county))return {rating:1.5,band:"West / northwest secondary",detail:"Outside the priority eastern corridors; remains eligible when intrinsic property quality and economics justify it."};
+ if(county)return {rating:2.5,band:"Other / secondary",detail:"No preferred eastern corridor match established; neutral geographic score."};
+ return {rating:2.5,band:"Unresolved",detail:"Insufficient reliable location information; neutral geographic score."};
+}
+module.exports={calculateNegotiation,corridorAssessment,weights,weightedScore};

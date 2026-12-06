@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "runId": "2026-12-06-v2",
   "asOf": "2026-12-06",
-  "scoreMethod": "V3.2 recreational acquisition fit (0–5 per category, weighted to 100). Natural beauty and usable terrain are separate dimensions. Readiness measures immediate recreational use (including functional infrastructure and accommodation capacity); economics measures price and remaining development burden, not a guaranteed appraisal. Unknown evidence receives neutral treatment, and confirmed scenic mismatch or pending/backup status is flagged separately. Location uses OSRM Cedar Park city-reference routes: <=45 min 5, <=60 4, <=75 3.5, <=90 2.5, >90 1, unknown 2.5. Older V2 scores retained. Other ratings are documented qualitative screening judgments, not mechanically derived from canopy or appraisal values. No flood safety inferred from unmapped areas; no parcel metrics from parent tracts. Personal ratings/notes remain separate. Negotiability is 10% of the overall score, with remaining weights scaled to 90%; current asking-price economics remain independent. N1: 35% observed listing span, 30% documented asking-price reduction, 15% relisting/contract history, 10% documented seller flexibility, 10% comparable market evidence. Unknowns score 2.5/5; evidence coverage is weight of established inputs, not a probability. Historical listing span includes possible gaps. Pending/stale status overrides action priority. No implied discount.",
+  "scoreMethod": "V3.3 recreational acquisition fit (0–5 per category, weighted to 100). Natural beauty and usable terrain are separate dimensions. Readiness measures immediate recreational use (including functional infrastructure and accommodation capacity); economics measures price and remaining development burden, not a guaranteed appraisal. Unknown evidence receives neutral treatment, and confirmed scenic mismatch or pending/backup status is flagged separately. Location uses OSRM Cedar Park city-reference routes: <=45 min 5, <=60 4, <=75 3.5, <=90 2.5, >90 1, unknown 2.5. Older V2 scores retained. Other ratings are documented qualitative screening judgments, not mechanically derived from canopy or appraisal values. No flood safety inferred from unmapped areas; no parcel metrics from parent tracts. Personal ratings/notes remain separate. Negotiability remains 10% of the overall score; current asking-price economics remain independent. N1: 35% observed listing span, 30% documented asking-price reduction, 15% relisting/contract history, 10% documented seller flexibility, 10% comparable market evidence. Unknowns score 2.5/5; evidence coverage is weight of established inputs, not a probability. Historical listing span includes possible gaps. Pending/stale status overrides action priority. No implied discount. Geographic corridor alignment is a separate 7% component, independent of the 7% drive-time score: prioritize east/northeast US-79/Taylor and US-290 corridors, then east TX-71/Bastrop; retain exceptional western candidates. Corridor is a preference heuristic, not predicted appreciation, exact highway proximity, or verified industrial influence. Other weights adjusted to total 100.",
   "criteria": [
     "10+ acres; exceptional features over acreage alone",
     "Target price $250,000 or less; flag premium exceptions",
@@ -12,13 +12,14 @@
     "Prefer attractive mixed woodland, mature trees, privacy, views and recreational character; mostly open cropland is normally low-fit, regardless of utility availability.",
     "Consider all acquisition tracks; recognize functioning utilities, condition, immediate usability and accommodation capacity; compare total cost to equivalent end state. Do not require a home or bedroom minimum.",
     "Flag pending/backup properties and scenic mismatches outside the active shortlist; retain them for review and potential changes.",
-    "Track observed listing age across listing IDs, price changes, relisting, contract history and documented seller flexibility; compare with similar closed sales and market times where available. Do not interpret historical reductions as additional guaranteed concessions."
+    "Track observed listing age across listing IDs, price changes, relisting, contract history and documented seller flexibility; compare with similar closed sales and market times where available. Do not interpret historical reductions as additional guaranteed concessions.",
+    "Search US-79/Taylor–Thrall–Thorndale–Rockdale and US-290/Manor–Elgin–McDade–Paige–Giddings plus Lexington and the TX-71/Bastrop–Smithville corridor with greater depth; western candidates remain eligible. Check industrial land use, infrastructure, utilities, traffic, flood and rural character; do not assume economic development guarantees appreciation."
   ],
   "candidates": [
     {
       "id": "mls-8022483",
       "rank": 1,
-      "score": 68,
+      "score": 69,
       "title": "221 Fawn Ridge Road",
       "city": "Cedar Creek",
       "county": "Bastrop",
@@ -66,7 +67,8 @@
         "location": 5,
         "ownership": 2.5,
         "carrying": 2,
-        "negotiability": 4.6
+        "negotiability": 4.6,
+        "corridor": 4
       },
       "evidenceConfidence": "Preliminary: MLS/broker claims corroborated where possible; no complete official parcel, title, utility, route or well verification",
       "asOf": "2026-12-06",
@@ -193,7 +195,7 @@
         ],
         "reviewedOn": "2026-12-06"
       },
-      "previousScore": 65,
+      "previousScore": 68,
       "previousScoreBreakdown": {
         "water": 3,
         "beauty": 4.5,
@@ -203,11 +205,12 @@
         "investment": 2.5,
         "location": 5,
         "ownership": 2.5,
-        "carrying": 2
+        "carrying": 2,
+        "negotiability": 4.6
       },
       "screeningStatus": "Eligible",
       "scoreRationale": "Matched 9.99-acre appraisal geometry, modeled canopy 41.6%, mapped SFHA 3.7%, and 45-minute city-reference drive. Verify surveyed 10+ acres, legal access, utility connection and reason for price reduction; slope remains unknown.",
-      "scoreRevision": "V3.2",
+      "scoreRevision": "V3.3",
       "gisEvidenceAsOf": "2026-12-06T19:33:50+00:00",
       "negotiationEvidence": {
         "sellerSignal": {
@@ -215,7 +218,7 @@
           "detail": "Listing snapshot describes a motivated seller willing to consider offers."
         }
       },
-      "previousScoreRevision": "V3.1",
+      "previousScoreRevision": "V3.2",
       "negotiation": {
         "method": "N1",
         "asOf": "2026-12-06",
@@ -294,6 +297,11 @@
           ]
         ],
         "note": "Heuristic leverage score, not probability of accepting an offer or an estimate of fair value. Listing snapshots may omit events; elapsed span is not MLS cumulative active days. Unknown signals are neutral. No assumed discount is included in economics."
+      },
+      "corridor": {
+        "rating": 4,
+        "band": "East corridor",
+        "detail": "Eastern Central Texas search area (including the TX-71/Bastrop corridor); geographic screening, not an estimate of appreciation."
       }
     },
     {
@@ -343,9 +351,10 @@
         "location": 2.5,
         "ownership": 3.5,
         "carrying": 3.5,
-        "negotiability": 2.3
+        "negotiability": 2.3,
+        "corridor": 1.5
       },
-      "score": 68,
+      "score": 65,
       "evidenceConfidence": "Preliminary: MLS/broker claims corroborated where possible; no complete official parcel, title, utility, route or well verification",
       "asOf": "2026-12-06",
       "diligenceSources": [
@@ -438,7 +447,7 @@
         ],
         "reviewedOn": "2026-12-06"
       },
-      "previousScore": 70,
+      "previousScore": 68,
       "previousScoreBreakdown": {
         "water": 4,
         "beauty": 3.5,
@@ -448,13 +457,14 @@
         "investment": 2.5,
         "location": 2.5,
         "ownership": 3.5,
-        "carrying": 3.5
+        "carrying": 3.5,
+        "negotiability": 2.3
       },
       "screeningStatus": "Eligible",
       "scoreRationale": "Newer 960 sq ft home, connected utilities reported; immediate use is attractive, but 2 bedrooms/1 bathroom limit capacity. Verify completion, wastewater and inspection. GIS shows 22.1% modeled canopy; FEMA coverage unavailable.",
-      "scoreRevision": "V3.2",
+      "scoreRevision": "V3.3",
       "gisEvidenceAsOf": "2026-12-06T19:33:50+00:00",
-      "previousScoreRevision": "V3.1",
+      "previousScoreRevision": "V3.2",
       "negotiation": {
         "method": "N1",
         "asOf": "2026-12-06",
@@ -522,12 +532,267 @@
           ]
         ],
         "note": "Heuristic leverage score, not probability of accepting an offer or an estimate of fair value. Listing snapshots may omit events; elapsed span is not MLS cumulative active days. Unknown signals are neutral. No assumed discount is included in economics."
+      },
+      "corridor": {
+        "rating": 1.5,
+        "band": "West / northwest secondary",
+        "detail": "Outside the priority eastern corridors; remains eligible when intrinsic property quality and economics justify it."
+      }
+    },
+    {
+      "id": "mls-6454122",
+      "rank": 3,
+      "score": 63,
+      "title": "314 FM 2571",
+      "city": "Smithville",
+      "county": "Bastrop",
+      "zip": "78957",
+      "price": 339000,
+      "acres": 10.1,
+      "status": "Active reported",
+      "waterType": "river",
+      "water": "Colorado River frontage; public water listed",
+      "land": "Mature pecans, pasture, river bluff",
+      "access": "Road frontage; vehicle access to river requires earthwork",
+      "restrictions": "Not verified",
+      "flood": "Front homesite advertised outside floodplain; verify remaining acreage",
+      "tax": "$117.74 (2026 listing); 10.10 acres out of 24.338-acre tract, verify tax allocation",
+      "utilities": "Public water and electricity available; no sewer",
+      "strengths": [
+        "Colorado River frontage",
+        "Mature pecans and productive pasture",
+        "Potential elevated homesite; low reported taxes"
+      ],
+      "risks": [
+        "Premium asking price; river bank access requires earthwork and no verified closed-sale comparisons",
+        "10.10 acres out of 24.338-acre tract; confirm exact survey, parcel and agricultural status",
+        "Confirm FEMA floodway and 1%/0.2% flood zones, bank stability, water connection and dry access"
+      ],
+      "next": "Obtain survey and elevation/bank profile; confirm feasible safe river access and written utility quote before valuing premium.",
+      "url": "https://www.coldwellbankerhomes.com/tx/smithville/314-fm-2571/pid_71877719/",
+      "source": "Coldwell Banker / Unlock MLS 6454122",
+      "extraUrl": "https://www.realtor.com/realestateandhomes-detail/314-FM-2571_Smithville_TX_78957_M96713-75513",
+      "parcelIds": [
+        "22238 (parent/tract identity to verify)"
+      ],
+      "diligenceSources": [
+        "https://www.coldwellbankerhomes.com/tx/smithville/314-fm-2571/pid_71877719/",
+        "https://www.realtor.com/realestateandhomes-detail/314-FM-2571_Smithville_TX_78957_M96713-75513"
+      ],
+      "pilotScore": 66,
+      "scoreBreakdown": {
+        "water": 4,
+        "beauty": 4.5,
+        "usable": 2.5,
+        "readiness": 1,
+        "economics": 2,
+        "investment": 3,
+        "location": 3.5,
+        "ownership": 2.5,
+        "carrying": 3.5,
+        "negotiability": 3.2,
+        "corridor": 4
+      },
+      "evidenceConfidence": "Preliminary: MLS/broker claims corroborated where possible; no complete official parcel, title, utility, route or well verification",
+      "asOf": "2026-12-06",
+      "track": "premium raw",
+      "geo": {
+        "lat": 30.021072,
+        "lng": -97.178576,
+        "source": "Redfin · MLS 6454122 listing map center",
+        "url": "https://www.redfin.com/TX/Smithville/314-FM-2571-78957/home/172621343",
+        "note": "Advertised lot is carved from a larger tract. Listing pin does not establish the precise ten-acre boundary, river frontage length or safe building envelope."
+      },
+      "listing": {
+        "description": "This 10.1-acre agricultural property lies near Smithville and backs onto the Colorado River. The seller describes a prospective home site toward the road outside the floodplain, with utilities available nearby. Mature pecans and Coastal Bermuda pasture may support livestock, horses or cattle. The river is presented as a recreation resource for fishing and wildlife observation; deer and other wildlife are reported. Driving a vehicle down to the river would require grading or other earthwork. The agent promotes the property's mixed agricultural, residential and recreational potential and its proximity to Smithville and Austin.",
+        "sections": [
+          [
+            "Listing and location",
+            {
+              "MLS": "Unlock MLS 6454122",
+              "Property type": "Vacant land",
+              "Status": "Active reported",
+              "Listed": "Jun 9, 2026",
+              "Updated / price change": "Oct 19, 2026",
+              "County": "Bastrop",
+              "Subdivision": "Gazley, Thomas J",
+              "MLS area": "SV",
+              "Brokerage": "Brook Hurta Real Estate",
+              "Listing agent": "Cory Williams · 512-517-4707",
+              "Photos in source": "21"
+            }
+          ],
+          [
+            "Land and access",
+            {
+              "Lot size": "10.1 acres · 439,956 sq ft",
+              "Lot features": "Agricultural, bluff, farm, medium-sized trees",
+              "Views": "Pasture, river, woodland",
+              "Waterfront": "Colorado River; water view",
+              "Current / proposed use": "Livestock and recreation",
+              "River access": "Vehicle access requires earthwork",
+              "Flood exposure": "Roadside home site advertised outside floodplain; verify entire tract",
+              "Directions": "From Hwy 71 west take Loop 230 / Hwy 95 toward Smithville, continue to FM 2571, turn right; property is on the right."
+            }
+          ],
+          [
+            "Utilities and improvements",
+            {
+              "Water": "Public available; actual meter unverified",
+              "Electricity": "Available",
+              "Sewer": "None; unavailable",
+              "Other structures": "None",
+              "Community amenities": "None"
+            }
+          ],
+          [
+            "Financial, legal and documents",
+            {
+              "Annual tax": "$117.74 (2026 listing figure)",
+              "Assessed value": "$8,003 per listing (verify valuation / parent tract)",
+              "Financing": "Cash, conventional, Texas Vet",
+              "Parcel ID": "22238 (larger parent parcel)",
+              "Legal description": "10.10 acres out of a 24.338 Acre Tract in the Thomas Gazley Survey, A-33, Bastrop County, TX",
+              "Available documents": "Aerial and survey",
+              "Special conditions": "Standard"
+            }
+          ],
+          [
+            "Schools",
+            {
+              "District": "Smithville ISD",
+              "Elementary / middle / high": "Smithville"
+            }
+          ]
+        ],
+        "history": [
+          [
+            "Oct 19, 2026",
+            "Price reduced",
+            "$339,000"
+          ],
+          [
+            "Jun 9, 2026",
+            "Listed",
+            "$359,000"
+          ]
+        ],
+        "sourceLinks": [
+          [
+            "Redfin · current MLS listing and location",
+            "https://www.redfin.com/TX/Smithville/314-FM-2571-78957/home/172621343"
+          ],
+          [
+            "Coldwell Banker · property facts and legal description",
+            "https://www.coldwellbankerhomes.com/tx/smithville/314-fm-2571/pid_71877719/"
+          ],
+          [
+            "Realtor.com · updated asking price",
+            "https://www.realtor.com/realestateandhomes-detail/314-FM-2571_Smithville_TX_78957_M96713-75513"
+          ]
+        ],
+        "reviewedOn": "2026-12-06"
+      },
+      "previousScore": 62,
+      "previousScoreBreakdown": {
+        "water": 4,
+        "beauty": 4.5,
+        "usable": 2.5,
+        "readiness": 1,
+        "economics": 2,
+        "investment": 3,
+        "location": 3.5,
+        "ownership": 2.5,
+        "carrying": 3.5,
+        "negotiability": 3.2
+      },
+      "screeningStatus": "Eligible",
+      "scoreRationale": "Pecan trees, river and pasture offer exceptional character; high price, bank access work and parent tract mismatch constrain value.",
+      "scoreRevision": "V3.3",
+      "gisEvidenceAsOf": "2026-12-06T19:33:50+00:00",
+      "previousScoreRevision": "V3.2",
+      "negotiation": {
+        "method": "N1",
+        "asOf": "2026-12-06",
+        "rating": 3.2,
+        "band": "Moderate",
+        "evidenceCoveragePct": 65,
+        "firstObservedListing": "2026-06-09",
+        "latestObservedListingEntry": "2026-06-09",
+        "observedMarketingSpanDays": 180,
+        "daysSinceLatestObservedEntry": 180,
+        "firstObservedAsk": 359000,
+        "currentAsk": 339000,
+        "historicalReductionPct": 5.6,
+        "explicitPriceCutCount": 1,
+        "latestPriceCutDate": "2026-10-19",
+        "daysSinceLatestCut": 48,
+        "relisted": false,
+        "priorContractThenRelisted": false,
+        "signals": [
+          {
+            "key": "marketAge",
+            "label": "Observed marketing span",
+            "weight": 35,
+            "rating": 4,
+            "detail": "180 days since first observed listing (2026-06-09); not continuous active DOM."
+          },
+          {
+            "key": "priceReductions",
+            "label": "Price reductions",
+            "weight": 30,
+            "rating": 3,
+            "detail": "5.6% below first observed ask of $359,000; 1 explicitly recorded price cut(s)."
+          },
+          {
+            "key": "relisting",
+            "label": "Relisting / contract history",
+            "weight": 15,
+            "rating": null,
+            "detail": "No qualifying relisting signal established in snapshot."
+          },
+          {
+            "key": "sellerFlexibility",
+            "label": "Seller flexibility",
+            "weight": 10,
+            "rating": null,
+            "detail": "No explicit seller signal documented."
+          },
+          {
+            "key": "localMarket",
+            "label": "Comparable market evidence",
+            "weight": 10,
+            "rating": null,
+            "detail": "No matched closed-sale/list-to-sale or segment-specific DOM evidence established."
+          }
+        ],
+        "flags": [],
+        "sourceLinks": [
+          [
+            "Redfin · current MLS listing and location",
+            "https://www.redfin.com/TX/Smithville/314-FM-2571-78957/home/172621343"
+          ],
+          [
+            "Coldwell Banker · property facts and legal description",
+            "https://www.coldwellbankerhomes.com/tx/smithville/314-fm-2571/pid_71877719/"
+          ],
+          [
+            "Realtor.com · updated asking price",
+            "https://www.realtor.com/realestateandhomes-detail/314-FM-2571_Smithville_TX_78957_M96713-75513"
+          ]
+        ],
+        "note": "Heuristic leverage score, not probability of accepting an offer or an estimate of fair value. Listing snapshots may omit events; elapsed span is not MLS cumulative active days. Unknown signals are neutral. No assumed discount is included in economics."
+      },
+      "corridor": {
+        "rating": 4,
+        "band": "East corridor",
+        "detail": "Eastern Central Texas search area (including the TX-71/Bastrop corridor); geographic screening, not an estimate of appreciation."
       }
     },
     {
       "id": "mls-620504",
-      "rank": 3,
-      "score": 65,
+      "rank": 4,
+      "score": 63,
       "title": "2099 FM 2313",
       "city": "Kempner",
       "county": "Lampasas",
@@ -580,7 +845,8 @@
         "location": 3.5,
         "ownership": 2.5,
         "carrying": 3,
-        "negotiability": 3.1
+        "negotiability": 3.1,
+        "corridor": 1.5
       },
       "evidenceConfidence": "Preliminary: MLS/broker claims corroborated where possible; no complete official parcel, title, utility, route or well verification",
       "asOf": "2026-12-06",
@@ -682,13 +948,14 @@
         "investment": 3,
         "location": 3.5,
         "ownership": 2.5,
-        "carrying": 3
+        "carrying": 3,
+        "negotiability": 3.1
       },
       "screeningStatus": "Eligible",
       "scoreRationale": "River and woodland add recreational appeal; modeled canopy 26.5%, gentle slope samples 97.7%. River divides the two tracts; FEMA mapping unavailable, and actual access and utility connections remain unverified.",
-      "scoreRevision": "V3.2",
+      "scoreRevision": "V3.3",
       "gisEvidenceAsOf": "2026-12-06T19:33:50+00:00",
-      "previousScoreRevision": "V3.1",
+      "previousScoreRevision": "V3.2",
       "negotiation": {
         "method": "N1",
         "asOf": "2026-12-06",
@@ -756,12 +1023,17 @@
           ]
         ],
         "note": "Heuristic leverage score, not probability of accepting an offer or an estimate of fair value. Listing snapshots may omit events; elapsed span is not MLS cumulative active days. Unknown signals are neutral. No assumed discount is included in economics."
+      },
+      "corridor": {
+        "rating": 1.5,
+        "band": "West / northwest secondary",
+        "detail": "Outside the priority eastern corridors; remains eligible when intrinsic property quality and economics justify it."
       }
     },
     {
       "id": "mls-8108081",
-      "rank": 4,
-      "score": 65,
+      "rank": 5,
+      "score": 63,
       "title": "Lot 1 Bluestem Lane",
       "city": "Lampasas",
       "county": "Burnet",
@@ -811,7 +1083,8 @@
         "location": 3.5,
         "ownership": 3,
         "carrying": 4,
-        "negotiability": 4.5
+        "negotiability": 4.5,
+        "corridor": 1.5
       },
       "evidenceConfidence": "Preliminary: MLS/broker claims corroborated where possible; no complete official parcel, title, utility, route or well verification",
       "asOf": "2026-12-06",
@@ -925,7 +1198,7 @@
         ],
         "reviewedOn": "2026-12-06"
       },
-      "previousScore": 62,
+      "previousScore": 65,
       "previousScoreBreakdown": {
         "water": 3,
         "beauty": 4,
@@ -935,13 +1208,14 @@
         "investment": 2.5,
         "location": 3.5,
         "ownership": 3,
-        "carrying": 4
+        "carrying": 4,
+        "negotiability": 4.5
       },
       "screeningStatus": "Eligible",
       "scoreRationale": "Reported substantial tree cover, drilled well, attractive acreage and reduced price. Pump, yield, utilities, exact parcel and flood exposure remain unverified.",
-      "scoreRevision": "V3.2",
+      "scoreRevision": "V3.3",
       "gisEvidenceAsOf": "2026-12-06T19:33:50+00:00",
-      "previousScoreRevision": "V3.1",
+      "previousScoreRevision": "V3.2",
       "negotiation": {
         "method": "N1",
         "asOf": "2026-12-06",
@@ -1013,6 +1287,11 @@
           ]
         ],
         "note": "Heuristic leverage score, not probability of accepting an offer or an estimate of fair value. Listing snapshots may omit events; elapsed span is not MLS cumulative active days. Unknown signals are neutral. No assumed discount is included in economics."
+      },
+      "corridor": {
+        "rating": 1.5,
+        "band": "West / northwest secondary",
+        "detail": "Outside the priority eastern corridors; remains eligible when intrinsic property quality and economics justify it."
       }
     },
     {
@@ -1057,16 +1336,17 @@
         "location": 3.5,
         "ownership": 2.5,
         "carrying": 2.5,
-        "negotiability": 3.3
+        "negotiability": 3.3,
+        "corridor": 1.5
       },
-      "score": 63,
+      "score": 61,
       "evidenceConfidence": "Preliminary: MLS/broker claims corroborated where possible; no complete official parcel, title, utility, route or well verification",
       "asOf": "2026-12-06",
       "diligenceSources": [
         "https://www.redfin.com/TX/Kempner/770-Private-Road-3447-76539/home/136496449",
         "https://www.landsearch.com/properties/770-private-rd-3447-kempner-tx-76539/5101170"
       ],
-      "rank": 5,
+      "rank": 6,
       "geo": {
         "lat": 31.1235,
         "lng": -98.0988,
@@ -1180,13 +1460,14 @@
         "investment": 2.5,
         "location": 3.5,
         "ownership": 2.5,
-        "carrying": 2.5
+        "carrying": 2.5,
+        "negotiability": 3.3
       },
       "screeningStatus": "Eligible",
       "scoreRationale": "3 bedrooms/2 baths, workshop and established utilities offer practical weekend capacity. Older manufactured home condition is unknown; modeled canopy 12.2%, FEMA coverage unavailable and appraisal acreage differs from listing.",
-      "scoreRevision": "V3.2",
+      "scoreRevision": "V3.3",
       "gisEvidenceAsOf": "2026-12-06T19:33:50+00:00",
-      "previousScoreRevision": "V3.1",
+      "previousScoreRevision": "V3.2",
       "negotiation": {
         "method": "N1",
         "asOf": "2026-12-06",
@@ -1257,255 +1538,17 @@
           ]
         ],
         "note": "Heuristic leverage score, not probability of accepting an offer or an estimate of fair value. Listing snapshots may omit events; elapsed span is not MLS cumulative active days. Unknown signals are neutral. No assumed discount is included in economics."
-      }
-    },
-    {
-      "id": "mls-6454122",
-      "rank": 6,
-      "score": 62,
-      "title": "314 FM 2571",
-      "city": "Smithville",
-      "county": "Bastrop",
-      "zip": "78957",
-      "price": 339000,
-      "acres": 10.1,
-      "status": "Active reported",
-      "waterType": "river",
-      "water": "Colorado River frontage; public water listed",
-      "land": "Mature pecans, pasture, river bluff",
-      "access": "Road frontage; vehicle access to river requires earthwork",
-      "restrictions": "Not verified",
-      "flood": "Front homesite advertised outside floodplain; verify remaining acreage",
-      "tax": "$117.74 (2026 listing); 10.10 acres out of 24.338-acre tract, verify tax allocation",
-      "utilities": "Public water and electricity available; no sewer",
-      "strengths": [
-        "Colorado River frontage",
-        "Mature pecans and productive pasture",
-        "Potential elevated homesite; low reported taxes"
-      ],
-      "risks": [
-        "Premium asking price; river bank access requires earthwork and no verified closed-sale comparisons",
-        "10.10 acres out of 24.338-acre tract; confirm exact survey, parcel and agricultural status",
-        "Confirm FEMA floodway and 1%/0.2% flood zones, bank stability, water connection and dry access"
-      ],
-      "next": "Obtain survey and elevation/bank profile; confirm feasible safe river access and written utility quote before valuing premium.",
-      "url": "https://www.coldwellbankerhomes.com/tx/smithville/314-fm-2571/pid_71877719/",
-      "source": "Coldwell Banker / Unlock MLS 6454122",
-      "extraUrl": "https://www.realtor.com/realestateandhomes-detail/314-FM-2571_Smithville_TX_78957_M96713-75513",
-      "parcelIds": [
-        "22238 (parent/tract identity to verify)"
-      ],
-      "diligenceSources": [
-        "https://www.coldwellbankerhomes.com/tx/smithville/314-fm-2571/pid_71877719/",
-        "https://www.realtor.com/realestateandhomes-detail/314-FM-2571_Smithville_TX_78957_M96713-75513"
-      ],
-      "pilotScore": 66,
-      "scoreBreakdown": {
-        "water": 4,
-        "beauty": 4.5,
-        "usable": 2.5,
-        "readiness": 1,
-        "economics": 2,
-        "investment": 3,
-        "location": 3.5,
-        "ownership": 2.5,
-        "carrying": 3.5,
-        "negotiability": 3.2
       },
-      "evidenceConfidence": "Preliminary: MLS/broker claims corroborated where possible; no complete official parcel, title, utility, route or well verification",
-      "asOf": "2026-12-06",
-      "track": "premium raw",
-      "geo": {
-        "lat": 30.021072,
-        "lng": -97.178576,
-        "source": "Redfin · MLS 6454122 listing map center",
-        "url": "https://www.redfin.com/TX/Smithville/314-FM-2571-78957/home/172621343",
-        "note": "Advertised lot is carved from a larger tract. Listing pin does not establish the precise ten-acre boundary, river frontage length or safe building envelope."
-      },
-      "listing": {
-        "description": "This 10.1-acre agricultural property lies near Smithville and backs onto the Colorado River. The seller describes a prospective home site toward the road outside the floodplain, with utilities available nearby. Mature pecans and Coastal Bermuda pasture may support livestock, horses or cattle. The river is presented as a recreation resource for fishing and wildlife observation; deer and other wildlife are reported. Driving a vehicle down to the river would require grading or other earthwork. The agent promotes the property's mixed agricultural, residential and recreational potential and its proximity to Smithville and Austin.",
-        "sections": [
-          [
-            "Listing and location",
-            {
-              "MLS": "Unlock MLS 6454122",
-              "Property type": "Vacant land",
-              "Status": "Active reported",
-              "Listed": "Jun 9, 2026",
-              "Updated / price change": "Oct 19, 2026",
-              "County": "Bastrop",
-              "Subdivision": "Gazley, Thomas J",
-              "MLS area": "SV",
-              "Brokerage": "Brook Hurta Real Estate",
-              "Listing agent": "Cory Williams · 512-517-4707",
-              "Photos in source": "21"
-            }
-          ],
-          [
-            "Land and access",
-            {
-              "Lot size": "10.1 acres · 439,956 sq ft",
-              "Lot features": "Agricultural, bluff, farm, medium-sized trees",
-              "Views": "Pasture, river, woodland",
-              "Waterfront": "Colorado River; water view",
-              "Current / proposed use": "Livestock and recreation",
-              "River access": "Vehicle access requires earthwork",
-              "Flood exposure": "Roadside home site advertised outside floodplain; verify entire tract",
-              "Directions": "From Hwy 71 west take Loop 230 / Hwy 95 toward Smithville, continue to FM 2571, turn right; property is on the right."
-            }
-          ],
-          [
-            "Utilities and improvements",
-            {
-              "Water": "Public available; actual meter unverified",
-              "Electricity": "Available",
-              "Sewer": "None; unavailable",
-              "Other structures": "None",
-              "Community amenities": "None"
-            }
-          ],
-          [
-            "Financial, legal and documents",
-            {
-              "Annual tax": "$117.74 (2026 listing figure)",
-              "Assessed value": "$8,003 per listing (verify valuation / parent tract)",
-              "Financing": "Cash, conventional, Texas Vet",
-              "Parcel ID": "22238 (larger parent parcel)",
-              "Legal description": "10.10 acres out of a 24.338 Acre Tract in the Thomas Gazley Survey, A-33, Bastrop County, TX",
-              "Available documents": "Aerial and survey",
-              "Special conditions": "Standard"
-            }
-          ],
-          [
-            "Schools",
-            {
-              "District": "Smithville ISD",
-              "Elementary / middle / high": "Smithville"
-            }
-          ]
-        ],
-        "history": [
-          [
-            "Oct 19, 2026",
-            "Price reduced",
-            "$339,000"
-          ],
-          [
-            "Jun 9, 2026",
-            "Listed",
-            "$359,000"
-          ]
-        ],
-        "sourceLinks": [
-          [
-            "Redfin · current MLS listing and location",
-            "https://www.redfin.com/TX/Smithville/314-FM-2571-78957/home/172621343"
-          ],
-          [
-            "Coldwell Banker · property facts and legal description",
-            "https://www.coldwellbankerhomes.com/tx/smithville/314-fm-2571/pid_71877719/"
-          ],
-          [
-            "Realtor.com · updated asking price",
-            "https://www.realtor.com/realestateandhomes-detail/314-FM-2571_Smithville_TX_78957_M96713-75513"
-          ]
-        ],
-        "reviewedOn": "2026-12-06"
-      },
-      "previousScore": 61,
-      "previousScoreBreakdown": {
-        "water": 4,
-        "beauty": 4.5,
-        "usable": 2.5,
-        "readiness": 1,
-        "economics": 2,
-        "investment": 3,
-        "location": 3.5,
-        "ownership": 2.5,
-        "carrying": 3.5
-      },
-      "screeningStatus": "Eligible",
-      "scoreRationale": "Pecan trees, river and pasture offer exceptional character; high price, bank access work and parent tract mismatch constrain value.",
-      "scoreRevision": "V3.2",
-      "gisEvidenceAsOf": "2026-12-06T19:33:50+00:00",
-      "previousScoreRevision": "V3.1",
-      "negotiation": {
-        "method": "N1",
-        "asOf": "2026-12-06",
-        "rating": 3.2,
-        "band": "Moderate",
-        "evidenceCoveragePct": 65,
-        "firstObservedListing": "2026-06-09",
-        "latestObservedListingEntry": "2026-06-09",
-        "observedMarketingSpanDays": 180,
-        "daysSinceLatestObservedEntry": 180,
-        "firstObservedAsk": 359000,
-        "currentAsk": 339000,
-        "historicalReductionPct": 5.6,
-        "explicitPriceCutCount": 1,
-        "latestPriceCutDate": "2026-10-19",
-        "daysSinceLatestCut": 48,
-        "relisted": false,
-        "priorContractThenRelisted": false,
-        "signals": [
-          {
-            "key": "marketAge",
-            "label": "Observed marketing span",
-            "weight": 35,
-            "rating": 4,
-            "detail": "180 days since first observed listing (2026-06-09); not continuous active DOM."
-          },
-          {
-            "key": "priceReductions",
-            "label": "Price reductions",
-            "weight": 30,
-            "rating": 3,
-            "detail": "5.6% below first observed ask of $359,000; 1 explicitly recorded price cut(s)."
-          },
-          {
-            "key": "relisting",
-            "label": "Relisting / contract history",
-            "weight": 15,
-            "rating": null,
-            "detail": "No qualifying relisting signal established in snapshot."
-          },
-          {
-            "key": "sellerFlexibility",
-            "label": "Seller flexibility",
-            "weight": 10,
-            "rating": null,
-            "detail": "No explicit seller signal documented."
-          },
-          {
-            "key": "localMarket",
-            "label": "Comparable market evidence",
-            "weight": 10,
-            "rating": null,
-            "detail": "No matched closed-sale/list-to-sale or segment-specific DOM evidence established."
-          }
-        ],
-        "flags": [],
-        "sourceLinks": [
-          [
-            "Redfin · current MLS listing and location",
-            "https://www.redfin.com/TX/Smithville/314-FM-2571-78957/home/172621343"
-          ],
-          [
-            "Coldwell Banker · property facts and legal description",
-            "https://www.coldwellbankerhomes.com/tx/smithville/314-fm-2571/pid_71877719/"
-          ],
-          [
-            "Realtor.com · updated asking price",
-            "https://www.realtor.com/realestateandhomes-detail/314-FM-2571_Smithville_TX_78957_M96713-75513"
-          ]
-        ],
-        "note": "Heuristic leverage score, not probability of accepting an offer or an estimate of fair value. Listing snapshots may omit events; elapsed span is not MLS cumulative active days. Unknown signals are neutral. No assumed discount is included in economics."
+      "corridor": {
+        "rating": 1.5,
+        "band": "West / northwest secondary",
+        "detail": "Outside the priority eastern corridors; remains eligible when intrinsic property quality and economics justify it."
       }
     },
     {
       "id": "mls-4501980",
       "rank": 7,
-      "score": 61,
+      "score": 59,
       "title": "4772-1 County Road 340",
       "city": "Burnet",
       "county": "Burnet",
@@ -1555,7 +1598,8 @@
         "location": 4,
         "ownership": 3,
         "carrying": 3,
-        "negotiability": 4.1
+        "negotiability": 4.1,
+        "corridor": 1.5
       },
       "evidenceConfidence": "Preliminary: MLS/broker claims corroborated where possible; no complete official parcel, title, utility, route or well verification",
       "asOf": "2026-12-06",
@@ -1680,7 +1724,7 @@
         ],
         "reviewedOn": "2026-12-06"
       },
-      "previousScore": 59,
+      "previousScore": 61,
       "previousScoreBreakdown": {
         "water": 3.5,
         "beauty": 2.5,
@@ -1690,11 +1734,12 @@
         "investment": 3,
         "location": 4,
         "ownership": 3,
-        "carrying": 3
+        "carrying": 3,
+        "negotiability": 4.1
       },
       "screeningStatus": "Eligible",
       "scoreRationale": "Well and gate offer a head start, but the $210k price still leaves substantial development work. Moderate scenic fit. Level terrain/no floodplain are listing claims; CAD returned the 129.15-acre parent, not the offered tract.",
-      "scoreRevision": "V3.2",
+      "scoreRevision": "V3.3",
       "gisEvidenceAsOf": "2026-12-06T19:33:50+00:00",
       "negotiationEvidence": {
         "sellerSignal": {
@@ -1702,7 +1747,7 @@
           "detail": "Seller financing advertised; signals possible flexibility on terms, not proof of flexibility on price."
         }
       },
-      "previousScoreRevision": "V3.1",
+      "previousScoreRevision": "V3.2",
       "negotiation": {
         "method": "N1",
         "asOf": "2026-12-06",
@@ -1774,6 +1819,11 @@
           ]
         ],
         "note": "Heuristic leverage score, not probability of accepting an offer or an estimate of fair value. Listing snapshots may omit events; elapsed span is not MLS cumulative active days. Unknown signals are neutral. No assumed discount is included in economics."
+      },
+      "corridor": {
+        "rating": 1.5,
+        "band": "West / northwest secondary",
+        "detail": "Outside the priority eastern corridors; remains eligible when intrinsic property quality and economics justify it."
       }
     },
     {
@@ -1823,9 +1873,10 @@
         "location": 2.5,
         "ownership": 2.5,
         "carrying": 3,
-        "negotiability": 3
+        "negotiability": 3,
+        "corridor": 1.5
       },
-      "score": 60,
+      "score": 58,
       "evidenceConfidence": "Preliminary: MLS/broker claims corroborated where possible; no complete official parcel, title, utility, route or well verification",
       "asOf": "2026-12-06",
       "diligenceSources": [
@@ -1916,13 +1967,14 @@
         "investment": 2.5,
         "location": 2.5,
         "ownership": 2.5,
-        "carrying": 3
+        "carrying": 3,
+        "negotiability": 3
       },
       "screeningStatus": "Eligible",
       "scoreRationale": "Heavily wooded acreage advertised at attractive price; no dependable parcel location or confirmed installed water meter. Scenic fit based on listing only.",
-      "scoreRevision": "V3.2",
+      "scoreRevision": "V3.3",
       "gisEvidenceAsOf": "2026-12-06T19:33:50+00:00",
-      "previousScoreRevision": "V3.1",
+      "previousScoreRevision": "V3.2",
       "negotiation": {
         "method": "N1",
         "asOf": "2026-12-06",
@@ -1994,6 +2046,11 @@
           ]
         ],
         "note": "Heuristic leverage score, not probability of accepting an offer or an estimate of fair value. Listing snapshots may omit events; elapsed span is not MLS cumulative active days. Unknown signals are neutral. No assumed discount is included in economics."
+      },
+      "corridor": {
+        "rating": 1.5,
+        "band": "West / northwest secondary",
+        "detail": "Outside the priority eastern corridors; remains eligible when intrinsic property quality and economics justify it."
       }
     },
     {
@@ -2039,9 +2096,10 @@
         "location": 3.5,
         "ownership": 2.5,
         "carrying": 3,
-        "negotiability": 3.1
+        "negotiability": 3.1,
+        "corridor": 1.5
       },
-      "score": 56,
+      "score": 54,
       "evidenceConfidence": "Preliminary: MLS/broker claims corroborated where possible; no complete official parcel, title, utility, route or well verification",
       "asOf": "2026-12-06",
       "diligenceSources": [
@@ -2124,7 +2182,7 @@
       "parcelIds": [
         "14436 (parent listing ID)"
       ],
-      "previousScore": 55,
+      "previousScore": 56,
       "previousScoreBreakdown": {
         "water": 2,
         "beauty": 4,
@@ -2134,13 +2192,14 @@
         "investment": 2.5,
         "location": 3.5,
         "ownership": 2.5,
-        "carrying": 3
+        "carrying": 3,
+        "negotiability": 3.1
       },
       "screeningStatus": "Eligible",
       "scoreRationale": "Wooded hilltop and views advertised; untested old well, stale listing, parent parcel mismatch and unconfirmed power/access reduce readiness.",
-      "scoreRevision": "V3.2",
+      "scoreRevision": "V3.3",
       "gisEvidenceAsOf": "2026-12-06T19:33:50+00:00",
-      "previousScoreRevision": "V3.1",
+      "previousScoreRevision": "V3.2",
       "negotiation": {
         "method": "N1",
         "asOf": "2026-12-06",
@@ -2206,6 +2265,11 @@
           ]
         ],
         "note": "Heuristic leverage score, not probability of accepting an offer or an estimate of fair value. Listing snapshots may omit events; elapsed span is not MLS cumulative active days. Unknown signals are neutral. No assumed discount is included in economics."
+      },
+      "corridor": {
+        "rating": 1.5,
+        "band": "West / northwest secondary",
+        "detail": "Outside the priority eastern corridors; remains eligible when intrinsic property quality and economics justify it."
       }
     },
     {
@@ -2253,9 +2317,10 @@
         "location": 3.5,
         "ownership": 3,
         "carrying": 3.5,
-        "negotiability": 2.3
+        "negotiability": 2.3,
+        "corridor": 1.5
       },
-      "score": 59,
+      "score": 57,
       "evidenceConfidence": "Preliminary: MLS/broker claims corroborated where possible; no complete official parcel, title, utility, route or well verification",
       "asOf": "2026-12-06",
       "diligenceSources": [
@@ -2342,7 +2407,7 @@
         ],
         "reviewedOn": "2026-12-06"
       },
-      "previousScore": 61,
+      "previousScore": 59,
       "previousScoreBreakdown": {
         "water": 1.5,
         "beauty": 4.5,
@@ -2352,13 +2417,14 @@
         "investment": 2.5,
         "location": 3.5,
         "ownership": 3,
-        "carrying": 3.5
+        "carrying": 3.5,
+        "negotiability": 2.3
       },
       "screeningStatus": "Availability watch",
       "scoreRationale": "Wooded acreage, views, small cabin and power provide a useful base; 456 sq ft and rainwater-only service limit immediate capacity. Backup offers only; parcel unresolved.",
-      "scoreRevision": "V3.2",
+      "scoreRevision": "V3.3",
       "gisEvidenceAsOf": "2026-12-06T19:33:50+00:00",
-      "previousScoreRevision": "V3.1",
+      "previousScoreRevision": "V3.2",
       "negotiation": {
         "method": "N1",
         "asOf": "2026-12-06",
@@ -2424,12 +2490,17 @@
           ]
         ],
         "note": "Heuristic leverage score, not probability of accepting an offer or an estimate of fair value. Listing snapshots may omit events; elapsed span is not MLS cumulative active days. Unknown signals are neutral. No assumed discount is included in economics."
+      },
+      "corridor": {
+        "rating": 1.5,
+        "band": "West / northwest secondary",
+        "detail": "Outside the priority eastern corridors; remains eligible when intrinsic property quality and economics justify it."
       }
     },
     {
       "id": "mls-8081558",
       "rank": 11,
-      "score": 59,
+      "score": 57,
       "title": "12291 FM 2657 · Shady Oaks",
       "city": "Kempner",
       "county": "Burnet",
@@ -2477,7 +2548,8 @@
         "location": 4,
         "ownership": 3,
         "carrying": 3,
-        "negotiability": 2.5
+        "negotiability": 2.5,
+        "corridor": 1.5
       },
       "evidenceConfidence": "Preliminary: MLS/broker claims corroborated where possible; no complete official parcel, title, utility, route or well verification",
       "asOf": "2026-12-06",
@@ -2566,7 +2638,7 @@
         ],
         "reviewedOn": "2026-12-06"
       },
-      "previousScore": 60,
+      "previousScore": 59,
       "previousScoreBreakdown": {
         "water": 3.5,
         "beauty": 3.5,
@@ -2576,13 +2648,14 @@
         "investment": 2.5,
         "location": 4,
         "ownership": 3,
-        "carrying": 3
+        "carrying": 3,
+        "negotiability": 2.5
       },
       "screeningStatus": "Availability watch",
       "scoreRationale": "Existing meters, septic and barn are useful, but pending status and 53.4% mapped SFHA materially reduce priority. Only 27.3% of sampled slopes were gentle and outside SFHA.",
-      "scoreRevision": "V3.2",
+      "scoreRevision": "V3.3",
       "gisEvidenceAsOf": "2026-12-06T19:33:50+00:00",
-      "previousScoreRevision": "V3.1",
+      "previousScoreRevision": "V3.2",
       "negotiation": {
         "method": "N1",
         "asOf": "2026-12-06",
@@ -2652,12 +2725,17 @@
           ]
         ],
         "note": "Heuristic leverage score, not probability of accepting an offer or an estimate of fair value. Listing snapshots may omit events; elapsed span is not MLS cumulative active days. Unknown signals are neutral. No assumed discount is included in economics."
+      },
+      "corridor": {
+        "rating": 1.5,
+        "band": "West / northwest secondary",
+        "detail": "Outside the priority eastern corridors; remains eligible when intrinsic property quality and economics justify it."
       }
     },
     {
       "id": "mls-626398",
       "rank": 12,
-      "score": 55,
+      "score": 58,
       "title": "TBD CR 3061",
       "city": "Thorndale",
       "county": "Milam",
@@ -2709,7 +2787,8 @@
         "location": 3.5,
         "ownership": 3.5,
         "carrying": 3.5,
-        "negotiability": 2.3
+        "negotiability": 2.3,
+        "corridor": 5
       },
       "evidenceConfidence": "Preliminary: MLS/broker claims corroborated where possible; no complete official parcel, title, utility, route or well verification",
       "asOf": "2026-12-06",
@@ -2799,7 +2878,7 @@
         ],
         "reviewedOn": "2026-12-06"
       },
-      "previousScore": 56,
+      "previousScore": 55,
       "previousScoreBreakdown": {
         "water": 4,
         "beauty": 1,
@@ -2809,13 +2888,14 @@
         "investment": 3,
         "location": 3.5,
         "ownership": 3.5,
-        "carrying": 3.5
+        "carrying": 3.5,
+        "negotiability": 2.3
       },
       "screeningStatus": "Low scenic fit",
       "scoreRationale": "Predominantly open agricultural land, with trees along the western edge; installed public meter and low price do not offset the lack of a wooded recreational setting. Parent parcel mismatch.",
-      "scoreRevision": "V3.2",
+      "scoreRevision": "V3.3",
       "gisEvidenceAsOf": "2026-12-06T19:33:50+00:00",
-      "previousScoreRevision": "V3.1",
+      "previousScoreRevision": "V3.2",
       "negotiation": {
         "method": "N1",
         "asOf": "2026-12-06",
@@ -2883,6 +2963,11 @@
           ]
         ],
         "note": "Heuristic leverage score, not probability of accepting an offer or an estimate of fair value. Listing snapshots may omit events; elapsed span is not MLS cumulative active days. Unknown signals are neutral. No assumed discount is included in economics."
+      },
+      "corridor": {
+        "rating": 5,
+        "band": "East / northeast priority",
+        "detail": "Community in the US-79/Taylor or eastbound US-290 search corridor; exact route and proximity to industrial development require independent verification."
       }
     },
     {
@@ -2930,9 +3015,10 @@
         "location": 3.5,
         "ownership": 3,
         "carrying": 2,
-        "negotiability": 2.8
+        "negotiability": 2.8,
+        "corridor": 5
       },
-      "score": 51,
+      "score": 54,
       "evidenceConfidence": "Preliminary: MLS/broker claims corroborated where possible; no complete official parcel, title, utility, route or well verification",
       "asOf": "2026-12-06",
       "diligenceSources": [
@@ -3028,7 +3114,7 @@
         ],
         "reviewedOn": "2026-12-06"
       },
-      "previousScore": 50,
+      "previousScore": 51,
       "previousScoreBreakdown": {
         "water": 4,
         "beauty": 0.5,
@@ -3038,13 +3124,14 @@
         "investment": 2.5,
         "location": 3.5,
         "ownership": 3,
-        "carrying": 2
+        "carrying": 2,
+        "negotiability": 2.8
       },
       "screeningStatus": "Low scenic fit",
       "scoreRationale": "Approximately 1% modeled tree canopy despite mostly gentle terrain and a water meter. High value placed on natural character makes this a low-fit recreational candidate.",
-      "scoreRevision": "V3.2",
+      "scoreRevision": "V3.3",
       "gisEvidenceAsOf": "2026-12-06T19:33:50+00:00",
-      "previousScoreRevision": "V3.1",
+      "previousScoreRevision": "V3.2",
       "negotiation": {
         "method": "N1",
         "asOf": "2026-12-06",
@@ -3116,20 +3203,26 @@
           ]
         ],
         "note": "Heuristic leverage score, not probability of accepting an offer or an estimate of fair value. Listing snapshots may omit events; elapsed span is not MLS cumulative active days. Unknown signals are neutral. No assumed discount is included in economics."
+      },
+      "corridor": {
+        "rating": 5,
+        "band": "East / northeast priority",
+        "detail": "Community in the US-79/Taylor or eastbound US-290 search corridor; exact route and proximity to industrial development require independent verification."
       }
     }
   ],
   "scoreWeights": {
-    "water": 18,
-    "beauty": 18,
-    "usable": 9,
-    "readiness": 13,
-    "economics": 11,
-    "investment": 5,
+    "water": 17,
+    "beauty": 17,
+    "usable": 8,
+    "readiness": 12,
+    "economics": 10,
+    "investment": 4,
     "location": 7,
-    "ownership": 6,
+    "ownership": 5,
     "carrying": 3,
-    "negotiability": 10
+    "negotiability": 10,
+    "corridor": 7
   },
   "verificationSources": {
     "parcelGIS": "https://geographic.texas.gov/stratmap/land-parcels",
@@ -3141,7 +3234,7 @@
     "lampasasCAD": "https://esearch.lampasascad.com/",
     "bastropCAD": "https://esearch.bastropcad.org/"
   },
-  "scoreRevision": "V3.2",
+  "scoreRevision": "V3.3",
   "scoreRevisedOn": "2026-12-06",
   "negotiationMethod": "N1: 35% observed listing span, 30% documented asking-price reduction, 15% relisting/contract history, 10% documented seller flexibility, 10% comparable market evidence. Unknowns score 2.5/5; evidence coverage is weight of established inputs, not a probability. Historical listing span includes possible gaps. Pending/stale status overrides action priority. No implied discount."
 }
