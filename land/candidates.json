@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "runId": "2026-12-06-v2",
   "asOf": "2026-12-06",
-  "scoreMethod": "V3.3 recreational acquisition fit (0–5 per category, weighted to 100). Natural beauty and usable terrain are separate dimensions. Readiness measures immediate recreational use (including functional infrastructure and accommodation capacity); economics measures price and remaining development burden, not a guaranteed appraisal. Unknown evidence receives neutral treatment, and confirmed scenic mismatch or pending/backup status is flagged separately. Location uses OSRM Cedar Park city-reference routes: <=45 min 5, <=60 4, <=75 3.5, <=90 2.5, >90 1, unknown 2.5. Older V2 scores retained. Other ratings are documented qualitative screening judgments, not mechanically derived from canopy or appraisal values. No flood safety inferred from unmapped areas; no parcel metrics from parent tracts. Personal ratings/notes remain separate. Negotiability remains 10% of the overall score; current asking-price economics remain independent. N1: 35% observed listing span, 30% documented asking-price reduction, 15% relisting/contract history, 10% documented seller flexibility, 10% comparable market evidence. Unknowns score 2.5/5; evidence coverage is weight of established inputs, not a probability. Historical listing span includes possible gaps. Pending/stale status overrides action priority. No implied discount. Geographic corridor alignment is a separate 7% component, independent of the 7% drive-time score: prioritize east/northeast US-79/Taylor and US-290 corridors, then east TX-71/Bastrop; retain exceptional western candidates. Corridor is a preference heuristic, not predicted appreciation, exact highway proximity, or verified industrial influence. Other weights adjusted to total 100.",
+  "scoreMethod": "V3.4 recreational acquisition fit (0–5 per category, weighted to 100). Natural beauty and usable terrain are separate dimensions. Readiness measures functional buildings, connected utilities and accommodation capacity; internal recreational access is a separate 10% dimension covering documented trails, usable clearings, internal circulation and practical river access. Terrain measures physical and mapped flood constraints, not trail availability. A gate alone does not establish recreational readiness; economics measures price and remaining development burden, not a guaranteed appraisal. Unknown evidence receives neutral treatment, and confirmed scenic mismatch or pending/backup status is flagged separately. Location uses OSRM Cedar Park city-reference routes: <=45 min 5, <=60 4, <=75 3.5, <=90 2.5, >90 1, unknown 2.5. Older V2 scores retained. Other ratings are documented qualitative screening judgments, not mechanically derived from canopy or appraisal values. No flood safety inferred from unmapped areas; no parcel metrics from parent tracts. Personal ratings/notes remain separate. Negotiability remains 10% of the overall score; current asking-price economics remain independent. N1: 35% observed listing span, 30% documented asking-price reduction, 15% relisting/contract history, 10% documented seller flexibility, 10% comparable market evidence. Unknowns score 2.5/5; evidence coverage is weight of established inputs, not a probability. Historical listing span includes possible gaps. Pending/stale status overrides action priority. No implied discount. Geographic corridor alignment is a separate 7% component, independent of the 7% drive-time score: prioritize east/northeast US-79/Taylor and US-290 corridors, then east TX-71/Bastrop; retain exceptional western candidates. Corridor is a preference heuristic, not predicted appreciation, exact highway proximity, or verified industrial influence. Other weights adjusted to total 100. Assess total site preparation and utility costs against actual asking price without double-counting readiness or assuming a negotiated discount. Unknown internal access is neutral (2.5/5); score lower only where credible screening indicates substantial work, and distinguish subjective judgments from independent evidence. No permanent structure is required for a high recreational access score.",
   "criteria": [
     "10+ acres; exceptional features over acreage alone",
     "Target price $250,000 or less; flag premium exceptions",
@@ -13,13 +13,276 @@
     "Consider all acquisition tracks; recognize functioning utilities, condition, immediate usability and accommodation capacity; compare total cost to equivalent end state. Do not require a home or bedroom minimum.",
     "Flag pending/backup properties and scenic mismatches outside the active shortlist; retain them for review and potential changes.",
     "Track observed listing age across listing IDs, price changes, relisting, contract history and documented seller flexibility; compare with similar closed sales and market times where available. Do not interpret historical reductions as additional guaranteed concessions.",
-    "Search US-79/Taylor–Thrall–Thorndale–Rockdale and US-290/Manor–Elgin–McDade–Paige–Giddings plus Lexington and the TX-71/Bastrop–Smithville corridor with greater depth; western candidates remain eligible. Check industrial land use, infrastructure, utilities, traffic, flood and rural character; do not assume economic development guarantees appreciation."
+    "Search US-79/Taylor–Thrall–Thorndale–Rockdale and US-290/Manor–Elgin–McDade–Paige–Giddings plus Lexington and the TX-71/Bastrop–Smithville corridor with greater depth; western candidates remain eligible. Check industrial land use, infrastructure, utilities, traffic, flood and rural character; do not assume economic development guarantees appreciation.",
+    "Assess internal walking/ATV routes, accessible dry clearings, safe practical surface-water access, site-work burden, road quality and nearby town convenience separately from tree canopy and deeded acreage; prioritize documented usable recreation and functional infrastructure. For river parcels, verify bank access and flood-safe routes, not merely frontage."
   ],
   "candidates": [
     {
-      "id": "mls-8022483",
+      "id": "mls-6454122",
       "rank": 1,
       "score": 69,
+      "title": "314 FM 2571",
+      "city": "Smithville",
+      "county": "Bastrop",
+      "zip": "78957",
+      "price": 339000,
+      "acres": 10.1,
+      "status": "Active reported",
+      "waterType": "river",
+      "water": "Colorado River frontage; public water listed",
+      "land": "Mature pecans, pasture, river bluff",
+      "access": "Road frontage; vehicle access to river requires earthwork",
+      "restrictions": "Not verified",
+      "flood": "Front homesite advertised outside floodplain; verify remaining acreage",
+      "tax": "$117.74 (2026 listing); 10.10 acres out of 24.338-acre tract, verify tax allocation",
+      "utilities": "Public water and electricity available; no sewer",
+      "strengths": [
+        "Colorado River frontage",
+        "Mature pecans and productive pasture",
+        "Potential elevated homesite; low reported taxes"
+      ],
+      "risks": [
+        "Premium asking price; river bank access requires earthwork and no verified closed-sale comparisons",
+        "10.10 acres out of 24.338-acre tract; confirm exact survey, parcel and agricultural status",
+        "Confirm FEMA floodway and 1%/0.2% flood zones, bank stability, water connection and dry access"
+      ],
+      "next": "Prioritize exact 10.1-acre survey and on-foot riverbank inspection; confirm safe access at different river levels, floodway/dry homesite, utility quotes and price flexibility.",
+      "url": "https://www.coldwellbankerhomes.com/tx/smithville/314-fm-2571/pid_71877719/",
+      "source": "Coldwell Banker / Unlock MLS 6454122",
+      "extraUrl": "https://www.realtor.com/realestateandhomes-detail/314-FM-2571_Smithville_TX_78957_M96713-75513",
+      "parcelIds": [
+        "22238 (parent/tract identity to verify)"
+      ],
+      "diligenceSources": [
+        "https://www.coldwellbankerhomes.com/tx/smithville/314-fm-2571/pid_71877719/",
+        "https://www.realtor.com/realestateandhomes-detail/314-FM-2571_Smithville_TX_78957_M96713-75513"
+      ],
+      "pilotScore": 66,
+      "scoreBreakdown": {
+        "water": 4,
+        "beauty": 5,
+        "usable": 2.5,
+        "readiness": 1.5,
+        "economics": 2,
+        "investment": 3,
+        "location": 3.5,
+        "ownership": 2.5,
+        "carrying": 3.5,
+        "negotiability": 3.2,
+        "corridor": 4,
+        "recreation": 4
+      },
+      "evidenceConfidence": "Preliminary: MLS/broker claims corroborated where possible; no complete official parcel, title, utility, route or well verification",
+      "asOf": "2026-12-06",
+      "track": "premium raw",
+      "geo": {
+        "lat": 30.021072,
+        "lng": -97.178576,
+        "source": "Redfin · MLS 6454122 listing map center",
+        "url": "https://www.redfin.com/TX/Smithville/314-FM-2571-78957/home/172621343",
+        "note": "Advertised lot is carved from a larger tract. Listing pin does not establish the precise ten-acre boundary, river frontage length or safe building envelope."
+      },
+      "listing": {
+        "description": "This 10.1-acre agricultural property lies near Smithville and backs onto the Colorado River. The seller describes a prospective home site toward the road outside the floodplain, with utilities available nearby. Mature pecans and Coastal Bermuda pasture may support livestock, horses or cattle. The river is presented as a recreation resource for fishing and wildlife observation; deer and other wildlife are reported. Driving a vehicle down to the river would require grading or other earthwork. The agent promotes the property's mixed agricultural, residential and recreational potential and its proximity to Smithville and Austin.",
+        "sections": [
+          [
+            "Listing and location",
+            {
+              "MLS": "Unlock MLS 6454122",
+              "Property type": "Vacant land",
+              "Status": "Active reported",
+              "Listed": "Jun 9, 2026",
+              "Updated / price change": "Oct 19, 2026",
+              "County": "Bastrop",
+              "Subdivision": "Gazley, Thomas J",
+              "MLS area": "SV",
+              "Brokerage": "Brook Hurta Real Estate",
+              "Listing agent": "Cory Williams · 512-517-4707",
+              "Photos in source": "21"
+            }
+          ],
+          [
+            "Land and access",
+            {
+              "Lot size": "10.1 acres · 439,956 sq ft",
+              "Lot features": "Agricultural, bluff, farm, medium-sized trees",
+              "Views": "Pasture, river, woodland",
+              "Waterfront": "Colorado River; water view",
+              "Current / proposed use": "Livestock and recreation",
+              "River access": "Vehicle access requires earthwork",
+              "Flood exposure": "Roadside home site advertised outside floodplain; verify entire tract",
+              "Directions": "From Hwy 71 west take Loop 230 / Hwy 95 toward Smithville, continue to FM 2571, turn right; property is on the right."
+            }
+          ],
+          [
+            "Utilities and improvements",
+            {
+              "Water": "Public available; actual meter unverified",
+              "Electricity": "Available",
+              "Sewer": "None; unavailable",
+              "Other structures": "None",
+              "Community amenities": "None"
+            }
+          ],
+          [
+            "Financial, legal and documents",
+            {
+              "Annual tax": "$117.74 (2026 listing figure)",
+              "Assessed value": "$8,003 per listing (verify valuation / parent tract)",
+              "Financing": "Cash, conventional, Texas Vet",
+              "Parcel ID": "22238 (larger parent parcel)",
+              "Legal description": "10.10 acres out of a 24.338 Acre Tract in the Thomas Gazley Survey, A-33, Bastrop County, TX",
+              "Available documents": "Aerial and survey",
+              "Special conditions": "Standard"
+            }
+          ],
+          [
+            "Schools",
+            {
+              "District": "Smithville ISD",
+              "Elementary / middle / high": "Smithville"
+            }
+          ]
+        ],
+        "history": [
+          [
+            "Oct 19, 2026",
+            "Price reduced",
+            "$339,000"
+          ],
+          [
+            "Jun 9, 2026",
+            "Listed",
+            "$359,000"
+          ]
+        ],
+        "sourceLinks": [
+          [
+            "Redfin · current MLS listing and location",
+            "https://www.redfin.com/TX/Smithville/314-FM-2571-78957/home/172621343"
+          ],
+          [
+            "Coldwell Banker · property facts and legal description",
+            "https://www.coldwellbankerhomes.com/tx/smithville/314-fm-2571/pid_71877719/"
+          ],
+          [
+            "Realtor.com · updated asking price",
+            "https://www.realtor.com/realestateandhomes-detail/314-FM-2571_Smithville_TX_78957_M96713-75513"
+          ]
+        ],
+        "reviewedOn": "2026-12-06"
+      },
+      "previousScore": 63,
+      "previousScoreBreakdown": {
+        "water": 4,
+        "beauty": 4.5,
+        "usable": 2.5,
+        "readiness": 1,
+        "economics": 2,
+        "investment": 3,
+        "location": 3.5,
+        "ownership": 2.5,
+        "carrying": 3.5,
+        "negotiability": 3.2,
+        "corridor": 4
+      },
+      "screeningStatus": "Eligible",
+      "scoreRationale": "Exceptional river, pasture and mature pecan setting with paved-road access near Smithville. Strong intrinsic recreational appeal even without a dwelling. Current asking price is premium, vehicle access to river may require earthwork, and the 24.35-acre parent geometry cannot establish offered-tract flood exposure.",
+      "scoreRevision": "V3.4",
+      "gisEvidenceAsOf": "2026-12-06T19:33:50+00:00",
+      "previousScoreRevision": "V3.3",
+      "negotiation": {
+        "method": "N1",
+        "asOf": "2026-12-06",
+        "rating": 3.2,
+        "band": "Moderate",
+        "evidenceCoveragePct": 65,
+        "firstObservedListing": "2026-06-09",
+        "latestObservedListingEntry": "2026-06-09",
+        "observedMarketingSpanDays": 180,
+        "daysSinceLatestObservedEntry": 180,
+        "firstObservedAsk": 359000,
+        "currentAsk": 339000,
+        "historicalReductionPct": 5.6,
+        "explicitPriceCutCount": 1,
+        "latestPriceCutDate": "2026-10-19",
+        "daysSinceLatestCut": 48,
+        "relisted": false,
+        "priorContractThenRelisted": false,
+        "signals": [
+          {
+            "key": "marketAge",
+            "label": "Observed marketing span",
+            "weight": 35,
+            "rating": 4,
+            "detail": "180 days since first observed listing (2026-06-09); not continuous active DOM."
+          },
+          {
+            "key": "priceReductions",
+            "label": "Price reductions",
+            "weight": 30,
+            "rating": 3,
+            "detail": "5.6% below first observed ask of $359,000; 1 explicitly recorded price cut(s)."
+          },
+          {
+            "key": "relisting",
+            "label": "Relisting / contract history",
+            "weight": 15,
+            "rating": null,
+            "detail": "No qualifying relisting signal established in snapshot."
+          },
+          {
+            "key": "sellerFlexibility",
+            "label": "Seller flexibility",
+            "weight": 10,
+            "rating": null,
+            "detail": "No explicit seller signal documented."
+          },
+          {
+            "key": "localMarket",
+            "label": "Comparable market evidence",
+            "weight": 10,
+            "rating": null,
+            "detail": "No matched closed-sale/list-to-sale or segment-specific DOM evidence established."
+          }
+        ],
+        "flags": [],
+        "sourceLinks": [
+          [
+            "Redfin · current MLS listing and location",
+            "https://www.redfin.com/TX/Smithville/314-FM-2571-78957/home/172621343"
+          ],
+          [
+            "Coldwell Banker · property facts and legal description",
+            "https://www.coldwellbankerhomes.com/tx/smithville/314-fm-2571/pid_71877719/"
+          ],
+          [
+            "Realtor.com · updated asking price",
+            "https://www.realtor.com/realestateandhomes-detail/314-FM-2571_Smithville_TX_78957_M96713-75513"
+          ]
+        ],
+        "note": "Heuristic leverage score, not probability of accepting an offer or an estimate of fair value. Listing snapshots may omit events; elapsed span is not MLS cumulative active days. Unknown signals are neutral. No assumed discount is included in economics."
+      },
+      "corridor": {
+        "rating": 4,
+        "band": "East corridor",
+        "detail": "Eastern Central Texas search area (including the TX-71/Bastrop corridor); geographic screening, not an estimate of appreciation."
+      },
+      "recreation": {
+        "rating": 4,
+        "internalAccess": "Pasture, mature pecans and Colorado River frontage offer immediate outdoor appeal; assess internal paths and seasonal riverbank conditions.",
+        "waterAccess": "River recreation is a central feature; the listing says driving a vehicle down to the river requires grading. Safe foot access, bank stability and flood conditions remain unverified.",
+        "sitePreparation": "Raw land requires utility/septic work and potentially river access grading. Determine whether walking access is adequate before pricing improvements.",
+        "roadAndTown": "FM 2571 road frontage, near Smithville; 74-minute Cedar Park city-reference drive.",
+        "evidence": "Listing and route evidence; exact offered parcel and practical bank access unverified.",
+        "asOf": "2026-12-06",
+        "note": "Qualitative screening, not a survey or inspection. An unknown trail network is not proof of absence. Existing tracks, water access and legal permissions must be confirmed; no speculative construction cost or discount included."
+      }
+    },
+    {
+      "id": "mls-8022483",
+      "rank": 2,
+      "score": 63,
       "title": "221 Fawn Ridge Road",
       "city": "Cedar Creek",
       "county": "Bastrop",
@@ -41,11 +304,12 @@
         "Reported substantial asking-price reductions"
       ],
       "risks": [
+        "Existing internal trails/ATV access not documented; obtain site preparation scope and actual quotes before valuing the tract.",
         "Asking price fell from $375k to $299k to $200k; investigate whether access, easements, utility or buildability issues explain reduction",
         "Confirm legal access, private road obligations and meter availability",
-        "MLS reports $4,035 taxes; verify CAD and any agricultural valuation; no FEMA parcel overlay yet"
+        "MLS reports $4,035 taxes; verify CAD and any agricultural valuation; matched FEMA screening shows 3.7% SFHA; verify survey and safe build envelope"
       ],
-      "next": "Ask for title commitment, survey, road/access easements and written water availability before visit.",
+      "next": "Obtain survey, title/access easements and water quote; inspect for existing trails and usable clearings, and obtain itemized selective-clearing, trail and driveway bids before assessing value.",
       "url": "https://www.zillow.com/homedetails/221-Fawn-Ridge-Rd-Cedar-Creek-TX-78612/126866223_zpid/",
       "source": "Zillow / Unlock MLS 8022483",
       "extraUrl": "https://www.trulia.com/home/221-fawn-ridge-rd-cedar-creek-tx-78612-126866223",
@@ -60,15 +324,16 @@
       "scoreBreakdown": {
         "water": 3,
         "beauty": 4.5,
-        "usable": 3.5,
-        "readiness": 1.5,
-        "economics": 3.5,
+        "usable": 3,
+        "readiness": 1,
+        "economics": 2,
         "investment": 2.5,
         "location": 5,
         "ownership": 2.5,
         "carrying": 2,
         "negotiability": 4.6,
-        "corridor": 4
+        "corridor": 4,
+        "recreation": 1.5
       },
       "evidenceConfidence": "Preliminary: MLS/broker claims corroborated where possible; no complete official parcel, title, utility, route or well verification",
       "asOf": "2026-12-06",
@@ -195,7 +460,7 @@
         ],
         "reviewedOn": "2026-12-06"
       },
-      "previousScore": 68,
+      "previousScore": 69,
       "previousScoreBreakdown": {
         "water": 3,
         "beauty": 4.5,
@@ -206,11 +471,12 @@
         "location": 5,
         "ownership": 2.5,
         "carrying": 2,
-        "negotiability": 4.6
+        "negotiability": 4.6,
+        "corridor": 4
       },
       "screeningStatus": "Eligible",
-      "scoreRationale": "Matched 9.99-acre appraisal geometry, modeled canopy 41.6%, mapped SFHA 3.7%, and 45-minute city-reference drive. Verify surveyed 10+ acres, legal access, utility connection and reason for price reduction; slope remains unknown.",
-      "scoreRevision": "V3.3",
+      "scoreRationale": "Attractive privacy and proximity, but a gate is not a trail network or functional infrastructure. GIS: 41.6% modeled canopy, 3.7% mapped SFHA, 65.7% gentle slope samples; legal access, surveyed 10+ acres, utility installation, trail development and cause of large price decline remain unresolved.",
+      "scoreRevision": "V3.4",
       "gisEvidenceAsOf": "2026-12-06T19:33:50+00:00",
       "negotiationEvidence": {
         "sellerSignal": {
@@ -218,7 +484,7 @@
           "detail": "Listing snapshot describes a motivated seller willing to consider offers."
         }
       },
-      "previousScoreRevision": "V3.2",
+      "previousScoreRevision": "V3.3",
       "negotiation": {
         "method": "N1",
         "asOf": "2026-12-06",
@@ -302,496 +568,21 @@
         "rating": 4,
         "band": "East corridor",
         "detail": "Eastern Central Texas search area (including the TX-71/Bastrop corridor); geographic screening, not an estimate of appreciation."
-      }
-    },
-    {
-      "id": "mls-627250",
-      "title": "3051 County Road 3270",
-      "city": "Kempner",
-      "county": "Lampasas",
-      "zip": "76539",
-      "price": 360000,
-      "acres": 10.2,
-      "status": "Active reported",
-      "waterType": "public",
-      "water": "Kempner WSC water serving home per MLS narrative",
-      "land": "Partly wooded; rising hilltop terrain; 960 sq ft 2025 2BR/1BA house",
-      "access": "County road frontage; perimeter fence reported",
-      "restrictions": "Advertised no HOA/deed restrictions; verify title",
-      "flood": "Redfin building Flood Factor 1/10; not a parcel-wide FEMA overlay",
-      "tax": "$2,943 (2026 listing); ag valuation claimed; improvements reassessment risk",
-      "utilities": "Electric; listing narrative says on-site sewer, structured data conflict",
-      "strengths": [
-        "Existing 2025 cabin-sized home and storage building",
-        "Water and electricity reportedly connected",
-        "Advertised unrestricted with agricultural valuation"
-      ],
-      "risks": [
-        "Verify permitted wastewater system; narrative and structured MLS conflict",
-        "Inspect foundation, roof, HVAC, permits, completion and legal living area",
-        "Determine usable slope, independent well feasibility and full post-sale taxes",
-        "Lampasas County well drilling requires prior Saratoga UWCD approval; district describes exempt wells as on parcels greater than 10 acres. Confirm actual surveyed size, intended use and spacing.",
-        "Kempner WSC published $80 monthly base charge for standard 5/8 x 3/4-inch meter; listed standard new-service fees total $5,650 before site-specific line extensions/other costs. Confirm provider and quote."
-      ],
-      "next": "Request permits, septic inspection, utility bills, survey, appraisal record and contractor inspection.",
-      "url": "https://www.redfin.com/TX/Kempner/3051-County-Road-3270-76539/home/205378254",
-      "source": "Redfin / CTXMLS 627250",
-      "extraUrl": "https://www.landsearch.com/properties/3051-county-road-3270-kempner-tx-76539/5613348",
-      "parcelIds": [
-        "187576"
-      ],
-      "track": "improved",
-      "scoreBreakdown": {
-        "water": 4,
-        "beauty": 3.5,
-        "usable": 2.5,
-        "readiness": 4,
-        "economics": 4,
-        "investment": 2.5,
-        "location": 2.5,
-        "ownership": 3.5,
-        "carrying": 3.5,
-        "negotiability": 2.3,
-        "corridor": 1.5
       },
-      "score": 65,
-      "evidenceConfidence": "Preliminary: MLS/broker claims corroborated where possible; no complete official parcel, title, utility, route or well verification",
-      "asOf": "2026-12-06",
-      "diligenceSources": [
-        "https://www.redfin.com/TX/Kempner/3051-County-Road-3270-76539/home/205378254",
-        "https://www.landsearch.com/properties/3051-county-road-3270-kempner-tx-76539/5613348",
-        "https://www.saratogauwcd.org/new-well-information.html",
-        "https://kempnerwsc.com/current-rates"
-      ],
-      "rank": 2,
-      "geo": {
-        "lat": 31.1846,
-        "lng": -98.0023,
-        "source": "LandSearch · MLS 627250",
-        "url": "https://www.landsearch.com/properties/3051-county-road-3270-kempner-tx-76539/5613348",
-        "note": "Agent warns against address-based Google Maps navigation. Confirm gate using broker directions."
-      },
-      "listing": {
-        "description": "A newly built, single-story 960-square-foot house sits on 10.2 fenced acres, with wooded and open areas and a hilltop location. Two bedrooms, one full bath, a covered porch, high ceilings and an open living/kitchen layout are advertised. The kitchen features granite, a walk-in pantry and electric appliances. The agent describes vinyl plank floors, individual-room cooling and a detached storage building. Agricultural valuation, no deed restrictions or HOA, and Kempner WSC water service are claimed. The rural setting offers access to Copperas Cove and Fort Hood. Completion and wastewater information is inconsistent across listing fields; verify.",
-        "sections": [
-          [
-            "Listing and location",
-            {
-              "MLS": "CTXMLS 627250",
-              "Type": "Single-family residence",
-              "Listed": "Oct 9, 2026",
-              "County": "Lampasas",
-              "School district": "Lampasas ISD",
-              "Elevation at pin": "1,220 ft",
-              "Agent": "Andy Padron · Anchor Realty · 210-391-6888"
-            }
-          ],
-          [
-            "Land and improvements",
-            {
-              "Acreage": "10.2 acres",
-              "Land": "Wooded and open, mature trees, outside city limits",
-              "View": "Hills",
-              "Fencing": "Perimeter",
-              "Home": "960 sq ft, 2025, one story",
-              "Bedrooms / baths": "2 / 1 full",
-              "Condition": "Under construction in MLS structured data; verify completion",
-              "Exterior": "Hardiplank-type siding, composition shingles",
-              "Outdoor areas": "Deck, porch, storage building"
-            }
-          ],
-          [
-            "Interior and utilities",
-            {
-              "Heating / cooling": "Electric; window units in MLS; minisplits described",
-              "Flooring": "Carpet, vinyl",
-              "Features": "Granite counters, pantry, high/cathedral ceilings, eat-in kitchen, recessed lighting, ceiling fans, separate shower",
-              "Appliances": "Electric range, microwave, disposal, washer, dryer, electric water heater",
-              "Water": "Kempner WSC reported",
-              "Wastewater": "Public sewer field conflicts with on-site system in description"
-            }
-          ],
-          [
-            "Financial and legal",
-            {
-              "Annual tax": "$2,943 (2026)",
-              "Parcel": "187576",
-              "Legal description": "ABST 1531 A B STORM, TRACT 2, ACRES 10.2",
-              "Ag valuation": "Reported",
-              "HOA / restrictions": "None advertised; confirm title"
-            }
-          ],
-          [
-            "Directions",
-            {
-              "Broker directions": "IH-14 west, SH-9/FM 116, N First St, Lutheran Church Rd, Summers Rd, FM 1113, CR 3295, CR 3270; property on left. Agent recommends Apple Maps for address navigation."
-            }
-          ]
-        ],
-        "history": [
-          [
-            "Oct 9, 2026",
-            "Listed",
-            "$360,000"
-          ]
-        ],
-        "sourceLinks": [
-          [
-            "Original listing",
-            "https://www.redfin.com/TX/Kempner/3051-County-Road-3270-76539/home/205378254"
-          ],
-          [
-            "LandSearch · MLS facts and photos",
-            "https://www.landsearch.com/properties/3051-county-road-3270-kempner-tx-76539/5613348"
-          ]
-        ],
-        "reviewedOn": "2026-12-06"
-      },
-      "previousScore": 68,
-      "previousScoreBreakdown": {
-        "water": 4,
-        "beauty": 3.5,
-        "usable": 2.5,
-        "readiness": 4,
-        "economics": 4,
-        "investment": 2.5,
-        "location": 2.5,
-        "ownership": 3.5,
-        "carrying": 3.5,
-        "negotiability": 2.3
-      },
-      "screeningStatus": "Eligible",
-      "scoreRationale": "Newer 960 sq ft home, connected utilities reported; immediate use is attractive, but 2 bedrooms/1 bathroom limit capacity. Verify completion, wastewater and inspection. GIS shows 22.1% modeled canopy; FEMA coverage unavailable.",
-      "scoreRevision": "V3.3",
-      "gisEvidenceAsOf": "2026-12-06T19:33:50+00:00",
-      "previousScoreRevision": "V3.2",
-      "negotiation": {
-        "method": "N1",
-        "asOf": "2026-12-06",
-        "rating": 2.3,
-        "band": "Limited",
-        "evidenceCoveragePct": 35,
-        "firstObservedListing": "2026-10-09",
-        "latestObservedListingEntry": "2026-10-09",
-        "observedMarketingSpanDays": 58,
-        "daysSinceLatestObservedEntry": 58,
-        "firstObservedAsk": 360000,
-        "currentAsk": 360000,
-        "historicalReductionPct": null,
-        "explicitPriceCutCount": 0,
-        "latestPriceCutDate": null,
-        "daysSinceLatestCut": null,
-        "relisted": false,
-        "priorContractThenRelisted": false,
-        "signals": [
-          {
-            "key": "marketAge",
-            "label": "Observed marketing span",
-            "weight": 35,
-            "rating": 2,
-            "detail": "58 days since first observed listing (2026-10-09); not continuous active DOM."
-          },
-          {
-            "key": "priceReductions",
-            "label": "Price reductions",
-            "weight": 30,
-            "rating": null,
-            "detail": "0% below first observed ask of $360,000; 0 explicitly recorded price cut(s)."
-          },
-          {
-            "key": "relisting",
-            "label": "Relisting / contract history",
-            "weight": 15,
-            "rating": null,
-            "detail": "No qualifying relisting signal established in snapshot."
-          },
-          {
-            "key": "sellerFlexibility",
-            "label": "Seller flexibility",
-            "weight": 10,
-            "rating": null,
-            "detail": "No explicit seller signal documented."
-          },
-          {
-            "key": "localMarket",
-            "label": "Comparable market evidence",
-            "weight": 10,
-            "rating": null,
-            "detail": "No matched closed-sale/list-to-sale or segment-specific DOM evidence established."
-          }
-        ],
-        "flags": [],
-        "sourceLinks": [
-          [
-            "Original listing",
-            "https://www.redfin.com/TX/Kempner/3051-County-Road-3270-76539/home/205378254"
-          ],
-          [
-            "LandSearch · MLS facts and photos",
-            "https://www.landsearch.com/properties/3051-county-road-3270-kempner-tx-76539/5613348"
-          ]
-        ],
-        "note": "Heuristic leverage score, not probability of accepting an offer or an estimate of fair value. Listing snapshots may omit events; elapsed span is not MLS cumulative active days. Unknown signals are neutral. No assumed discount is included in economics."
-      },
-      "corridor": {
+      "recreation": {
         "rating": 1.5,
-        "band": "West / northwest secondary",
-        "detail": "Outside the priority eastern corridors; remains eligible when intrinsic property quality and economics justify it."
-      }
-    },
-    {
-      "id": "mls-6454122",
-      "rank": 3,
-      "score": 63,
-      "title": "314 FM 2571",
-      "city": "Smithville",
-      "county": "Bastrop",
-      "zip": "78957",
-      "price": 339000,
-      "acres": 10.1,
-      "status": "Active reported",
-      "waterType": "river",
-      "water": "Colorado River frontage; public water listed",
-      "land": "Mature pecans, pasture, river bluff",
-      "access": "Road frontage; vehicle access to river requires earthwork",
-      "restrictions": "Not verified",
-      "flood": "Front homesite advertised outside floodplain; verify remaining acreage",
-      "tax": "$117.74 (2026 listing); 10.10 acres out of 24.338-acre tract, verify tax allocation",
-      "utilities": "Public water and electricity available; no sewer",
-      "strengths": [
-        "Colorado River frontage",
-        "Mature pecans and productive pasture",
-        "Potential elevated homesite; low reported taxes"
-      ],
-      "risks": [
-        "Premium asking price; river bank access requires earthwork and no verified closed-sale comparisons",
-        "10.10 acres out of 24.338-acre tract; confirm exact survey, parcel and agricultural status",
-        "Confirm FEMA floodway and 1%/0.2% flood zones, bank stability, water connection and dry access"
-      ],
-      "next": "Obtain survey and elevation/bank profile; confirm feasible safe river access and written utility quote before valuing premium.",
-      "url": "https://www.coldwellbankerhomes.com/tx/smithville/314-fm-2571/pid_71877719/",
-      "source": "Coldwell Banker / Unlock MLS 6454122",
-      "extraUrl": "https://www.realtor.com/realestateandhomes-detail/314-FM-2571_Smithville_TX_78957_M96713-75513",
-      "parcelIds": [
-        "22238 (parent/tract identity to verify)"
-      ],
-      "diligenceSources": [
-        "https://www.coldwellbankerhomes.com/tx/smithville/314-fm-2571/pid_71877719/",
-        "https://www.realtor.com/realestateandhomes-detail/314-FM-2571_Smithville_TX_78957_M96713-75513"
-      ],
-      "pilotScore": 66,
-      "scoreBreakdown": {
-        "water": 4,
-        "beauty": 4.5,
-        "usable": 2.5,
-        "readiness": 1,
-        "economics": 2,
-        "investment": 3,
-        "location": 3.5,
-        "ownership": 2.5,
-        "carrying": 3.5,
-        "negotiability": 3.2,
-        "corridor": 4
-      },
-      "evidenceConfidence": "Preliminary: MLS/broker claims corroborated where possible; no complete official parcel, title, utility, route or well verification",
-      "asOf": "2026-12-06",
-      "track": "premium raw",
-      "geo": {
-        "lat": 30.021072,
-        "lng": -97.178576,
-        "source": "Redfin · MLS 6454122 listing map center",
-        "url": "https://www.redfin.com/TX/Smithville/314-FM-2571-78957/home/172621343",
-        "note": "Advertised lot is carved from a larger tract. Listing pin does not establish the precise ten-acre boundary, river frontage length or safe building envelope."
-      },
-      "listing": {
-        "description": "This 10.1-acre agricultural property lies near Smithville and backs onto the Colorado River. The seller describes a prospective home site toward the road outside the floodplain, with utilities available nearby. Mature pecans and Coastal Bermuda pasture may support livestock, horses or cattle. The river is presented as a recreation resource for fishing and wildlife observation; deer and other wildlife are reported. Driving a vehicle down to the river would require grading or other earthwork. The agent promotes the property's mixed agricultural, residential and recreational potential and its proximity to Smithville and Austin.",
-        "sections": [
-          [
-            "Listing and location",
-            {
-              "MLS": "Unlock MLS 6454122",
-              "Property type": "Vacant land",
-              "Status": "Active reported",
-              "Listed": "Jun 9, 2026",
-              "Updated / price change": "Oct 19, 2026",
-              "County": "Bastrop",
-              "Subdivision": "Gazley, Thomas J",
-              "MLS area": "SV",
-              "Brokerage": "Brook Hurta Real Estate",
-              "Listing agent": "Cory Williams · 512-517-4707",
-              "Photos in source": "21"
-            }
-          ],
-          [
-            "Land and access",
-            {
-              "Lot size": "10.1 acres · 439,956 sq ft",
-              "Lot features": "Agricultural, bluff, farm, medium-sized trees",
-              "Views": "Pasture, river, woodland",
-              "Waterfront": "Colorado River; water view",
-              "Current / proposed use": "Livestock and recreation",
-              "River access": "Vehicle access requires earthwork",
-              "Flood exposure": "Roadside home site advertised outside floodplain; verify entire tract",
-              "Directions": "From Hwy 71 west take Loop 230 / Hwy 95 toward Smithville, continue to FM 2571, turn right; property is on the right."
-            }
-          ],
-          [
-            "Utilities and improvements",
-            {
-              "Water": "Public available; actual meter unverified",
-              "Electricity": "Available",
-              "Sewer": "None; unavailable",
-              "Other structures": "None",
-              "Community amenities": "None"
-            }
-          ],
-          [
-            "Financial, legal and documents",
-            {
-              "Annual tax": "$117.74 (2026 listing figure)",
-              "Assessed value": "$8,003 per listing (verify valuation / parent tract)",
-              "Financing": "Cash, conventional, Texas Vet",
-              "Parcel ID": "22238 (larger parent parcel)",
-              "Legal description": "10.10 acres out of a 24.338 Acre Tract in the Thomas Gazley Survey, A-33, Bastrop County, TX",
-              "Available documents": "Aerial and survey",
-              "Special conditions": "Standard"
-            }
-          ],
-          [
-            "Schools",
-            {
-              "District": "Smithville ISD",
-              "Elementary / middle / high": "Smithville"
-            }
-          ]
-        ],
-        "history": [
-          [
-            "Oct 19, 2026",
-            "Price reduced",
-            "$339,000"
-          ],
-          [
-            "Jun 9, 2026",
-            "Listed",
-            "$359,000"
-          ]
-        ],
-        "sourceLinks": [
-          [
-            "Redfin · current MLS listing and location",
-            "https://www.redfin.com/TX/Smithville/314-FM-2571-78957/home/172621343"
-          ],
-          [
-            "Coldwell Banker · property facts and legal description",
-            "https://www.coldwellbankerhomes.com/tx/smithville/314-fm-2571/pid_71877719/"
-          ],
-          [
-            "Realtor.com · updated asking price",
-            "https://www.realtor.com/realestateandhomes-detail/314-FM-2571_Smithville_TX_78957_M96713-75513"
-          ]
-        ],
-        "reviewedOn": "2026-12-06"
-      },
-      "previousScore": 62,
-      "previousScoreBreakdown": {
-        "water": 4,
-        "beauty": 4.5,
-        "usable": 2.5,
-        "readiness": 1,
-        "economics": 2,
-        "investment": 3,
-        "location": 3.5,
-        "ownership": 2.5,
-        "carrying": 3.5,
-        "negotiability": 3.2
-      },
-      "screeningStatus": "Eligible",
-      "scoreRationale": "Pecan trees, river and pasture offer exceptional character; high price, bank access work and parent tract mismatch constrain value.",
-      "scoreRevision": "V3.3",
-      "gisEvidenceAsOf": "2026-12-06T19:33:50+00:00",
-      "previousScoreRevision": "V3.2",
-      "negotiation": {
-        "method": "N1",
+        "internalAccess": "Secluded wooded tract; gate reported, but no established walking/ATV trail network documented.",
+        "waterAccess": "Pond listed; recreational usability unverified.",
+        "sitePreparation": "Potentially substantial selective clearing, trail construction, utility installation and homesite/driveway work. Obtain scoped bids; do not assume every wooded acre is accessible.",
+        "roadAndTown": "45-minute Cedar Park reference route; legal access and road obligations unresolved.",
+        "evidence": "Listing, GIS, qualitative screening; internal access not independently surveyed.",
         "asOf": "2026-12-06",
-        "rating": 3.2,
-        "band": "Moderate",
-        "evidenceCoveragePct": 65,
-        "firstObservedListing": "2026-06-09",
-        "latestObservedListingEntry": "2026-06-09",
-        "observedMarketingSpanDays": 180,
-        "daysSinceLatestObservedEntry": 180,
-        "firstObservedAsk": 359000,
-        "currentAsk": 339000,
-        "historicalReductionPct": 5.6,
-        "explicitPriceCutCount": 1,
-        "latestPriceCutDate": "2026-10-19",
-        "daysSinceLatestCut": 48,
-        "relisted": false,
-        "priorContractThenRelisted": false,
-        "signals": [
-          {
-            "key": "marketAge",
-            "label": "Observed marketing span",
-            "weight": 35,
-            "rating": 4,
-            "detail": "180 days since first observed listing (2026-06-09); not continuous active DOM."
-          },
-          {
-            "key": "priceReductions",
-            "label": "Price reductions",
-            "weight": 30,
-            "rating": 3,
-            "detail": "5.6% below first observed ask of $359,000; 1 explicitly recorded price cut(s)."
-          },
-          {
-            "key": "relisting",
-            "label": "Relisting / contract history",
-            "weight": 15,
-            "rating": null,
-            "detail": "No qualifying relisting signal established in snapshot."
-          },
-          {
-            "key": "sellerFlexibility",
-            "label": "Seller flexibility",
-            "weight": 10,
-            "rating": null,
-            "detail": "No explicit seller signal documented."
-          },
-          {
-            "key": "localMarket",
-            "label": "Comparable market evidence",
-            "weight": 10,
-            "rating": null,
-            "detail": "No matched closed-sale/list-to-sale or segment-specific DOM evidence established."
-          }
-        ],
-        "flags": [],
-        "sourceLinks": [
-          [
-            "Redfin · current MLS listing and location",
-            "https://www.redfin.com/TX/Smithville/314-FM-2571-78957/home/172621343"
-          ],
-          [
-            "Coldwell Banker · property facts and legal description",
-            "https://www.coldwellbankerhomes.com/tx/smithville/314-fm-2571/pid_71877719/"
-          ],
-          [
-            "Realtor.com · updated asking price",
-            "https://www.realtor.com/realestateandhomes-detail/314-FM-2571_Smithville_TX_78957_M96713-75513"
-          ]
-        ],
-        "note": "Heuristic leverage score, not probability of accepting an offer or an estimate of fair value. Listing snapshots may omit events; elapsed span is not MLS cumulative active days. Unknown signals are neutral. No assumed discount is included in economics."
-      },
-      "corridor": {
-        "rating": 4,
-        "band": "East corridor",
-        "detail": "Eastern Central Texas search area (including the TX-71/Bastrop corridor); geographic screening, not an estimate of appreciation."
+        "note": "Qualitative screening, not a survey or inspection. An unknown trail network is not proof of absence. Existing tracks, water access and legal permissions must be confirmed; no speculative construction cost or discount included."
       }
     },
     {
       "id": "mls-620504",
-      "rank": 4,
+      "rank": 3,
       "score": 63,
       "title": "2099 FM 2313",
       "city": "Kempner",
@@ -820,7 +611,7 @@
         "Saratoga UWCD describes exempt-well eligibility as requiring a parcel greater than 10 acres; two five-acre tracts totaling 10 acres require district-specific confirmation of any well registration or permit pathway.",
         "Kempner WSC published $80 monthly base charge for standard 5/8 x 3/4-inch meter; listed standard new-service fees total $5,650 before site-specific line extensions/other costs. Confirm provider and quote."
       ],
-      "next": "Obtain surveys for parcels 19054 and 19055; overlay FEMA floodway and both flood zones; verify dry homesite and access before visit. Confirm independent-well eligibility with Saratoga UWCD.",
+      "next": "Inspect both sides and riverbanks, confirm legal access to rear, safe crossing options, dry usable homesite and water/septic quote.",
       "url": "https://www.landsearch.com/properties/2099-fm-2313-kempner-tx-76539/5432093",
       "source": "LandSearch / CTXMLS 620504",
       "extraUrl": "https://www.zillow.com/homedetails/2099-Fm-2313-Kempner-TX-76539/87404429_zpid/",
@@ -846,7 +637,8 @@
         "ownership": 2.5,
         "carrying": 3,
         "negotiability": 3.1,
-        "corridor": 1.5
+        "corridor": 1.5,
+        "recreation": 2.5
       },
       "evidenceConfidence": "Preliminary: MLS/broker claims corroborated where possible; no complete official parcel, title, utility, route or well verification",
       "asOf": "2026-12-06",
@@ -938,7 +730,7 @@
         ],
         "reviewedOn": "2026-12-06"
       },
-      "previousScore": 65,
+      "previousScore": 63,
       "previousScoreBreakdown": {
         "water": 4,
         "beauty": 4,
@@ -949,13 +741,14 @@
         "location": 3.5,
         "ownership": 2.5,
         "carrying": 3,
-        "negotiability": 3.1
+        "negotiability": 3.1,
+        "corridor": 1.5
       },
       "screeningStatus": "Eligible",
-      "scoreRationale": "River and woodland add recreational appeal; modeled canopy 26.5%, gentle slope samples 97.7%. River divides the two tracts; FEMA mapping unavailable, and actual access and utility connections remain unverified.",
-      "scoreRevision": "V3.3",
+      "scoreRationale": "River/woodland and cleared frontage offer potential; 26.5% modeled canopy and 97.7% gentle slope samples. River division limits confidence in whole-tract recreation. No established FEMA coverage or utility connection.",
+      "scoreRevision": "V3.4",
       "gisEvidenceAsOf": "2026-12-06T19:33:50+00:00",
-      "previousScoreRevision": "V3.2",
+      "previousScoreRevision": "V3.3",
       "negotiation": {
         "method": "N1",
         "asOf": "2026-12-06",
@@ -1028,11 +821,21 @@
         "rating": 1.5,
         "band": "West / northwest secondary",
         "detail": "Outside the priority eastern corridors; remains eligible when intrinsic property quality and economics justify it."
+      },
+      "recreation": {
+        "rating": 2.5,
+        "internalAccess": "Cleared front and parking pad reported; river divides the tracts and may limit access to wooded rear.",
+        "waterAccess": "Lampasas River crossing offers potential recreation, but bank/river crossing access remains unknown.",
+        "sitePreparation": "Verify safe internal crossing or separate legal access; obtain utility and trail costs.",
+        "roadAndTown": "FM 2313 frontage; 69-minute reference route.",
+        "evidence": "Listing and GIS; crossing and flood conditions unverified.",
+        "asOf": "2026-12-06",
+        "note": "Qualitative screening, not a survey or inspection. An unknown trail network is not proof of absence. Existing tracks, water access and legal permissions must be confirmed; no speculative construction cost or discount included."
       }
     },
     {
       "id": "mls-8108081",
-      "rank": 5,
+      "rank": 4,
       "score": 63,
       "title": "Lot 1 Bluestem Lane",
       "city": "Lampasas",
@@ -1060,7 +863,7 @@
         "Confirm wildlife valuation continuity, FEMA overlay and exact route",
         "Central Texas GCD requires well registration and transfer of ownership within 90 days; request district well registration and pump installation records."
       ],
-      "next": "Request well completion report, installed equipment details, restrictions, survey, wildlife plan and road agreement.",
+      "next": "Obtain exact survey, well test, road agreement, wildlife plan and documentation of trails/clearings; scope site work.",
       "url": "https://www.redfin.com/TX/Lampasas/Lot-1-Bluestem-LN-76550/home/198838533",
       "source": "Redfin / Unlock MLS 8108081",
       "extraUrl": "https://www.compass.com/homedetails/Lot-1-Bluestem-Ln-Lampasas-TX-76550/21EKEJ_pid/",
@@ -1084,7 +887,8 @@
         "ownership": 3,
         "carrying": 4,
         "negotiability": 4.5,
-        "corridor": 1.5
+        "corridor": 1.5,
+        "recreation": 2.5
       },
       "evidenceConfidence": "Preliminary: MLS/broker claims corroborated where possible; no complete official parcel, title, utility, route or well verification",
       "asOf": "2026-12-06",
@@ -1198,7 +1002,7 @@
         ],
         "reviewedOn": "2026-12-06"
       },
-      "previousScore": 65,
+      "previousScore": 63,
       "previousScoreBreakdown": {
         "water": 3,
         "beauty": 4,
@@ -1209,13 +1013,14 @@
         "location": 3.5,
         "ownership": 3,
         "carrying": 4,
-        "negotiability": 4.5
+        "negotiability": 4.5,
+        "corridor": 1.5
       },
       "screeningStatus": "Eligible",
       "scoreRationale": "Reported substantial tree cover, drilled well, attractive acreage and reduced price. Pump, yield, utilities, exact parcel and flood exposure remain unverified.",
-      "scoreRevision": "V3.3",
+      "scoreRevision": "V3.4",
       "gisEvidenceAsOf": "2026-12-06T19:33:50+00:00",
-      "previousScoreRevision": "V3.2",
+      "previousScoreRevision": "V3.3",
       "negotiation": {
         "method": "N1",
         "asOf": "2026-12-06",
@@ -1292,6 +1097,263 @@
         "rating": 1.5,
         "band": "West / northwest secondary",
         "detail": "Outside the priority eastern corridors; remains eligible when intrinsic property quality and economics justify it."
+      },
+      "recreation": {
+        "rating": 2.5,
+        "internalAccess": "Mixed woodland/pasture advertised; internal trails and accessible clearings unverified.",
+        "waterAccess": "No accessible recreational water feature established.",
+        "sitePreparation": "Verify well equipment, power, driveway, trails and septic before budgeting.",
+        "roadAndTown": "Private road with maintenance agreement; 72-minute reference route.",
+        "evidence": "Listing and route; parent tract mismatch.",
+        "asOf": "2026-12-06",
+        "note": "Qualitative screening, not a survey or inspection. An unknown trail network is not proof of absence. Existing tracks, water access and legal permissions must be confirmed; no speculative construction cost or discount included."
+      }
+    },
+    {
+      "id": "mls-627250",
+      "title": "3051 County Road 3270",
+      "city": "Kempner",
+      "county": "Lampasas",
+      "zip": "76539",
+      "price": 360000,
+      "acres": 10.2,
+      "status": "Active reported",
+      "waterType": "public",
+      "water": "Kempner WSC water serving home per MLS narrative",
+      "land": "Partly wooded; rising hilltop terrain; 960 sq ft 2025 2BR/1BA house",
+      "access": "County road frontage; perimeter fence reported",
+      "restrictions": "Advertised no HOA/deed restrictions; verify title",
+      "flood": "Redfin building Flood Factor 1/10; not a parcel-wide FEMA overlay",
+      "tax": "$2,943 (2026 listing); ag valuation claimed; improvements reassessment risk",
+      "utilities": "Electric; listing narrative says on-site sewer, structured data conflict",
+      "strengths": [
+        "Existing 2025 cabin-sized home and storage building",
+        "Water and electricity reportedly connected",
+        "Advertised unrestricted with agricultural valuation"
+      ],
+      "risks": [
+        "Verify permitted wastewater system; narrative and structured MLS conflict",
+        "Inspect foundation, roof, HVAC, permits, completion and legal living area",
+        "Determine usable slope, independent well feasibility and full post-sale taxes",
+        "Lampasas County well drilling requires prior Saratoga UWCD approval; district describes exempt wells as on parcels greater than 10 acres. Confirm actual surveyed size, intended use and spacing.",
+        "Kempner WSC published $80 monthly base charge for standard 5/8 x 3/4-inch meter; listed standard new-service fees total $5,650 before site-specific line extensions/other costs. Confirm provider and quote."
+      ],
+      "next": "Inspect home and wastewater; obtain permits, survey and utility bills; assess practical bedroom/bathroom expansion and existing trails.",
+      "url": "https://www.redfin.com/TX/Kempner/3051-County-Road-3270-76539/home/205378254",
+      "source": "Redfin / CTXMLS 627250",
+      "extraUrl": "https://www.landsearch.com/properties/3051-county-road-3270-kempner-tx-76539/5613348",
+      "parcelIds": [
+        "187576"
+      ],
+      "track": "improved",
+      "scoreBreakdown": {
+        "water": 4,
+        "beauty": 3.5,
+        "usable": 2.5,
+        "readiness": 4,
+        "economics": 4,
+        "investment": 2.5,
+        "location": 2.5,
+        "ownership": 3.5,
+        "carrying": 3.5,
+        "negotiability": 2.3,
+        "corridor": 1.5,
+        "recreation": 2.5
+      },
+      "score": 63,
+      "evidenceConfidence": "Preliminary: MLS/broker claims corroborated where possible; no complete official parcel, title, utility, route or well verification",
+      "asOf": "2026-12-06",
+      "diligenceSources": [
+        "https://www.redfin.com/TX/Kempner/3051-County-Road-3270-76539/home/205378254",
+        "https://www.landsearch.com/properties/3051-county-road-3270-kempner-tx-76539/5613348",
+        "https://www.saratogauwcd.org/new-well-information.html",
+        "https://kempnerwsc.com/current-rates"
+      ],
+      "rank": 5,
+      "geo": {
+        "lat": 31.1846,
+        "lng": -98.0023,
+        "source": "LandSearch · MLS 627250",
+        "url": "https://www.landsearch.com/properties/3051-county-road-3270-kempner-tx-76539/5613348",
+        "note": "Agent warns against address-based Google Maps navigation. Confirm gate using broker directions."
+      },
+      "listing": {
+        "description": "A newly built, single-story 960-square-foot house sits on 10.2 fenced acres, with wooded and open areas and a hilltop location. Two bedrooms, one full bath, a covered porch, high ceilings and an open living/kitchen layout are advertised. The kitchen features granite, a walk-in pantry and electric appliances. The agent describes vinyl plank floors, individual-room cooling and a detached storage building. Agricultural valuation, no deed restrictions or HOA, and Kempner WSC water service are claimed. The rural setting offers access to Copperas Cove and Fort Hood. Completion and wastewater information is inconsistent across listing fields; verify.",
+        "sections": [
+          [
+            "Listing and location",
+            {
+              "MLS": "CTXMLS 627250",
+              "Type": "Single-family residence",
+              "Listed": "Oct 9, 2026",
+              "County": "Lampasas",
+              "School district": "Lampasas ISD",
+              "Elevation at pin": "1,220 ft",
+              "Agent": "Andy Padron · Anchor Realty · 210-391-6888"
+            }
+          ],
+          [
+            "Land and improvements",
+            {
+              "Acreage": "10.2 acres",
+              "Land": "Wooded and open, mature trees, outside city limits",
+              "View": "Hills",
+              "Fencing": "Perimeter",
+              "Home": "960 sq ft, 2025, one story",
+              "Bedrooms / baths": "2 / 1 full",
+              "Condition": "Under construction in MLS structured data; verify completion",
+              "Exterior": "Hardiplank-type siding, composition shingles",
+              "Outdoor areas": "Deck, porch, storage building"
+            }
+          ],
+          [
+            "Interior and utilities",
+            {
+              "Heating / cooling": "Electric; window units in MLS; minisplits described",
+              "Flooring": "Carpet, vinyl",
+              "Features": "Granite counters, pantry, high/cathedral ceilings, eat-in kitchen, recessed lighting, ceiling fans, separate shower",
+              "Appliances": "Electric range, microwave, disposal, washer, dryer, electric water heater",
+              "Water": "Kempner WSC reported",
+              "Wastewater": "Public sewer field conflicts with on-site system in description"
+            }
+          ],
+          [
+            "Financial and legal",
+            {
+              "Annual tax": "$2,943 (2026)",
+              "Parcel": "187576",
+              "Legal description": "ABST 1531 A B STORM, TRACT 2, ACRES 10.2",
+              "Ag valuation": "Reported",
+              "HOA / restrictions": "None advertised; confirm title"
+            }
+          ],
+          [
+            "Directions",
+            {
+              "Broker directions": "IH-14 west, SH-9/FM 116, N First St, Lutheran Church Rd, Summers Rd, FM 1113, CR 3295, CR 3270; property on left. Agent recommends Apple Maps for address navigation."
+            }
+          ]
+        ],
+        "history": [
+          [
+            "Oct 9, 2026",
+            "Listed",
+            "$360,000"
+          ]
+        ],
+        "sourceLinks": [
+          [
+            "Original listing",
+            "https://www.redfin.com/TX/Kempner/3051-County-Road-3270-76539/home/205378254"
+          ],
+          [
+            "LandSearch · MLS facts and photos",
+            "https://www.landsearch.com/properties/3051-county-road-3270-kempner-tx-76539/5613348"
+          ]
+        ],
+        "reviewedOn": "2026-12-06"
+      },
+      "previousScore": 65,
+      "previousScoreBreakdown": {
+        "water": 4,
+        "beauty": 3.5,
+        "usable": 2.5,
+        "readiness": 4,
+        "economics": 4,
+        "investment": 2.5,
+        "location": 2.5,
+        "ownership": 3.5,
+        "carrying": 3.5,
+        "negotiability": 2.3,
+        "corridor": 1.5
+      },
+      "screeningStatus": "Eligible",
+      "scoreRationale": "Newer functional accommodation is a strong readiness advantage; 960 sq ft, two bedrooms and one bathroom limit capacity. Internal recreation remains unverified; modeled canopy 22.1%. Confirm wastewater, completion and expansion feasibility.",
+      "scoreRevision": "V3.4",
+      "gisEvidenceAsOf": "2026-12-06T19:33:50+00:00",
+      "previousScoreRevision": "V3.3",
+      "negotiation": {
+        "method": "N1",
+        "asOf": "2026-12-06",
+        "rating": 2.3,
+        "band": "Limited",
+        "evidenceCoveragePct": 35,
+        "firstObservedListing": "2026-10-09",
+        "latestObservedListingEntry": "2026-10-09",
+        "observedMarketingSpanDays": 58,
+        "daysSinceLatestObservedEntry": 58,
+        "firstObservedAsk": 360000,
+        "currentAsk": 360000,
+        "historicalReductionPct": null,
+        "explicitPriceCutCount": 0,
+        "latestPriceCutDate": null,
+        "daysSinceLatestCut": null,
+        "relisted": false,
+        "priorContractThenRelisted": false,
+        "signals": [
+          {
+            "key": "marketAge",
+            "label": "Observed marketing span",
+            "weight": 35,
+            "rating": 2,
+            "detail": "58 days since first observed listing (2026-10-09); not continuous active DOM."
+          },
+          {
+            "key": "priceReductions",
+            "label": "Price reductions",
+            "weight": 30,
+            "rating": null,
+            "detail": "0% below first observed ask of $360,000; 0 explicitly recorded price cut(s)."
+          },
+          {
+            "key": "relisting",
+            "label": "Relisting / contract history",
+            "weight": 15,
+            "rating": null,
+            "detail": "No qualifying relisting signal established in snapshot."
+          },
+          {
+            "key": "sellerFlexibility",
+            "label": "Seller flexibility",
+            "weight": 10,
+            "rating": null,
+            "detail": "No explicit seller signal documented."
+          },
+          {
+            "key": "localMarket",
+            "label": "Comparable market evidence",
+            "weight": 10,
+            "rating": null,
+            "detail": "No matched closed-sale/list-to-sale or segment-specific DOM evidence established."
+          }
+        ],
+        "flags": [],
+        "sourceLinks": [
+          [
+            "Original listing",
+            "https://www.redfin.com/TX/Kempner/3051-County-Road-3270-76539/home/205378254"
+          ],
+          [
+            "LandSearch · MLS facts and photos",
+            "https://www.landsearch.com/properties/3051-county-road-3270-kempner-tx-76539/5613348"
+          ]
+        ],
+        "note": "Heuristic leverage score, not probability of accepting an offer or an estimate of fair value. Listing snapshots may omit events; elapsed span is not MLS cumulative active days. Unknown signals are neutral. No assumed discount is included in economics."
+      },
+      "corridor": {
+        "rating": 1.5,
+        "band": "West / northwest secondary",
+        "detail": "Outside the priority eastern corridors; remains eligible when intrinsic property quality and economics justify it."
+      },
+      "recreation": {
+        "rating": 2.5,
+        "internalAccess": "Fenced tract with hilltop house and open/wooded areas; interior trail network not established.",
+        "waterAccess": "No recreational water feature established.",
+        "sitePreparation": "Existing accommodation and connected utilities reported; inspect building and wastewater, verify expansion and internal access.",
+        "roadAndTown": "County road frontage reported; 77-minute Cedar Park reference route.",
+        "evidence": "Listing and GIS; interior access unverified.",
+        "asOf": "2026-12-06",
+        "note": "Qualitative screening, not a survey or inspection. An unknown trail network is not proof of absence. Existing tracks, water access and legal permissions must be confirmed; no speculative construction cost or discount included."
       }
     },
     {
@@ -1321,7 +1383,7 @@
         "Ask why prior contingent sale fell through",
         "HOA and road agreement may limit future structures"
       ],
-      "next": "Obtain title/HOA rules, home inspection, septic records and seller disclosure.",
+      "next": "Inspect home, workshop, existing trails and creek; review HOA, prior contract fallout, access and septic records.",
       "url": "https://www.redfin.com/TX/Kempner/770-Private-Road-3447-76539/home/136496449",
       "source": "Redfin / CTXMLS 606340",
       "extraUrl": "https://www.landsearch.com/properties/770-private-rd-3447-kempner-tx-76539/5101170",
@@ -1337,9 +1399,10 @@
         "ownership": 2.5,
         "carrying": 2.5,
         "negotiability": 3.3,
-        "corridor": 1.5
+        "corridor": 1.5,
+        "recreation": 3.5
       },
-      "score": 61,
+      "score": 62,
       "evidenceConfidence": "Preliminary: MLS/broker claims corroborated where possible; no complete official parcel, title, utility, route or well verification",
       "asOf": "2026-12-06",
       "diligenceSources": [
@@ -1450,7 +1513,7 @@
       "parcelIds": [
         "4208"
       ],
-      "previousScore": 63,
+      "previousScore": 61,
       "previousScoreBreakdown": {
         "water": 4,
         "beauty": 2.5,
@@ -1461,13 +1524,14 @@
         "location": 3.5,
         "ownership": 2.5,
         "carrying": 2.5,
-        "negotiability": 3.3
+        "negotiability": 3.3,
+        "corridor": 1.5
       },
       "screeningStatus": "Eligible",
-      "scoreRationale": "3 bedrooms/2 baths, workshop and established utilities offer practical weekend capacity. Older manufactured home condition is unknown; modeled canopy 12.2%, FEMA coverage unavailable and appraisal acreage differs from listing.",
-      "scoreRevision": "V3.3",
+      "scoreRationale": "Three bedrooms/two baths, established utilities, workshop and advertised trails/creek provide a practical recreational base. Older manufactured home condition and HOA rules remain important; modeled canopy 12.2%, FEMA coverage unavailable.",
+      "scoreRevision": "V3.4",
       "gisEvidenceAsOf": "2026-12-06T19:33:50+00:00",
-      "previousScoreRevision": "V3.2",
+      "previousScoreRevision": "V3.3",
       "negotiation": {
         "method": "N1",
         "asOf": "2026-12-06",
@@ -1543,12 +1607,261 @@
         "rating": 1.5,
         "band": "West / northwest secondary",
         "detail": "Outside the priority eastern corridors; remains eligible when intrinsic property quality and economics justify it."
+      },
+      "recreation": {
+        "rating": 3.5,
+        "internalAccess": "Trails, workshop and livestock facilities reported; inspect continuity and maintenance.",
+        "waterAccess": "Natural creek area advertised; flow and safe bank access unverified.",
+        "sitePreparation": "Existing accommodation/utility infrastructure may avoid substantial site work; home and workshop condition, trail usability and creek access require inspection.",
+        "roadAndTown": "Private road; 70-minute reference route; verify road obligations.",
+        "evidence": "Listing and GIS; trail quality unverified.",
+        "asOf": "2026-12-06",
+        "note": "Qualitative screening, not a survey or inspection. An unknown trail network is not proof of absence. Existing tracks, water access and legal permissions must be confirmed; no speculative construction cost or discount included."
+      }
+    },
+    {
+      "id": "mls-602459",
+      "title": "County Road 4700 · Lot 6",
+      "city": "Kempner",
+      "county": "Lampasas",
+      "zip": "76539",
+      "price": 180000,
+      "acres": 10.1,
+      "status": "Active reported",
+      "waterType": "public",
+      "water": "Kempner WSC co-op water advertised available; no installed meter confirmed",
+      "land": "Heavily wooded 10.1-acre lot",
+      "access": "County road area; specific frontage and access unverified",
+      "restrictions": "Not verified",
+      "flood": "Not independently checked",
+      "tax": "$262 (2025 listing; parent tract allocation unknown)",
+      "utilities": "Water available claimed; septic needed; power quote needed",
+      "strengths": [
+        "Low asking price and wooded setting",
+        "Co-op water potentially available",
+        "Outside city limits per listing"
+      ],
+      "risks": [
+        "Listing references 157.457-acre parent legal description; confirm exact lot survey and recorded split",
+        "Confirm water meter capacity and cost; well feasibility unknown",
+        "Verify restrictions, tree clearing, FEMA flood and electric access",
+        "Lampasas County well drilling requires prior Saratoga UWCD approval; district describes exempt wells as on parcels greater than 10 acres. Confirm actual surveyed size, intended use and spacing.",
+        "Kempner WSC published $80 monthly base charge for standard 5/8 x 3/4-inch meter; listed standard new-service fees total $5,650 before site-specific line extensions/other costs. Confirm provider and quote."
+      ],
+      "next": "Obtain lot survey and reliable gate coordinates, documented paths/clearing, deed restrictions and utility quote.",
+      "url": "https://www.landsearch.com/properties/county-road-4700-kempner-tx-76539/5018547",
+      "source": "LandSearch / CTXMLS 602459",
+      "extraUrl": "https://www.zillow.com/homedetails/County-Road-4700-Kempner-TX-76539/460064780_zpid/",
+      "parcelIds": [
+        "177202 (parent listing ID)"
+      ],
+      "track": "raw",
+      "scoreBreakdown": {
+        "water": 3,
+        "beauty": 4.5,
+        "usable": 2.5,
+        "readiness": 1,
+        "economics": 4,
+        "investment": 2.5,
+        "location": 2.5,
+        "ownership": 2.5,
+        "carrying": 3,
+        "negotiability": 3,
+        "corridor": 1.5,
+        "recreation": 2.5
+      },
+      "score": 59,
+      "evidenceConfidence": "Preliminary: MLS/broker claims corroborated where possible; no complete official parcel, title, utility, route or well verification",
+      "asOf": "2026-12-06",
+      "diligenceSources": [
+        "https://www.landsearch.com/properties/county-road-4700-kempner-tx-76539/5018547",
+        "https://www.zillow.com/homedetails/County-Road-4700-Kempner-TX-76539/460064780_zpid/",
+        "https://www.saratogauwcd.org/new-well-information.html",
+        "https://kempnerwsc.com/current-rates"
+      ],
+      "rank": 7,
+      "geo": null,
+      "listing": {
+        "description": "A heavily wooded 10.1-acre portion of a larger tract, marketed as a private rural homesite, workshop location, recreational retreat or land investment. Co-op water from Kempner Water Supply is advertised as available, but installation of a meter is not established. Outside city limits in Lampasas ISD, the tract is described as accessible to Copperas Cove, Fort Hood, Lampasas and Austin. Septic installation and verification of legal access, utilities and the specific surveyed lot are needed.",
+        "sections": [
+          [
+            "Listing and location",
+            {
+              "MLS": "CTXMLS 602459",
+              "Type": "Unimproved land",
+              "Listed": "Jan 30, 2026",
+              "County": "Lampasas",
+              "District": "Lampasas ISD",
+              "Agent": "Bradley Sheppard · HB Sheppard Real Estate · 254-541-2731",
+              "Photos": "8 at source"
+            }
+          ],
+          [
+            "Land and utilities",
+            {
+              "Size": "10.1 acres, Lot 6",
+              "Vegetation": "Heavily wooded",
+              "Zoning": "Agriculture per MLS",
+              "City limits": "Outside",
+              "Fencing / structures": "None reported",
+              "Water": "Community/co-op, availability claimed",
+              "Sewer": "Septic needed",
+              "HOA": "None reported",
+              "Waterfront": "None reported"
+            }
+          ],
+          [
+            "Financial and legal",
+            {
+              "Annual tax": "$262 (2025; parent assessment may differ)",
+              "Parent parcel": "177202",
+              "Parent legal description": "157.457 acres ABST 0194 E T R R CO & 0.287 acres MJ SMITH ABST 1026",
+              "Terms": "Cash, conventional, VA",
+              "Location confidence": "No reliable Lot 6 pin exposed; multiple listings use the parent address."
+            }
+          ],
+          [
+            "Directions",
+            {
+              "Broker directions": "US 190 west to Copperas Cove bypass; left FM 2657 for 1.7 mi; right FM 2808 for 1.4 mi; left CR 4700 about a mile; look for signs."
+            }
+          ]
+        ],
+        "history": [
+          [
+            "Jan 30, 2026",
+            "Listed under MLS 602459",
+            "$180,000"
+          ]
+        ],
+        "sourceLinks": [
+          [
+            "LandSearch · MLS facts and photos",
+            "https://www.landsearch.com/properties/county-road-4700-kempner-tx-76539/5018547"
+          ],
+          [
+            "Realtor.com · Lot 6",
+            "https://www.realtor.com/realestateandhomes-detail/County-4700-Rd-Lot-6_Kempner_TX_76539_M99334-22496"
+          ],
+          [
+            "HAR · lot information and map",
+            "https://www.har.com/homedetail/county-road-4700-lot:-6-kempner-tx-76539/17531765"
+          ]
+        ],
+        "reviewedOn": "2026-12-06"
+      },
+      "geoUnavailableReason": "Lot 6 shares a parent parcel and address with several listings. No reliable tract-specific pin was exposed. Obtain the lot survey or coordinates from the agent.",
+      "previousScore": 58,
+      "previousScoreBreakdown": {
+        "water": 3,
+        "beauty": 4.5,
+        "usable": 2.5,
+        "readiness": 1,
+        "economics": 4,
+        "investment": 2.5,
+        "location": 2.5,
+        "ownership": 2.5,
+        "carrying": 3,
+        "negotiability": 3,
+        "corridor": 1.5
+      },
+      "screeningStatus": "Eligible",
+      "scoreRationale": "Heavily wooded acreage advertised at attractive price; no dependable parcel location or confirmed installed water meter. Scenic fit based on listing only.",
+      "scoreRevision": "V3.4",
+      "gisEvidenceAsOf": "2026-12-06T19:33:50+00:00",
+      "previousScoreRevision": "V3.3",
+      "negotiation": {
+        "method": "N1",
+        "asOf": "2026-12-06",
+        "rating": 3,
+        "band": "Moderate",
+        "evidenceCoveragePct": 35,
+        "firstObservedListing": "2026-01-30",
+        "latestObservedListingEntry": "2026-01-30",
+        "observedMarketingSpanDays": 310,
+        "daysSinceLatestObservedEntry": 310,
+        "firstObservedAsk": 180000,
+        "currentAsk": 180000,
+        "historicalReductionPct": null,
+        "explicitPriceCutCount": 0,
+        "latestPriceCutDate": null,
+        "daysSinceLatestCut": null,
+        "relisted": false,
+        "priorContractThenRelisted": false,
+        "signals": [
+          {
+            "key": "marketAge",
+            "label": "Observed marketing span",
+            "weight": 35,
+            "rating": 4,
+            "detail": "310 days since first observed listing (2026-01-30); not continuous active DOM."
+          },
+          {
+            "key": "priceReductions",
+            "label": "Price reductions",
+            "weight": 30,
+            "rating": null,
+            "detail": "0% below first observed ask of $180,000; 0 explicitly recorded price cut(s)."
+          },
+          {
+            "key": "relisting",
+            "label": "Relisting / contract history",
+            "weight": 15,
+            "rating": null,
+            "detail": "No qualifying relisting signal established in snapshot."
+          },
+          {
+            "key": "sellerFlexibility",
+            "label": "Seller flexibility",
+            "weight": 10,
+            "rating": null,
+            "detail": "No explicit seller signal documented."
+          },
+          {
+            "key": "localMarket",
+            "label": "Comparable market evidence",
+            "weight": 10,
+            "rating": null,
+            "detail": "No matched closed-sale/list-to-sale or segment-specific DOM evidence established."
+          }
+        ],
+        "flags": [],
+        "sourceLinks": [
+          [
+            "LandSearch · MLS facts and photos",
+            "https://www.landsearch.com/properties/county-road-4700-kempner-tx-76539/5018547"
+          ],
+          [
+            "Realtor.com · Lot 6",
+            "https://www.realtor.com/realestateandhomes-detail/County-4700-Rd-Lot-6_Kempner_TX_76539_M99334-22496"
+          ],
+          [
+            "HAR · lot information and map",
+            "https://www.har.com/homedetail/county-road-4700-lot:-6-kempner-tx-76539/17531765"
+          ]
+        ],
+        "note": "Heuristic leverage score, not probability of accepting an offer or an estimate of fair value. Listing snapshots may omit events; elapsed span is not MLS cumulative active days. Unknown signals are neutral. No assumed discount is included in economics."
+      },
+      "corridor": {
+        "rating": 1.5,
+        "band": "West / northwest secondary",
+        "detail": "Outside the priority eastern corridors; remains eligible when intrinsic property quality and economics justify it."
+      },
+      "recreation": {
+        "rating": 2.5,
+        "internalAccess": "Heavily wooded; internal routes and exact entrance not established.",
+        "waterAccess": "No recreational water feature established.",
+        "sitePreparation": "Obtain clearing/trail and utility estimates only after exact lot is identified.",
+        "roadAndTown": "County road area; no reliable listing pin or route.",
+        "evidence": "Listing only; parcel unresolved.",
+        "asOf": "2026-12-06",
+        "note": "Qualitative screening, not a survey or inspection. An unknown trail network is not proof of absence. Existing tracks, water access and legal permissions must be confirmed; no speculative construction cost or discount included."
       }
     },
     {
       "id": "mls-4501980",
-      "rank": 7,
-      "score": 59,
+      "rank": 8,
+      "score": 58,
       "title": "4772-1 County Road 340",
       "city": "Burnet",
       "county": "Burnet",
@@ -1575,7 +1888,7 @@
         "Confirm electricity connection cost, septic feasibility, exact boundaries and post-split tax basis",
         "Central Texas GCD requires well registration and transfer of ownership within 90 days; request district well registration and pump installation records."
       ],
-      "next": "Request tract 1 survey, recorded restrictions, tract-specific well report and pump test; obtain CAD record 49476.",
+      "next": "Request tract survey, well yield and equipment records, restrictions, utility quotes and existing trail/driveway documentation; monitor asking price.",
       "url": "https://www.coldwellbankerhomes.com/tx/burnet/4772-1-county-road-340/pid_74151179/",
       "source": "Coldwell Banker / Unlock MLS 4501980",
       "extraUrl": "https://www.compass.com/homedetails/4772-1-County-Road-340-Burnet-TX-78611/26Y2ZT_pid/",
@@ -1592,14 +1905,15 @@
         "water": 3.5,
         "beauty": 2.5,
         "usable": 3.5,
-        "readiness": 2,
+        "readiness": 1.5,
         "economics": 2.5,
         "investment": 3,
         "location": 4,
         "ownership": 3,
         "carrying": 3,
         "negotiability": 4.1,
-        "corridor": 1.5
+        "corridor": 1.5,
+        "recreation": 2.5
       },
       "evidenceConfidence": "Preliminary: MLS/broker claims corroborated where possible; no complete official parcel, title, utility, route or well verification",
       "asOf": "2026-12-06",
@@ -1724,7 +2038,7 @@
         ],
         "reviewedOn": "2026-12-06"
       },
-      "previousScore": 61,
+      "previousScore": 59,
       "previousScoreBreakdown": {
         "water": 3.5,
         "beauty": 2.5,
@@ -1735,11 +2049,12 @@
         "location": 4,
         "ownership": 3,
         "carrying": 3,
-        "negotiability": 4.1
+        "negotiability": 4.1,
+        "corridor": 1.5
       },
       "screeningStatus": "Eligible",
-      "scoreRationale": "Well and gate offer a head start, but the $210k price still leaves substantial development work. Moderate scenic fit. Level terrain/no floodplain are listing claims; CAD returned the 129.15-acre parent, not the offered tract.",
-      "scoreRevision": "V3.3",
+      "scoreRationale": "Existing well and paved arrival access are positives; gate does not establish interior recreational access. Price still leaves substantial site development. No independent offered-tract flood analysis because the appraisal match is a parent parcel.",
+      "scoreRevision": "V3.4",
       "gisEvidenceAsOf": "2026-12-06T19:33:50+00:00",
       "negotiationEvidence": {
         "sellerSignal": {
@@ -1747,7 +2062,7 @@
           "detail": "Seller financing advertised; signals possible flexibility on terms, not proof of flexibility on price."
         }
       },
-      "previousScoreRevision": "V3.2",
+      "previousScoreRevision": "V3.3",
       "negotiation": {
         "method": "N1",
         "asOf": "2026-12-06",
@@ -1824,233 +2139,16 @@
         "rating": 1.5,
         "band": "West / northwest secondary",
         "detail": "Outside the priority eastern corridors; remains eligible when intrinsic property quality and economics justify it."
-      }
-    },
-    {
-      "id": "mls-602459",
-      "title": "County Road 4700 · Lot 6",
-      "city": "Kempner",
-      "county": "Lampasas",
-      "zip": "76539",
-      "price": 180000,
-      "acres": 10.1,
-      "status": "Active reported",
-      "waterType": "public",
-      "water": "Kempner WSC co-op water advertised available; no installed meter confirmed",
-      "land": "Heavily wooded 10.1-acre lot",
-      "access": "County road area; specific frontage and access unverified",
-      "restrictions": "Not verified",
-      "flood": "Not independently checked",
-      "tax": "$262 (2025 listing; parent tract allocation unknown)",
-      "utilities": "Water available claimed; septic needed; power quote needed",
-      "strengths": [
-        "Low asking price and wooded setting",
-        "Co-op water potentially available",
-        "Outside city limits per listing"
-      ],
-      "risks": [
-        "Listing references 157.457-acre parent legal description; confirm exact lot survey and recorded split",
-        "Confirm water meter capacity and cost; well feasibility unknown",
-        "Verify restrictions, tree clearing, FEMA flood and electric access",
-        "Lampasas County well drilling requires prior Saratoga UWCD approval; district describes exempt wells as on parcels greater than 10 acres. Confirm actual surveyed size, intended use and spacing.",
-        "Kempner WSC published $80 monthly base charge for standard 5/8 x 3/4-inch meter; listed standard new-service fees total $5,650 before site-specific line extensions/other costs. Confirm provider and quote."
-      ],
-      "next": "Request Lot 6 survey, deed restrictions and written Kempner WSC availability/cost.",
-      "url": "https://www.landsearch.com/properties/county-road-4700-kempner-tx-76539/5018547",
-      "source": "LandSearch / CTXMLS 602459",
-      "extraUrl": "https://www.zillow.com/homedetails/County-Road-4700-Kempner-TX-76539/460064780_zpid/",
-      "parcelIds": [
-        "177202 (parent listing ID)"
-      ],
-      "track": "raw",
-      "scoreBreakdown": {
-        "water": 3,
-        "beauty": 4.5,
-        "usable": 2.5,
-        "readiness": 1,
-        "economics": 4,
-        "investment": 2.5,
-        "location": 2.5,
-        "ownership": 2.5,
-        "carrying": 3,
-        "negotiability": 3,
-        "corridor": 1.5
       },
-      "score": 58,
-      "evidenceConfidence": "Preliminary: MLS/broker claims corroborated where possible; no complete official parcel, title, utility, route or well verification",
-      "asOf": "2026-12-06",
-      "diligenceSources": [
-        "https://www.landsearch.com/properties/county-road-4700-kempner-tx-76539/5018547",
-        "https://www.zillow.com/homedetails/County-Road-4700-Kempner-TX-76539/460064780_zpid/",
-        "https://www.saratogauwcd.org/new-well-information.html",
-        "https://kempnerwsc.com/current-rates"
-      ],
-      "rank": 8,
-      "geo": null,
-      "listing": {
-        "description": "A heavily wooded 10.1-acre portion of a larger tract, marketed as a private rural homesite, workshop location, recreational retreat or land investment. Co-op water from Kempner Water Supply is advertised as available, but installation of a meter is not established. Outside city limits in Lampasas ISD, the tract is described as accessible to Copperas Cove, Fort Hood, Lampasas and Austin. Septic installation and verification of legal access, utilities and the specific surveyed lot are needed.",
-        "sections": [
-          [
-            "Listing and location",
-            {
-              "MLS": "CTXMLS 602459",
-              "Type": "Unimproved land",
-              "Listed": "Jan 30, 2026",
-              "County": "Lampasas",
-              "District": "Lampasas ISD",
-              "Agent": "Bradley Sheppard · HB Sheppard Real Estate · 254-541-2731",
-              "Photos": "8 at source"
-            }
-          ],
-          [
-            "Land and utilities",
-            {
-              "Size": "10.1 acres, Lot 6",
-              "Vegetation": "Heavily wooded",
-              "Zoning": "Agriculture per MLS",
-              "City limits": "Outside",
-              "Fencing / structures": "None reported",
-              "Water": "Community/co-op, availability claimed",
-              "Sewer": "Septic needed",
-              "HOA": "None reported",
-              "Waterfront": "None reported"
-            }
-          ],
-          [
-            "Financial and legal",
-            {
-              "Annual tax": "$262 (2025; parent assessment may differ)",
-              "Parent parcel": "177202",
-              "Parent legal description": "157.457 acres ABST 0194 E T R R CO & 0.287 acres MJ SMITH ABST 1026",
-              "Terms": "Cash, conventional, VA",
-              "Location confidence": "No reliable Lot 6 pin exposed; multiple listings use the parent address."
-            }
-          ],
-          [
-            "Directions",
-            {
-              "Broker directions": "US 190 west to Copperas Cove bypass; left FM 2657 for 1.7 mi; right FM 2808 for 1.4 mi; left CR 4700 about a mile; look for signs."
-            }
-          ]
-        ],
-        "history": [
-          [
-            "Jan 30, 2026",
-            "Listed under MLS 602459",
-            "$180,000"
-          ]
-        ],
-        "sourceLinks": [
-          [
-            "LandSearch · MLS facts and photos",
-            "https://www.landsearch.com/properties/county-road-4700-kempner-tx-76539/5018547"
-          ],
-          [
-            "Realtor.com · Lot 6",
-            "https://www.realtor.com/realestateandhomes-detail/County-4700-Rd-Lot-6_Kempner_TX_76539_M99334-22496"
-          ],
-          [
-            "HAR · lot information and map",
-            "https://www.har.com/homedetail/county-road-4700-lot:-6-kempner-tx-76539/17531765"
-          ]
-        ],
-        "reviewedOn": "2026-12-06"
-      },
-      "geoUnavailableReason": "Lot 6 shares a parent parcel and address with several listings. No reliable tract-specific pin was exposed. Obtain the lot survey or coordinates from the agent.",
-      "previousScore": 60,
-      "previousScoreBreakdown": {
-        "water": 3,
-        "beauty": 4.5,
-        "usable": 2.5,
-        "readiness": 1,
-        "economics": 4,
-        "investment": 2.5,
-        "location": 2.5,
-        "ownership": 2.5,
-        "carrying": 3,
-        "negotiability": 3
-      },
-      "screeningStatus": "Eligible",
-      "scoreRationale": "Heavily wooded acreage advertised at attractive price; no dependable parcel location or confirmed installed water meter. Scenic fit based on listing only.",
-      "scoreRevision": "V3.3",
-      "gisEvidenceAsOf": "2026-12-06T19:33:50+00:00",
-      "previousScoreRevision": "V3.2",
-      "negotiation": {
-        "method": "N1",
+      "recreation": {
+        "rating": 2.5,
+        "internalAccess": "Level land and electric entry gate reported; interior trails not documented.",
+        "waterAccess": "Private well reported; no recreational surface water established.",
+        "sitePreparation": "Well reduces potential utility expense; still requires power/septic, accommodation and internal access as needed. Gate receives no standalone readiness premium.",
+        "roadAndTown": "Paved frontage reported; 60-minute reference route.",
+        "evidence": "Listing and route; parent tract mismatch.",
         "asOf": "2026-12-06",
-        "rating": 3,
-        "band": "Moderate",
-        "evidenceCoveragePct": 35,
-        "firstObservedListing": "2026-01-30",
-        "latestObservedListingEntry": "2026-01-30",
-        "observedMarketingSpanDays": 310,
-        "daysSinceLatestObservedEntry": 310,
-        "firstObservedAsk": 180000,
-        "currentAsk": 180000,
-        "historicalReductionPct": null,
-        "explicitPriceCutCount": 0,
-        "latestPriceCutDate": null,
-        "daysSinceLatestCut": null,
-        "relisted": false,
-        "priorContractThenRelisted": false,
-        "signals": [
-          {
-            "key": "marketAge",
-            "label": "Observed marketing span",
-            "weight": 35,
-            "rating": 4,
-            "detail": "310 days since first observed listing (2026-01-30); not continuous active DOM."
-          },
-          {
-            "key": "priceReductions",
-            "label": "Price reductions",
-            "weight": 30,
-            "rating": null,
-            "detail": "0% below first observed ask of $180,000; 0 explicitly recorded price cut(s)."
-          },
-          {
-            "key": "relisting",
-            "label": "Relisting / contract history",
-            "weight": 15,
-            "rating": null,
-            "detail": "No qualifying relisting signal established in snapshot."
-          },
-          {
-            "key": "sellerFlexibility",
-            "label": "Seller flexibility",
-            "weight": 10,
-            "rating": null,
-            "detail": "No explicit seller signal documented."
-          },
-          {
-            "key": "localMarket",
-            "label": "Comparable market evidence",
-            "weight": 10,
-            "rating": null,
-            "detail": "No matched closed-sale/list-to-sale or segment-specific DOM evidence established."
-          }
-        ],
-        "flags": [],
-        "sourceLinks": [
-          [
-            "LandSearch · MLS facts and photos",
-            "https://www.landsearch.com/properties/county-road-4700-kempner-tx-76539/5018547"
-          ],
-          [
-            "Realtor.com · Lot 6",
-            "https://www.realtor.com/realestateandhomes-detail/County-4700-Rd-Lot-6_Kempner_TX_76539_M99334-22496"
-          ],
-          [
-            "HAR · lot information and map",
-            "https://www.har.com/homedetail/county-road-4700-lot:-6-kempner-tx-76539/17531765"
-          ]
-        ],
-        "note": "Heuristic leverage score, not probability of accepting an offer or an estimate of fair value. Listing snapshots may omit events; elapsed span is not MLS cumulative active days. Unknown signals are neutral. No assumed discount is included in economics."
-      },
-      "corridor": {
-        "rating": 1.5,
-        "band": "West / northwest secondary",
-        "detail": "Outside the priority eastern corridors; remains eligible when intrinsic property quality and economics justify it."
+        "note": "Qualitative screening, not a survey or inspection. An unknown trail network is not proof of absence. Existing tracks, water access and legal permissions must be confirmed; no speculative construction cost or discount included."
       }
     },
     {
@@ -2081,7 +2179,7 @@
         "Confirm active status, restrictions and utility costs",
         "Lampasas County well drilling requires prior Saratoga UWCD approval; district describes exempt wells as on parcels greater than 10 acres. Confirm actual surveyed size, intended use and spacing."
       ],
-      "next": "Request well test and driller report, survey, FEMA overlay and CAD record.",
+      "next": "Confirm active status, exact survey and legal access; request existing trail evidence and well report.",
       "url": "https://www.landsearch.com/properties/county-road-4390-kempner-tx-76539/4537562",
       "source": "LandSearch / CTXMLS 582687",
       "extraUrl": "https://www.landsearch.com/properties/county-road-4390-kempner-tx-76539/4537562",
@@ -2097,9 +2195,10 @@
         "ownership": 2.5,
         "carrying": 3,
         "negotiability": 3.1,
-        "corridor": 1.5
+        "corridor": 1.5,
+        "recreation": 2.5
       },
-      "score": 54,
+      "score": 55,
       "evidenceConfidence": "Preliminary: MLS/broker claims corroborated where possible; no complete official parcel, title, utility, route or well verification",
       "asOf": "2026-12-06",
       "diligenceSources": [
@@ -2182,7 +2281,7 @@
       "parcelIds": [
         "14436 (parent listing ID)"
       ],
-      "previousScore": 56,
+      "previousScore": 54,
       "previousScoreBreakdown": {
         "water": 2,
         "beauty": 4,
@@ -2193,13 +2292,14 @@
         "location": 3.5,
         "ownership": 2.5,
         "carrying": 3,
-        "negotiability": 3.1
+        "negotiability": 3.1,
+        "corridor": 1.5
       },
       "screeningStatus": "Eligible",
       "scoreRationale": "Wooded hilltop and views advertised; untested old well, stale listing, parent parcel mismatch and unconfirmed power/access reduce readiness.",
-      "scoreRevision": "V3.3",
+      "scoreRevision": "V3.4",
       "gisEvidenceAsOf": "2026-12-06T19:33:50+00:00",
-      "previousScoreRevision": "V3.2",
+      "previousScoreRevision": "V3.3",
       "negotiation": {
         "method": "N1",
         "asOf": "2026-12-06",
@@ -2270,6 +2370,16 @@
         "rating": 1.5,
         "band": "West / northwest secondary",
         "detail": "Outside the priority eastern corridors; remains eligible when intrinsic property quality and economics justify it."
+      },
+      "recreation": {
+        "rating": 2.5,
+        "internalAccess": "Wooded hilltop; interior paths and tract access unverified.",
+        "waterAccess": "Creek-valley view potential does not establish direct creek access.",
+        "sitePreparation": "Verify well, access and power before scoping trail/driveway and dwelling work.",
+        "roadAndTown": "County road/private easement vicinity; 70-minute reference route.",
+        "evidence": "Listing and route; parent tract mismatch and stale status.",
+        "asOf": "2026-12-06",
+        "note": "Qualitative screening, not a survey or inspection. An unknown trail network is not proof of absence. Existing tracks, water access and legal permissions must be confirmed; no speculative construction cost or discount included."
       }
     },
     {
@@ -2299,7 +2409,7 @@
         "Rainwater-only supply not equivalent to proven well or public water",
         "Confirm permitted wastewater and year-round habitability, road and restrictions"
       ],
-      "next": "Watch status; if active, obtain well feasibility, permits, rainwater storage details and road agreement.",
+      "next": "Monitor status; if active, inspect cabin/grounds, trails and water/wastewater; obtain survey and road agreement.",
       "url": "https://www.landsearch.com/properties/119-county-road-107-lampasas-tx-76550/5602186",
       "source": "LandSearch / HLAR 179563",
       "extraUrl": "https://www.zillow.com/homedetails/119-County-Road-107-N-Lampasas-TX-76550/2081135611_zpid/",
@@ -2318,7 +2428,8 @@
         "ownership": 3,
         "carrying": 3.5,
         "negotiability": 2.3,
-        "corridor": 1.5
+        "corridor": 1.5,
+        "recreation": 3
       },
       "score": 57,
       "evidenceConfidence": "Preliminary: MLS/broker claims corroborated where possible; no complete official parcel, title, utility, route or well verification",
@@ -2407,7 +2518,7 @@
         ],
         "reviewedOn": "2026-12-06"
       },
-      "previousScore": 59,
+      "previousScore": 57,
       "previousScoreBreakdown": {
         "water": 1.5,
         "beauty": 4.5,
@@ -2418,13 +2529,14 @@
         "location": 3.5,
         "ownership": 3,
         "carrying": 3.5,
-        "negotiability": 2.3
+        "negotiability": 2.3,
+        "corridor": 1.5
       },
       "screeningStatus": "Availability watch",
       "scoreRationale": "Wooded acreage, views, small cabin and power provide a useful base; 456 sq ft and rainwater-only service limit immediate capacity. Backup offers only; parcel unresolved.",
-      "scoreRevision": "V3.3",
+      "scoreRevision": "V3.4",
       "gisEvidenceAsOf": "2026-12-06T19:33:50+00:00",
-      "previousScoreRevision": "V3.2",
+      "previousScoreRevision": "V3.3",
       "negotiation": {
         "method": "N1",
         "asOf": "2026-12-06",
@@ -2495,6 +2607,16 @@
         "rating": 1.5,
         "band": "West / northwest secondary",
         "detail": "Outside the priority eastern corridors; remains eligible when intrinsic property quality and economics justify it."
+      },
+      "recreation": {
+        "rating": 3,
+        "internalAccess": "Cabin, porch and fire pit offer immediate outdoor gathering space; trail network unverified.",
+        "waterAccess": "Rainwater supply reported; recreational water access not established.",
+        "sitePreparation": "Verify water/wastewater, cabin functionality and future expansion; inspect internal paths.",
+        "roadAndTown": "Private development road; 71-minute reference route.",
+        "evidence": "Listing and route; availability conflicting.",
+        "asOf": "2026-12-06",
+        "note": "Qualitative screening, not a survey or inspection. An unknown trail network is not proof of absence. Existing tracks, water access and legal permissions must be confirmed; no speculative construction cost or discount included."
       }
     },
     {
@@ -2526,7 +2648,7 @@
         "$35,000 above target budget",
         "Potential substantial floodplain; verify usable acreage"
       ],
-      "next": "Monitor for return to active; do not spend more diligence effort while pending.",
+      "next": "Monitor availability; if active, inspect dry areas and access with flood map and utility/septic documentation.",
       "url": "https://www.txranchbrokers.com/property/shady-oaks",
       "source": "Texas Ranch Brokers / Unlock MLS 8081558",
       "extraUrl": "https://www.zillow.com/homedetails/12291-Fm-2657-Kempner-TX-76539/125061594_zpid/",
@@ -2549,7 +2671,8 @@
         "ownership": 3,
         "carrying": 3,
         "negotiability": 2.5,
-        "corridor": 1.5
+        "corridor": 1.5,
+        "recreation": 2.5
       },
       "evidenceConfidence": "Preliminary: MLS/broker claims corroborated where possible; no complete official parcel, title, utility, route or well verification",
       "asOf": "2026-12-06",
@@ -2638,7 +2761,7 @@
         ],
         "reviewedOn": "2026-12-06"
       },
-      "previousScore": 59,
+      "previousScore": 57,
       "previousScoreBreakdown": {
         "water": 3.5,
         "beauty": 3.5,
@@ -2649,13 +2772,14 @@
         "location": 4,
         "ownership": 3,
         "carrying": 3,
-        "negotiability": 2.5
+        "negotiability": 2.5,
+        "corridor": 1.5
       },
       "screeningStatus": "Availability watch",
       "scoreRationale": "Existing meters, septic and barn are useful, but pending status and 53.4% mapped SFHA materially reduce priority. Only 27.3% of sampled slopes were gentle and outside SFHA.",
-      "scoreRevision": "V3.3",
+      "scoreRevision": "V3.4",
       "gisEvidenceAsOf": "2026-12-06T19:33:50+00:00",
-      "previousScoreRevision": "V3.2",
+      "previousScoreRevision": "V3.3",
       "negotiation": {
         "method": "N1",
         "asOf": "2026-12-06",
@@ -2730,6 +2854,16 @@
         "rating": 1.5,
         "band": "West / northwest secondary",
         "detail": "Outside the priority eastern corridors; remains eligible when intrinsic property quality and economics justify it."
+      },
+      "recreation": {
+        "rating": 2.5,
+        "internalAccess": "Barn, meters and gate reported; internal routes unverified, substantial flood exposure restricts usable areas.",
+        "waterAccess": "Seasonal creek reported; safe access unverified.",
+        "sitePreparation": "Verify existing infrastructure and safe dry access before any development assumptions.",
+        "roadAndTown": "49-minute reference route.",
+        "evidence": "Listing and matched GIS; pending.",
+        "asOf": "2026-12-06",
+        "note": "Qualitative screening, not a survey or inspection. An unknown trail network is not proof of absence. Existing tracks, water access and legal permissions must be confirmed; no speculative construction cost or discount included."
       }
     },
     {
@@ -2763,7 +2897,7 @@
         "SW Milam WSC requires membership transfer, service application, deed, notarized right-of-way easement and $50 transfer fee; new meters require a hydraulic study.",
         "Post Oak Savannah GCD requires registration and a certificate to drill even for qualifying exempt domestic wells."
       ],
-      "next": "Request severed tract survey and CAD subdivision/tax confirmation; SW Milam written service confirmation.",
+      "next": "Retain as low scenic fit; revisit only if materially changed offering.",
       "url": "https://www.coldwellbankerhomes.com/tx/thorndale/tbd-cr-3061/pid_73964666/",
       "source": "Coldwell Banker / CTXMLS 626398",
       "extraUrl": "https://www.landsearch.com/properties/thorndale-tx-76577/5587400",
@@ -2788,7 +2922,8 @@
         "ownership": 3.5,
         "carrying": 3.5,
         "negotiability": 2.3,
-        "corridor": 5
+        "corridor": 5,
+        "recreation": 2.5
       },
       "evidenceConfidence": "Preliminary: MLS/broker claims corroborated where possible; no complete official parcel, title, utility, route or well verification",
       "asOf": "2026-12-06",
@@ -2878,7 +3013,7 @@
         ],
         "reviewedOn": "2026-12-06"
       },
-      "previousScore": 55,
+      "previousScore": 58,
       "previousScoreBreakdown": {
         "water": 4,
         "beauty": 1,
@@ -2889,13 +3024,14 @@
         "location": 3.5,
         "ownership": 3.5,
         "carrying": 3.5,
-        "negotiability": 2.3
+        "negotiability": 2.3,
+        "corridor": 5
       },
       "screeningStatus": "Low scenic fit",
       "scoreRationale": "Predominantly open agricultural land, with trees along the western edge; installed public meter and low price do not offset the lack of a wooded recreational setting. Parent parcel mismatch.",
-      "scoreRevision": "V3.3",
+      "scoreRevision": "V3.4",
       "gisEvidenceAsOf": "2026-12-06T19:33:50+00:00",
-      "previousScoreRevision": "V3.2",
+      "previousScoreRevision": "V3.3",
       "negotiation": {
         "method": "N1",
         "asOf": "2026-12-06",
@@ -2968,6 +3104,16 @@
         "rating": 5,
         "band": "East / northeast priority",
         "detail": "Community in the US-79/Taylor or eastbound US-290 search corridor; exact route and proximity to industrial development require independent verification."
+      },
+      "recreation": {
+        "rating": 2.5,
+        "internalAccess": "Open agricultural tract; generally passable appearance does not establish existing recreational trails.",
+        "waterAccess": "Public water meter reported, not recreational water.",
+        "sitePreparation": "Would require development of recreational features and accommodation; do not value a hypothetical wooded setting.",
+        "roadAndTown": "Paved county road frontage; 61-minute reference route.",
+        "evidence": "Listing and route; parent tract mismatch.",
+        "asOf": "2026-12-06",
+        "note": "Qualitative screening, not a survey or inspection. An unknown trail network is not proof of absence. Existing tracks, water access and legal permissions must be confirmed; no speculative construction cost or discount included."
       }
     },
     {
@@ -2997,7 +3143,7 @@
         "Private road access and maintenance documentation",
         "Confirm actual topography, tree cover, water provider and well potential"
       ],
-      "next": "Compare with CR 3061; obtain CAD record R72086, survey, meter and access documentation.",
+      "next": "Retain as low scenic fit; revisit only if materially changed offering.",
       "url": "https://www.landsearch.com/properties/240-cummings-rd-thorndale-tx-76577/5364720",
       "source": "LandSearch / Unlock MLS 4490815",
       "extraUrl": "https://www.coldwellbankerhomes.com/tx/thorndale/240-cummings-rd/pid_72188653/",
@@ -3016,9 +3162,10 @@
         "ownership": 3,
         "carrying": 2,
         "negotiability": 2.8,
-        "corridor": 5
+        "corridor": 5,
+        "recreation": 2.5
       },
-      "score": 54,
+      "score": 55,
       "evidenceConfidence": "Preliminary: MLS/broker claims corroborated where possible; no complete official parcel, title, utility, route or well verification",
       "asOf": "2026-12-06",
       "diligenceSources": [
@@ -3114,7 +3261,7 @@
         ],
         "reviewedOn": "2026-12-06"
       },
-      "previousScore": 51,
+      "previousScore": 54,
       "previousScoreBreakdown": {
         "water": 4,
         "beauty": 0.5,
@@ -3125,13 +3272,14 @@
         "location": 3.5,
         "ownership": 3,
         "carrying": 2,
-        "negotiability": 2.8
+        "negotiability": 2.8,
+        "corridor": 5
       },
       "screeningStatus": "Low scenic fit",
       "scoreRationale": "Approximately 1% modeled tree canopy despite mostly gentle terrain and a water meter. High value placed on natural character makes this a low-fit recreational candidate.",
-      "scoreRevision": "V3.3",
+      "scoreRevision": "V3.4",
       "gisEvidenceAsOf": "2026-12-06T19:33:50+00:00",
-      "previousScoreRevision": "V3.2",
+      "previousScoreRevision": "V3.3",
       "negotiation": {
         "method": "N1",
         "asOf": "2026-12-06",
@@ -3208,19 +3356,30 @@
         "rating": 5,
         "band": "East / northeast priority",
         "detail": "Community in the US-79/Taylor or eastbound US-290 search corridor; exact route and proximity to industrial development require independent verification."
+      },
+      "recreation": {
+        "rating": 2.5,
+        "internalAccess": "Fenced open tract; no established recreational paths documented.",
+        "waterAccess": "Existing meter advertised; recreational water access not established.",
+        "sitePreparation": "Open terrain lacks the wooded character required; infrastructure and site preparation still needed.",
+        "roadAndTown": "Private maintained road; 65-minute reference route.",
+        "evidence": "Listing and matched GIS; approximately 1% canopy.",
+        "asOf": "2026-12-06",
+        "note": "Qualitative screening, not a survey or inspection. An unknown trail network is not proof of absence. Existing tracks, water access and legal permissions must be confirmed; no speculative construction cost or discount included."
       }
     }
   ],
   "scoreWeights": {
     "water": 17,
-    "beauty": 17,
-    "usable": 8,
-    "readiness": 12,
+    "beauty": 16,
+    "usable": 6,
+    "readiness": 8,
+    "recreation": 10,
     "economics": 10,
-    "investment": 4,
+    "investment": 3,
     "location": 7,
-    "ownership": 5,
-    "carrying": 3,
+    "ownership": 4,
+    "carrying": 2,
     "negotiability": 10,
     "corridor": 7
   },
@@ -3234,7 +3393,7 @@
     "lampasasCAD": "https://esearch.lampasascad.com/",
     "bastropCAD": "https://esearch.bastropcad.org/"
   },
-  "scoreRevision": "V3.3",
+  "scoreRevision": "V3.4",
   "scoreRevisedOn": "2026-12-06",
   "negotiationMethod": "N1: 35% observed listing span, 30% documented asking-price reduction, 15% relisting/contract history, 10% documented seller flexibility, 10% comparable market evidence. Unknowns score 2.5/5; evidence coverage is weight of established inputs, not a probability. Historical listing span includes possible gaps. Pending/stale status overrides action priority. No implied discount."
 }

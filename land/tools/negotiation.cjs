@@ -43,7 +43,7 @@ function calculateNegotiation(p,asOf){
   if(age!==null&&currentAge!==null&&age!==currentAge)flags.push("Relisting may reset portal DOM; observed span includes possible off-market gaps.");
   return {method:"N1",asOf:date,rating,band,evidenceCoveragePct:coverage,firstObservedListing:first,latestObservedListingEntry:last,observedMarketingSpanDays:age,daysSinceLatestObservedEntry:currentAge,firstObservedAsk:initial,currentAsk:p.price,historicalReductionPct:distinctPriceDates>=2?reduction:null,explicitPriceCutCount:cutDates.length,latestPriceCutDate:lastCut,daysSinceLatestCut:days(lastCut),relisted:historyRelisted,priorContractThenRelisted:priorContract,signals:evidence,flags,sourceLinks:p.listing?.sourceLinks||[],note:"Heuristic leverage score, not probability of accepting an offer or an estimate of fair value. Listing snapshots may omit events; elapsed span is not MLS cumulative active days. Unknown signals are neutral. No assumed discount is included in economics."};
 }
-const weights={"water":17,"beauty":17,"usable":8,"readiness":12,"economics":10,"investment":4,"location":7,"ownership":5,"carrying":3,"negotiability":10,"corridor":7};
+const weights={"water":17,"beauty":16,"usable":6,"readiness":8,"recreation":10,"economics":10,"investment":3,"location":7,"ownership":4,"carrying":2,"negotiability":10,"corridor":7};
 function weightedScore(b){for(const k of Object.keys(weights))if(!Number.isFinite(b[k])||b[k]<0||b[k]>5)throw Error("Invalid rating: "+k);return Math.round(Object.entries(weights).reduce((s,[k,w])=>s+w*b[k]/5,0));}
 function corridorAssessment(p){
  const city=String(p.city||"").toLowerCase().trim(),county=String(p.county||"").toLowerCase().split(/[;(]/)[0].trim(),lng=p.geo?.lng;
