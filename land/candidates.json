@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "runId": "2026-12-06-v2",
   "asOf": "2026-12-06",
-  "scoreMethod": "V2 provisional listing-based scores, 0–5 weighted water 22%, land quality 18%, investment 15%, economics 15%, location 12%, ownership/buildability 12%, carrying costs 6%. Neutral 2.5 used for unavailable information, including unverified driving times. Pilot scores retained separately; pending/backup status is independent of score. Evidence confidence is preliminary; no independent title, verified route, parcel-wide flood or well-yield confirmation.",
+  "scoreMethod": "V2 provisional listing-based scores, 0–5 weighted water 22%, land quality 18%, investment 15%, economics 15%, location 12%, ownership/buildability 12%, carrying costs 6%. Neutral 2.5 used for unavailable information, including unverified driving times. Pilot scores retained separately; pending/backup status is independent of score. Evidence confidence is preliminary; no independent title, verified route, parcel-wide flood or well-yield confirmation. Road-network distance and duration are now calculated separately in the browser from the saved origin to the approximate listing pin; stored V2 scores are unchanged.",
   "criteria": [
     "10+ acres; exceptional features over acreage alone",
     "Target price $250,000 or less; flag premium exceptions",
@@ -67,7 +67,90 @@
         "https://www.saratogauwcd.org/new-well-information.html",
         "https://kempnerwsc.com/current-rates"
       ],
-      "rank": 1
+      "rank": 1,
+      "geo": {
+        "lat": 31.1846,
+        "lng": -98.0023,
+        "source": "LandSearch · MLS 627250",
+        "url": "https://www.landsearch.com/properties/3051-county-road-3270-kempner-tx-76539/5613348",
+        "note": "Agent warns against address-based Google Maps navigation. Confirm gate using broker directions."
+      },
+      "listing": {
+        "description": "A newly built, single-story 960-square-foot house sits on 10.2 fenced acres, with wooded and open areas and a hilltop location. Two bedrooms, one full bath, a covered porch, high ceilings and an open living/kitchen layout are advertised. The kitchen features granite, a walk-in pantry and electric appliances. The agent describes vinyl plank floors, individual-room cooling and a detached storage building. Agricultural valuation, no deed restrictions or HOA, and Kempner WSC water service are claimed. The rural setting offers access to Copperas Cove and Fort Hood. Completion and wastewater information is inconsistent across listing fields; verify.",
+        "sections": [
+          [
+            "Listing and location",
+            {
+              "MLS": "CTXMLS 627250",
+              "Type": "Single-family residence",
+              "Listed": "Oct 9, 2026",
+              "County": "Lampasas",
+              "School district": "Lampasas ISD",
+              "Elevation at pin": "1,220 ft",
+              "Agent": "Andy Padron · Anchor Realty · 210-391-6888"
+            }
+          ],
+          [
+            "Land and improvements",
+            {
+              "Acreage": "10.2 acres",
+              "Land": "Wooded and open, mature trees, outside city limits",
+              "View": "Hills",
+              "Fencing": "Perimeter",
+              "Home": "960 sq ft, 2025, one story",
+              "Bedrooms / baths": "2 / 1 full",
+              "Condition": "Under construction in MLS structured data; verify completion",
+              "Exterior": "Hardiplank-type siding, composition shingles",
+              "Outdoor areas": "Deck, porch, storage building"
+            }
+          ],
+          [
+            "Interior and utilities",
+            {
+              "Heating / cooling": "Electric; window units in MLS; minisplits described",
+              "Flooring": "Carpet, vinyl",
+              "Features": "Granite counters, pantry, high/cathedral ceilings, eat-in kitchen, recessed lighting, ceiling fans, separate shower",
+              "Appliances": "Electric range, microwave, disposal, washer, dryer, electric water heater",
+              "Water": "Kempner WSC reported",
+              "Wastewater": "Public sewer field conflicts with on-site system in description"
+            }
+          ],
+          [
+            "Financial and legal",
+            {
+              "Annual tax": "$2,943 (2026)",
+              "Parcel": "187576",
+              "Legal description": "ABST 1531 A B STORM, TRACT 2, ACRES 10.2",
+              "Ag valuation": "Reported",
+              "HOA / restrictions": "None advertised; confirm title"
+            }
+          ],
+          [
+            "Directions",
+            {
+              "Broker directions": "IH-14 west, SH-9/FM 116, N First St, Lutheran Church Rd, Summers Rd, FM 1113, CR 3295, CR 3270; property on left. Agent recommends Apple Maps for address navigation."
+            }
+          ]
+        ],
+        "history": [
+          [
+            "Oct 9, 2026",
+            "Listed",
+            "$360,000"
+          ]
+        ],
+        "sourceLinks": [
+          [
+            "Original listing",
+            "https://www.redfin.com/TX/Kempner/3051-County-Road-3270-76539/home/205378254"
+          ],
+          [
+            "LandSearch · MLS facts and photos",
+            "https://www.landsearch.com/properties/3051-county-road-3270-kempner-tx-76539/5613348"
+          ]
+        ],
+        "reviewedOn": "2026-12-06"
+      }
     },
     {
       "id": "mls-4501980",
@@ -123,7 +206,127 @@
       },
       "evidenceConfidence": "Preliminary: MLS/broker claims corroborated where possible; no complete official parcel, title, utility, route or well verification",
       "asOf": "2026-12-06",
-      "track": "raw"
+      "track": "raw",
+      "geo": {
+        "lat": 30.696938,
+        "lng": -98.221107,
+        "source": "Land.com · earlier CTXMLS 609246 for same 10.02-acre tract",
+        "url": "https://www.land.com/property/10.02-acres-in-burnet-county-texas/26798191/",
+        "note": "Earlier syndication uses an inconsistent ZIP code; confirm the lot 1 boundary and gate with the survey."
+      },
+      "listing": {
+        "description": "The seller markets this 10.02-acre tract in the Mormon Mill Road area, roughly six miles from central Burnet, as a potential residence, weekend escape or long-term land investment. The ground is described as level, with established oak trees and other native hardwoods offering shade and screening. A prospective house site has Hill Country views. A functioning private water well, electric entry gate and paved road frontage are already reported. Seller financing is offered.",
+        "sections": [
+          [
+            "Listing and location",
+            {
+              "MLS": "Unlock MLS / ACTRIS 4501980",
+              "Property type": "Unimproved land",
+              "Status": "Active reported",
+              "Listing update": "Nov 30, 2026",
+              "Subdivision": "Madison Ranch",
+              "MLS area": "BU",
+              "County": "Burnet",
+              "Brokerage": "Topper Real Estate",
+              "Listing agent": "Jenna Moore · 512-695-1799",
+              "Photos in source": "19"
+            }
+          ],
+          [
+            "Land and access",
+            {
+              "Lot size": "10.02 acres · 436,471 sq ft",
+              "Terrain and vegetation": "Level; agricultural land, moderate tree cover, native plants",
+              "View": "Hill Country hills",
+              "Road access": "Paved frontage; electric gate",
+              "Waterfront": "None reported",
+              "Horse use": "Yes; pasture",
+              "FEMA floodplain": "No, per MLS",
+              "Restrictions": "Deed restrictions",
+              "Mineral rights": "See agent remarks",
+              "Other tracts": "Multiple tracts available",
+              "Directions": "From Burnet, head south on US 281 about 2 miles; turn onto CR 340A for about 2 miles, then right onto CR 340 for about 2.1 miles. Look for the sign on the right."
+            }
+          ],
+          [
+            "Utilities and improvements",
+            {
+              "Water source": "Private well; one well reported",
+              "Sewer": "None; unavailable",
+              "Electricity": "Confirm service and capacity",
+              "Community amenities": "None reported"
+            }
+          ],
+          [
+            "Financial, legal and documents",
+            {
+              "Annual tax": "$1,897.18 (2025)",
+              "Assessment": "$147,357 (2025 listing)",
+              "Tax rate": "1.28% per Compass",
+              "HOA": "None reported",
+              "Financing terms": "Cash, conventional, owner financing",
+              "Parcel ID": "49476 (may be parent tract)",
+              "Lot": "1",
+              "Legal description": "ABS A0202 STEPHEN COLE, TRACT 2, 125.5 ACRES (parent description; verify the 10.02-acre conveyance)",
+              "Special conditions": "Standard",
+              "Available documents": "Survey and aerial",
+              "Disclosures": "None listed"
+            }
+          ],
+          [
+            "Schools",
+            {
+              "District": "Burnet Consolidated ISD",
+              "Elementary": "Burnet",
+              "Middle": "Burnet",
+              "High": "Burnet"
+            }
+          ]
+        ],
+        "history": [
+          [
+            "Nov 30, 2026",
+            "Price reduced",
+            "$210,000"
+          ],
+          [
+            "Oct 7, 2026",
+            "Listed under current MLS",
+            "$245,000"
+          ],
+          [
+            "Sep 30, 2026",
+            "Prior CTXMLS withdrawn",
+            "$249,000"
+          ],
+          [
+            "Jun 8, 2026",
+            "Prior listing price change",
+            "$249,000"
+          ],
+          [
+            "Apr 14, 2026",
+            "Prior price change",
+            "$255,000"
+          ],
+          [
+            "Mar 13, 2026",
+            "Earlier listing",
+            "$270,540"
+          ]
+        ],
+        "sourceLinks": [
+          [
+            "Coldwell Banker · property facts",
+            "https://www.coldwellbankerhomes.com/tx/burnet/4772-1-county-road-340/pid_74151179/"
+          ],
+          [
+            "Compass · MLS details and price history",
+            "https://www.compass.com/homedetails/4772-1-County-Road-340-Burnet-TX-78611/26Y2ZT_pid/"
+          ]
+        ],
+        "reviewedOn": "2026-12-06"
+      }
     },
     {
       "id": "mls-626398",
@@ -181,7 +384,92 @@
       },
       "evidenceConfidence": "Preliminary: MLS/broker claims corroborated where possible; no complete official parcel, title, utility, route or well verification",
       "asOf": "2026-12-06",
-      "track": "raw"
+      "track": "raw",
+      "geo": {
+        "lat": 30.7097,
+        "lng": -97.2031,
+        "source": "LandSearch · SMABOR 626398",
+        "url": "https://www.landsearch.com/properties/thorndale-tx-76577/5587400",
+        "note": "Approximately located by listing pin. This is part of a larger parent tract; confirm which surveyed 10.01-acre portion is offered."
+      },
+      "listing": {
+        "description": "This agricultural tract is marketed as unrestricted and already has a Southwest Milam water meter, which the agent values at about $10,000. It has approximately 295 feet of paved county-road frontage and a gravel entrance. The soil is productive blackland, presently used for hay and crop production under an agricultural valuation. The parcel may suit horses, livestock or a rural house site. Deer and dove are reported, and mature trees shade the western boundary. The seller also offers additional acreage and water meters, potentially up to 40 acres and four meters.",
+        "sections": [
+          [
+            "Listing and location",
+            {
+              "MLS": "Central Texas MLS / SMABOR 626398",
+              "Property type": "Land",
+              "Status": "Active reported",
+              "Listed / updated": "Sep 27, 2026",
+              "County": "Milam",
+              "Elevation at listing pin": "459 ft",
+              "Brokerage": "Marty Irwin Realty LLC",
+              "Listing agent": "Marty Irwin · 512-760-5056",
+              "Photos in source": "9"
+            }
+          ],
+          [
+            "Land and access",
+            {
+              "Lot size": "10.01 acres",
+              "Frontage": "County road, paved; approximately 295 ft",
+              "Entrance": "Rocked driveway entrance",
+              "Terrain / land use": "Open agricultural lot; hay and crops; mature trees along western edge",
+              "Location": "Outside city limits, per listing",
+              "Fencing": "Partial barbed wire",
+              "Zoning": "N/A as reported",
+              "Restrictions": "Advertised unrestricted; verify",
+              "Directions": "From FM 486 and CR 3061, drive north on CR 3061 about two miles; property with sign is on the left."
+            }
+          ],
+          [
+            "Utilities and structures",
+            {
+              "Water": "Community/co-op · SW Milam meter in place",
+              "Electricity": "Available",
+              "Sewer": "Not reported; verify septic feasibility",
+              "Other structures": "None",
+              "Condition": "Resale"
+            }
+          ],
+          [
+            "Financial, legal and documents",
+            {
+              "Annual tax": "$164 (2026; confirm whether this is attributable to the 10.01-acre tract)",
+              "Agricultural valuation": "Reported current agricultural use",
+              "Financing": "Cash, conventional, FHA, Texas Vet, USDA, VA",
+              "Parcel ID": "R25043",
+              "Legal description": "A0200 FOKES, ABIGAIL, 40.087 ACRES, (PT IN A049 & A287), APPROX 10.01 ACRES OUT OF",
+              "Available documents": "Survey"
+            }
+          ],
+          [
+            "Schools",
+            {
+              "Elementary / middle / high district": "Thorndale ISD"
+            }
+          ]
+        ],
+        "history": [
+          [
+            "Sep 27, 2026",
+            "Listed",
+            "$185,000"
+          ]
+        ],
+        "sourceLinks": [
+          [
+            "Coldwell Banker · MLS fields",
+            "https://www.coldwellbankerhomes.com/tx/thorndale/tbd-cr-3061/pid_73964666/"
+          ],
+          [
+            "LandSearch · parcel and location",
+            "https://www.landsearch.com/properties/thorndale-tx-76577/5587400"
+          ]
+        ],
+        "reviewedOn": "2026-12-06"
+      }
     },
     {
       "id": "mls-8108081",
@@ -237,7 +525,116 @@
       },
       "evidenceConfidence": "Preliminary: MLS/broker claims corroborated where possible; no complete official parcel, title, utility, route or well verification",
       "asOf": "2026-12-06",
-      "track": "raw"
+      "track": "raw",
+      "geo": {
+        "lat": 30.97553496,
+        "lng": -98.32514399,
+        "source": "Redfin · MLS 8108081 listing map center",
+        "url": "https://www.redfin.com/TX/Lampasas/Lot-1-Bluestem-LN-76550/home/198838533",
+        "note": "Listing map center; confirm exact lot and road entrance. Syndicated county fields disagree (Burnet vs. Lampasas)."
+      },
+      "listing": {
+        "description": "The 12.429-acre lot is promoted as a country house site or weekend retreat between Lampasas and Burnet. The seller reports an existing newly drilled well, a current wildlife valuation through Burnet County, and electricity availability. The tract has agricultural/pasture characteristics and substantial tree cover. The description says there is no HOA, only a road maintenance agreement with light restrictions; it also states that a bed-and-breakfast and one short-term rental unit are allowed. Additional lots are offered. Confirm the county, restrictions, well report and road terms before relying on those claims.",
+        "sections": [
+          [
+            "Listing and location",
+            {
+              "MLS": "Unlock MLS 8108081; HLMLS 177878 also shown",
+              "Property type": "Vacant land",
+              "Status": "Active reported",
+              "Updated": "Oct 8, 2026",
+              "County": "Burnet per remarks; Redfin public record says Lampasas; verify",
+              "Brokerage": "Shipley Ranches",
+              "Listing agent": "James Banks · 325-998-4548 (listing contact)",
+              "Photos in source": "15"
+            }
+          ],
+          [
+            "Land and access",
+            {
+              "Lot size": "12.429 acres (12.43 rounded)",
+              "Land features": "Agricultural, pasture, many trees",
+              "View": "Yes",
+              "Road surface": "Gravel",
+              "Access agreement": "Buffalo Pass road maintenance",
+              "Restrictions": "Light; B&B and one VRBO unit allowed per remarks",
+              "County valuation": "Wildlife valuation reported",
+              "Additional lots": "Available"
+            }
+          ],
+          [
+            "Utilities",
+            {
+              "Water": "Private drilled well",
+              "Electricity": "Available",
+              "Sewer": "No sewer service reported"
+            }
+          ],
+          [
+            "Financial and legal",
+            {
+              "Road / association fee": "$300 annually ($25/month display)",
+              "HOA": "Remarks say no HOA; road maintenance association listed",
+              "Tax": "Redfin calculator uses $175/month; actual annual assessment not confirmed",
+              "Parcel reference": "Lot 1 Bluestem Lane; verify recorded legal description"
+            }
+          ],
+          [
+            "Schools and environmental screening",
+            {
+              "Schools shown": "R.J. Richey Elementary, Burnet Middle, Burnet High",
+              "Third-party flood rating": "1/10 (First Street, not a FEMA parcel check)",
+              "Fire rating": "7/10 (First Street)",
+              "Heat rating": "6/10 (First Street)",
+              "Wind rating": "6/10 (First Street)",
+              "Air rating": "1/10 (First Street)"
+            }
+          ]
+        ],
+        "history": [
+          [
+            "Oct 4, 2026",
+            "Price reduced",
+            "$189,000"
+          ],
+          [
+            "Jul 13, 2026",
+            "Price reduced",
+            "$199,000"
+          ],
+          [
+            "May 11, 2026",
+            "Relisted",
+            "$228,000 (other MLS)"
+          ],
+          [
+            "Mar 29, 2026",
+            "Contingent",
+            "—"
+          ],
+          [
+            "Dec 29, 2025",
+            "Price reduced",
+            "$228,000"
+          ],
+          [
+            "Nov 3, 2025",
+            "Listed",
+            "$294,000"
+          ]
+        ],
+        "sourceLinks": [
+          [
+            "Redfin · MLS fields, history and environmental screening",
+            "https://www.redfin.com/TX/Lampasas/Lot-1-Bluestem-LN-76550/home/198838533"
+          ],
+          [
+            "Compass · additional listing",
+            "https://www.compass.com/homedetails/Lot-1-Bluestem-Ln-Lampasas-TX-76550/21EKEJ_pid/"
+          ]
+        ],
+        "reviewedOn": "2026-12-06"
+      }
     },
     {
       "id": "mls-620504",
@@ -296,7 +693,94 @@
       },
       "evidenceConfidence": "Preliminary: MLS/broker claims corroborated where possible; no complete official parcel, title, utility, route or well verification",
       "asOf": "2026-12-06",
-      "track": "raw"
+      "track": "raw",
+      "geo": {
+        "lat": 31.1269,
+        "lng": -98.039,
+        "source": "LandSearch · SMABOR 620504",
+        "url": "https://www.landsearch.com/properties/2099-fm-2313-kempner-tx-76539/5432093",
+        "note": "Listing pin for the combined tracts; verify exact entrances and both parcel outlines."
+      },
+      "listing": {
+        "description": "Two contiguous five-acre tracts are offered together along FM 2313 near Kempner. The front of the land is cleared and fairly level, with a parking area past the red gate, and the listing states water and electricity are available. The Lampasas River divides the property; mature woodland and wildlife occupy the land beyond the river. Agricultural valuation might be possible if qualifying uses are established, but the listing asks buyers to confirm eligibility. Part of the property is described as lying within the 500-year floodplain. A septic system is required. The setting is between Lampasas and Copperas Cove, with proposed residential and recreational use.",
+        "sections": [
+          [
+            "Listing and location",
+            {
+              "MLS": "SMABOR / CTXMLS 620504",
+              "Property type": "Residential/recreational vacant land",
+              "Status": "Active reported",
+              "Posted": "Jul 22, 2026",
+              "Last price change": "Jul 27, 2026",
+              "County": "Lampasas",
+              "Community": "Kempner Ranch Section Two",
+              "Elevation at listing pin": "928 ft",
+              "Brokerage": "ERA Brokers Consolidated · 254-698-4300",
+              "Listing agent": "Lisa Truitt · 254-338-6221",
+              "Photos in source": "25"
+            }
+          ],
+          [
+            "Land and access",
+            {
+              "Lot size": "10 acres; two 5-acre tracts",
+              "Zoning": "Mixed use as reported",
+              "Waterfront": "Lampasas River crosses the property",
+              "Terrain": "Relatively level cleared front; wooded rear",
+              "Entry": "Red gate; parking pad",
+              "Flood exposure": "Listing mentions partial 500-year floodplain; independent FEMA and survey review needed",
+              "Agricultural valuation": "Potential, not confirmed",
+              "Lot features": "Acreage, city lot per MLS (confirm jurisdiction)",
+              "Directions": "From Kempner at I-14, turn onto FM 2313 and continue several miles; gate with real-estate sign is on the right."
+            }
+          ],
+          [
+            "Utilities",
+            {
+              "Water": "Public; available per listing",
+              "Electricity": "Available per description",
+              "Sewer": "Fields say public sewer and septic needed; description says septic installation required. Confirm."
+            }
+          ],
+          [
+            "Financial, legal and documents",
+            {
+              "Annual tax": "$1,322 (2026 listing figure; verify both parcels)",
+              "Parcel IDs": "19054 and 19055",
+              "Legal description": "TR: 18 and 19 SUBD: KEMPNER RANCH SECT TWO"
+            }
+          ],
+          [
+            "Schools",
+            {
+              "District": "Lampasas ISD"
+            }
+          ]
+        ],
+        "history": [
+          [
+            "Jul 27, 2026",
+            "Price reduced",
+            "$200,000"
+          ],
+          [
+            "Jul 23, 2026",
+            "New listing",
+            "$240,000"
+          ]
+        ],
+        "sourceLinks": [
+          [
+            "LandSearch · MLS, map, photographs and history",
+            "https://www.landsearch.com/properties/2099-fm-2313-kempner-tx-76539/5432093"
+          ],
+          [
+            "Zillow · secondary listing",
+            "https://www.zillow.com/homedetails/2099-Fm-2313-Kempner-TX-76539/87404429_zpid/"
+          ]
+        ],
+        "reviewedOn": "2026-12-06"
+      }
     },
     {
       "id": "mls-6454122",
@@ -350,7 +834,104 @@
       },
       "evidenceConfidence": "Preliminary: MLS/broker claims corroborated where possible; no complete official parcel, title, utility, route or well verification",
       "asOf": "2026-12-06",
-      "track": "premium raw"
+      "track": "premium raw",
+      "geo": {
+        "lat": 30.021072,
+        "lng": -97.178576,
+        "source": "Redfin · MLS 6454122 listing map center",
+        "url": "https://www.redfin.com/TX/Smithville/314-FM-2571-78957/home/172621343",
+        "note": "Advertised lot is carved from a larger tract. Listing pin does not establish the precise ten-acre boundary, river frontage length or safe building envelope."
+      },
+      "listing": {
+        "description": "This 10.1-acre agricultural property lies near Smithville and backs onto the Colorado River. The seller describes a prospective home site toward the road outside the floodplain, with utilities available nearby. Mature pecans and Coastal Bermuda pasture may support livestock, horses or cattle. The river is presented as a recreation resource for fishing and wildlife observation; deer and other wildlife are reported. Driving a vehicle down to the river would require grading or other earthwork. The agent promotes the property's mixed agricultural, residential and recreational potential and its proximity to Smithville and Austin.",
+        "sections": [
+          [
+            "Listing and location",
+            {
+              "MLS": "Unlock MLS 6454122",
+              "Property type": "Vacant land",
+              "Status": "Active reported",
+              "Listed": "Jun 9, 2026",
+              "Updated / price change": "Oct 19, 2026",
+              "County": "Bastrop",
+              "Subdivision": "Gazley, Thomas J",
+              "MLS area": "SV",
+              "Brokerage": "Brook Hurta Real Estate",
+              "Listing agent": "Cory Williams · 512-517-4707",
+              "Photos in source": "21"
+            }
+          ],
+          [
+            "Land and access",
+            {
+              "Lot size": "10.1 acres · 439,956 sq ft",
+              "Lot features": "Agricultural, bluff, farm, medium-sized trees",
+              "Views": "Pasture, river, woodland",
+              "Waterfront": "Colorado River; water view",
+              "Current / proposed use": "Livestock and recreation",
+              "River access": "Vehicle access requires earthwork",
+              "Flood exposure": "Roadside home site advertised outside floodplain; verify entire tract",
+              "Directions": "From Hwy 71 west take Loop 230 / Hwy 95 toward Smithville, continue to FM 2571, turn right; property is on the right."
+            }
+          ],
+          [
+            "Utilities and improvements",
+            {
+              "Water": "Public available; actual meter unverified",
+              "Electricity": "Available",
+              "Sewer": "None; unavailable",
+              "Other structures": "None",
+              "Community amenities": "None"
+            }
+          ],
+          [
+            "Financial, legal and documents",
+            {
+              "Annual tax": "$117.74 (2026 listing figure)",
+              "Assessed value": "$8,003 per listing (verify valuation / parent tract)",
+              "Financing": "Cash, conventional, Texas Vet",
+              "Parcel ID": "22238 (larger parent parcel)",
+              "Legal description": "10.10 acres out of a 24.338 Acre Tract in the Thomas Gazley Survey, A-33, Bastrop County, TX",
+              "Available documents": "Aerial and survey",
+              "Special conditions": "Standard"
+            }
+          ],
+          [
+            "Schools",
+            {
+              "District": "Smithville ISD",
+              "Elementary / middle / high": "Smithville"
+            }
+          ]
+        ],
+        "history": [
+          [
+            "Oct 19, 2026",
+            "Price reduced",
+            "$339,000"
+          ],
+          [
+            "Jun 9, 2026",
+            "Listed",
+            "$359,000"
+          ]
+        ],
+        "sourceLinks": [
+          [
+            "Redfin · current MLS listing and location",
+            "https://www.redfin.com/TX/Smithville/314-FM-2571-78957/home/172621343"
+          ],
+          [
+            "Coldwell Banker · property facts and legal description",
+            "https://www.coldwellbankerhomes.com/tx/smithville/314-fm-2571/pid_71877719/"
+          ],
+          [
+            "Realtor.com · updated asking price",
+            "https://www.realtor.com/realestateandhomes-detail/314-FM-2571_Smithville_TX_78957_M96713-75513"
+          ]
+        ],
+        "reviewedOn": "2026-12-06"
+      }
     },
     {
       "id": "mls-602459",
@@ -407,7 +988,78 @@
         "https://www.saratogauwcd.org/new-well-information.html",
         "https://kempnerwsc.com/current-rates"
       ],
-      "rank": 7
+      "rank": 7,
+      "geo": null,
+      "listing": {
+        "description": "A heavily wooded 10.1-acre portion of a larger tract, marketed as a private rural homesite, workshop location, recreational retreat or land investment. Co-op water from Kempner Water Supply is advertised as available, but installation of a meter is not established. Outside city limits in Lampasas ISD, the tract is described as accessible to Copperas Cove, Fort Hood, Lampasas and Austin. Septic installation and verification of legal access, utilities and the specific surveyed lot are needed.",
+        "sections": [
+          [
+            "Listing and location",
+            {
+              "MLS": "CTXMLS 602459",
+              "Type": "Unimproved land",
+              "Listed": "Jan 30, 2026",
+              "County": "Lampasas",
+              "District": "Lampasas ISD",
+              "Agent": "Bradley Sheppard · HB Sheppard Real Estate · 254-541-2731",
+              "Photos": "8 at source"
+            }
+          ],
+          [
+            "Land and utilities",
+            {
+              "Size": "10.1 acres, Lot 6",
+              "Vegetation": "Heavily wooded",
+              "Zoning": "Agriculture per MLS",
+              "City limits": "Outside",
+              "Fencing / structures": "None reported",
+              "Water": "Community/co-op, availability claimed",
+              "Sewer": "Septic needed",
+              "HOA": "None reported",
+              "Waterfront": "None reported"
+            }
+          ],
+          [
+            "Financial and legal",
+            {
+              "Annual tax": "$262 (2025; parent assessment may differ)",
+              "Parent parcel": "177202",
+              "Parent legal description": "157.457 acres ABST 0194 E T R R CO & 0.287 acres MJ SMITH ABST 1026",
+              "Terms": "Cash, conventional, VA",
+              "Location confidence": "No reliable Lot 6 pin exposed; multiple listings use the parent address."
+            }
+          ],
+          [
+            "Directions",
+            {
+              "Broker directions": "US 190 west to Copperas Cove bypass; left FM 2657 for 1.7 mi; right FM 2808 for 1.4 mi; left CR 4700 about a mile; look for signs."
+            }
+          ]
+        ],
+        "history": [
+          [
+            "Jan 30, 2026",
+            "Listed under MLS 602459",
+            "$180,000"
+          ]
+        ],
+        "sourceLinks": [
+          [
+            "LandSearch · MLS facts and photos",
+            "https://www.landsearch.com/properties/county-road-4700-kempner-tx-76539/5018547"
+          ],
+          [
+            "Realtor.com · Lot 6",
+            "https://www.realtor.com/realestateandhomes-detail/County-4700-Rd-Lot-6_Kempner_TX_76539_M99334-22496"
+          ],
+          [
+            "HAR · lot information and map",
+            "https://www.har.com/homedetail/county-road-4700-lot:-6-kempner-tx-76539/17531765"
+          ]
+        ],
+        "reviewedOn": "2026-12-06"
+      },
+      "geoUnavailableReason": "Lot 6 shares a parent parcel and address with several listings. No reliable tract-specific pin was exposed. Obtain the lot survey or coordinates from the agent."
     },
     {
       "id": "mls-8022483",
@@ -461,7 +1113,129 @@
       },
       "evidenceConfidence": "Preliminary: MLS/broker claims corroborated where possible; no complete official parcel, title, utility, route or well verification",
       "asOf": "2026-12-06",
-      "track": "raw"
+      "track": "raw",
+      "geo": {
+        "lat": 30.15084,
+        "lng": -97.501,
+        "source": "EXIT Realty · MLS 8022483 listing map center",
+        "url": "https://exitrealty.com/listing/kAsYOeA7Gj2i0eB5x-h9X/221-fawn-ridge-rd-cedar-creek-tx-78612",
+        "note": "Listing pin, not surveyed boundaries. Other records at the same street address may describe neighboring or parent parcels; use parcel 8731891 / tract 4."
+      },
+      "listing": {
+        "description": "The listing describes a motivated seller willing to consider offers on a secluded, heavily wooded 10.07-acre property with a gated entry. The agent advertises no restrictions and several potential building locations, including for a custom house, barndominium, recreational retreat or homestead. Mature trees provide privacy and shade. A pond and rural views are recorded in the listing facts. Utilities are described as nearby, and the location provides access to Bastrop, Austin and their roads, shopping and services. The claimed absence of restrictions and actual utility availability still require independent confirmation.",
+        "sections": [
+          [
+            "Listing and location",
+            {
+              "MLS": "Unlock MLS 8022483",
+              "Property type": "Unimproved land",
+              "Status": "Active reported",
+              "Listed": "Aug 3, 2026",
+              "Last price change": "Oct 20, 2026",
+              "Subdivision": "Jose Navarro Surv Abs #53",
+              "County": "Bastrop",
+              "Brokerage": "Pure Realty",
+              "Listing agent": "Ashley Bates · 254-206-9006",
+              "Photos in source": "10",
+              "Virtual tour": "Available on original Zillow listing"
+            }
+          ],
+          [
+            "Land and access",
+            {
+              "Lot size": "10.069 acres · about 438,606 sq ft",
+              "Features": "Agricultural land, native plants, heavy tree cover",
+              "Views": "Hill Country, rural landscape, trees and pond",
+              "Water feature": "Pond; water view",
+              "Access": "Gated; legal easements and maintenance unverified",
+              "Restrictions": "Advertised unrestricted; no HOA reported",
+              "Buildings": "None reported; 0 beds / 0 baths",
+              "Horse use": "Trulia field says not allowed; conflicts with unrestricted marketing, verify",
+              "Directions": "From TX 71 take FM 1209 south about two miles, then Fawn Ridge Road to the gated entry on the left."
+            }
+          ],
+          [
+            "Utilities",
+            {
+              "Water": "Public per MLS; actual meter unverified",
+              "Electricity": "Available; Zillow also marks electricity on property",
+              "Sewer": "MLS says available, but septic needed; confirm actual service",
+              "Community features": "None"
+            }
+          ],
+          [
+            "Financial, legal and documents",
+            {
+              "Annual tax": "$4,035.76 (2026 MLS data)",
+              "Tax assessment": "$241,083 per broker feed; Zillow separately reports $138,462 (different snapshot)",
+              "Parcel": "8731891",
+              "Legal description": "A53 NAVARRO, JOSE A., TRACT 4, ACRES 10.069",
+              "HOA": "None reported",
+              "Financing": "Cash, conventional, FHA, Texas Vet, USDA, VA",
+              "Special conditions": "Standard"
+            }
+          ],
+          [
+            "Schools",
+            {
+              "District": "Bastrop ISD",
+              "Elementary": "Bluebonnet",
+              "Middle / high": "Bastrop per MLS; verify current campus assignments"
+            }
+          ]
+        ],
+        "history": [
+          [
+            "Oct 20, 2026",
+            "Price reduced",
+            "$200,000"
+          ],
+          [
+            "Sep 10, 2026",
+            "Price reduced",
+            "$299,000"
+          ],
+          [
+            "Aug 3, 2026",
+            "Listed under current MLS",
+            "$375,000"
+          ],
+          [
+            "Dec 4, 2025",
+            "Prior listing removed",
+            "$399,000"
+          ],
+          [
+            "Aug 7, 2025",
+            "Prior listing",
+            "$399,000"
+          ],
+          [
+            "Apr 3, 2025",
+            "Earlier listing",
+            "$425,000"
+          ]
+        ],
+        "sourceLinks": [
+          [
+            "Zillow · description, photos, virtual tour and history",
+            "https://www.zillow.com/homedetails/221-Fawn-Ridge-Rd-Cedar-Creek-TX-78612/126866223_zpid/"
+          ],
+          [
+            "EXIT Realty · MLS and map",
+            "https://exitrealty.com/listing/kAsYOeA7Gj2i0eB5x-h9X/221-fawn-ridge-rd-cedar-creek-tx-78612"
+          ],
+          [
+            "Broker feed · legal and 2026 assessment",
+            "https://devorarealty.com/listing/actris/8022483/Cedar-Creek/221-Fawn-Ridge-Road/"
+          ],
+          [
+            "Trulia · additional fields",
+            "https://www.trulia.com/home/221-fawn-ridge-rd-cedar-creek-tx-78612-126866223"
+          ]
+        ],
+        "reviewedOn": "2026-12-06"
+      }
     },
     {
       "id": "mls-8081558",
@@ -515,13 +1289,97 @@
       },
       "evidenceConfidence": "Preliminary: MLS/broker claims corroborated where possible; no complete official parcel, title, utility, route or well verification",
       "asOf": "2026-12-06",
-      "track": "improved infrastructure"
+      "track": "improved infrastructure",
+      "geo": {
+        "lat": 31.0196,
+        "lng": -97.9172,
+        "source": "Texas Parcels · parcel 36504",
+        "url": "https://www.texasparcels.com/land/tx/burnet-county/kempner-city/10-acres-in-burnet-1696348",
+        "note": "Approximate parcel location; verify broker survey and tract boundary."
+      },
+      "listing": {
+        "description": "Shady Oaks is a roughly ten-acre tract with mature trees, native grasses and a wet-weather stream. An iron entrance gate, equipment barn, public water meter, electric meter and septic tank are reported to be on site. The broker describes the restrictions as light and states that hunting is permitted. It is in Lampasas ISD and is promoted as a residential site or recreational getaway. The broker now explicitly identifies the listing as contract pending.",
+        "sections": [
+          [
+            "Listing and location",
+            {
+              "MLS": "Unlock MLS 8081558",
+              "Property type": "Ranch, undeveloped and hunting land",
+              "Status": "Contract pending on broker page",
+              "County": "Burnet",
+              "City": "Kempner",
+              "Brokerage": "Texas Ranch Brokers",
+              "Listing agent": "Jim Lindeman · 512-734-6156"
+            }
+          ],
+          [
+            "Land and access",
+            {
+              "Lot size": "Approximately 10 acres",
+              "Features": "Mature trees, native grasses, seasonal creek",
+              "Gate": "Iron gate",
+              "Restrictions": "Light, per broker; verify deed",
+              "Hunting": "Allowed per broker; verify specific uses",
+              "Directions": "From US 183 travel north on FM 2657 about 11 miles; property on right. From US 190 travel south on FM 2657 about six miles; property on left."
+            }
+          ],
+          [
+            "Utilities and improvements",
+            {
+              "Water": "Kempner Water meter in place",
+              "Electricity": "Electric meter on site",
+              "Septic": "Tank reported; verify condition and permits",
+              "Structures": "Equipment barn"
+            }
+          ],
+          [
+            "Financial, legal and documents",
+            {
+              "Annual tax": "$2,411 (2026 prior listing snapshot)",
+              "Parcel ID": "36504",
+              "Geo ID": "07283-0100-00002-000",
+              "Broker documents": "Survey and aerial map available on broker page"
+            }
+          ],
+          [
+            "Parcel screening (Texas Parcels, not verified survey)",
+            {
+              "Frontage": "About 556 ft",
+              "Elevation change": "About 61 ft",
+              "Tree cover": "About 53%",
+              "Brush": "About 13%",
+              "Creek": "About 509 ft",
+              "Zone A floodplain": "About 54%; independently confirm",
+              "Wetlands": "Less than one acre reported",
+              "Jurisdiction": "Outside city limits per parcel source"
+            }
+          ],
+          [
+            "Schools",
+            {
+              "District": "Lampasas ISD"
+            }
+          ]
+        ],
+        "history": [],
+        "sourceLinks": [
+          [
+            "Texas Ranch Brokers · current status, photographs, survey and aerial",
+            "https://www.txranchbrokers.com/property/shady-oaks"
+          ],
+          [
+            "Texas Parcels · location and parcel screening",
+            "https://www.texasparcels.com/land/tx/burnet-county/kempner-city/10-acres-in-burnet-1696348"
+          ]
+        ],
+        "reviewedOn": "2026-12-06"
+      }
     },
     {
       "id": "mls-606340",
       "title": "770 Private Road 3447",
       "city": "Kempner",
-      "county": "Verify parcel county",
+      "county": "Lampasas",
       "zip": "76539",
       "price": 295000,
       "acres": 10.5,
@@ -565,7 +1423,110 @@
         "https://www.redfin.com/TX/Kempner/770-Private-Road-3447-76539/home/136496449",
         "https://www.landsearch.com/properties/770-private-rd-3447-kempner-tx-76539/5101170"
       ],
-      "rank": 10
+      "rank": 10,
+      "geo": {
+        "lat": 31.1235,
+        "lng": -98.0988,
+        "source": "LandSearch · MLS 606340",
+        "url": "https://www.landsearch.com/properties/770-private-rd-3447-kempner-tx-76539/5101170",
+        "note": "Listing pin for tract 70; confirm private-road entrance."
+      },
+      "listing": {
+        "description": "A gated 10.5-acre tract in Hill Country Ranches Unit Two, improved with a 2011 manufactured home of 1,216 square feet, three bedrooms and two bathrooms. The home has an open layout, kitchen island and pantry. A porch, carport, barn or workshop and livestock facilities are advertised. Mature trees, trails and a natural creek area toward the back are described as supporting outdoor recreation, with room for livestock. Public water, septic and electricity are reported. Verify the creek, usable land, access, association rules and structure condition.",
+        "sections": [
+          [
+            "Listing and location",
+            {
+              "MLS": "CTXMLS 606340",
+              "Type": "Manufactured home",
+              "Listed": "Mar 11, 2026",
+              "County": "Lampasas",
+              "Subdivision": "Hill Country Ranches Unit Two",
+              "District": "Lampasas ISD",
+              "Elevation at pin": "1,008 ft",
+              "Agent": "Sarah Muniz · Coldwell Banker Realty · 254-317-1294",
+              "Photos": "34 at source"
+            }
+          ],
+          [
+            "Land and improvements",
+            {
+              "Size": "10.5 acres",
+              "Features": "Mature trees, ranch, outside city limits",
+              "Access": "Gated private road",
+              "Water feature": "Natural creek area described; flow unverified",
+              "Home": "2011, 1,216 sq ft, one story",
+              "Beds / baths": "3 / 2",
+              "Exterior": "Vinyl siding; composition shingles",
+              "Structures": "Barn, porch; carport and workshop described"
+            }
+          ],
+          [
+            "Interior and utilities",
+            {
+              "Water": "Public",
+              "Wastewater": "Septic tank",
+              "Heating": "Electric",
+              "Flooring": "Laminate and linoleum",
+              "Kitchen": "Island, pantry, laminate counters, eat-in kitchen, open plan",
+              "Bath": "Separate shower, soaking/garden tub",
+              "Appliances": "Electric range, refrigerator, other electric appliances"
+            }
+          ],
+          [
+            "Financial and legal",
+            {
+              "Tax": "$4,509 (2025)",
+              "HOA": "$400 annually",
+              "Parcel": "4208",
+              "Legal description": "TR: 70 ADDN: HILL COUNTRY RANCHES UNIT TWO",
+              "Restrictions": "Verify HOA and road documents"
+            }
+          ],
+          [
+            "Directions",
+            {
+              "Broker directions": "US 190 west, right FM 2313, right Private Road 3440; ranch on left."
+            }
+          ]
+        ],
+        "history": [
+          [
+            "Sep 28, 2026",
+            "Back on market",
+            "$295,000"
+          ],
+          [
+            "Sep 13, 2026",
+            "Under contract",
+            "$295,000"
+          ],
+          [
+            "Aug 31, 2026",
+            "Reduced",
+            "$295,000"
+          ],
+          [
+            "Mar 11, 2026",
+            "Listed",
+            "$300,000"
+          ]
+        ],
+        "sourceLinks": [
+          [
+            "Original listing",
+            "https://www.redfin.com/TX/Kempner/770-Private-Road-3447-76539/home/136496449"
+          ],
+          [
+            "LandSearch · MLS facts and photos",
+            "https://www.landsearch.com/properties/770-private-rd-3447-kempner-tx-76539/5101170"
+          ]
+        ],
+        "reviewedOn": "2026-12-06"
+      },
+      "parcelIds": [
+        "4208"
+      ]
     },
     {
       "id": "mls-4490815",
@@ -597,7 +1558,7 @@
       "next": "Compare with CR 3061; obtain CAD record R72086, survey, meter and access documentation.",
       "url": "https://www.landsearch.com/properties/240-cummings-rd-thorndale-tx-76577/5364720",
       "source": "LandSearch / Unlock MLS 4490815",
-      "extraUrl": "https://www.landsearch.com/properties/thorndale-tx-76577/5587400",
+      "extraUrl": "https://www.coldwellbankerhomes.com/tx/thorndale/240-cummings-rd/pid_72188653/",
       "parcelIds": [
         "R72086"
       ],
@@ -616,9 +1577,97 @@
       "asOf": "2026-12-06",
       "diligenceSources": [
         "https://www.landsearch.com/properties/240-cummings-rd-thorndale-tx-76577/5364720",
-        "https://www.landsearch.com/properties/thorndale-tx-76577/5587400"
+        "https://www.coldwellbankerhomes.com/tx/thorndale/240-cummings-rd/pid_72188653/"
       ],
-      "rank": 11
+      "rank": 11,
+      "geo": {
+        "lat": 30.7444,
+        "lng": -97.2084,
+        "source": "LandSearch · MLS 4490815",
+        "url": "https://www.landsearch.com/properties/240-cummings-rd-thorndale-tx-76577/5364720",
+        "note": "Listing pin; confirm surveyed tract and gate."
+      },
+      "listing": {
+        "description": "Approximately 14 acres of fully fenced, vacant rural land in Thorndale. The listing describes an active water meter and electricity at the road, and markets the tract as unrestricted. Potential uses include a custom house, livestock, agriculture or recreation. The agent highlights access to US 79 and Samsung's Taylor facility. The land is reached by a privately maintained road, within Rockdale ISD. Verify deed restrictions, legal access, road obligations, utility rights and wastewater.",
+        "sections": [
+          [
+            "Listing and location",
+            {
+              "MLS": "Unlock MLS 4490815; later listing 1435733",
+              "Type": "Farm / unimproved land",
+              "Listed": "Jun 25, 2026",
+              "County": "Milam",
+              "Subdivision": "Butler, John",
+              "District": "Rockdale ISD",
+              "Elevation at pin": "474 ft",
+              "Agent": "Angelina Shelton · Keller Williams Realty · 512-466-9891",
+              "Photos": "13 at source"
+            }
+          ],
+          [
+            "Land and utilities",
+            {
+              "Size": "14.072 acres",
+              "Land": "Agricultural; moderate tree cover; rural views",
+              "Road": "Privately maintained; asphalt and dirt reported",
+              "Fencing": "Perimeter wire",
+              "Structures / waterfront": "None reported",
+              "Water": "Public, meter in use",
+              "Electric": "Available at road",
+              "Sewer": "Later listing reports septic tank; confirm"
+            }
+          ],
+          [
+            "Financial and legal",
+            {
+              "Tax": "$5,161 (2025); later Zillow listing reports $5,371",
+              "Assessment": "$321,750 (later listing)",
+              "Parcel": "R72086",
+              "Legal description": "A1030 BUTLER, JOHN, 14.072 ACRES",
+              "Terms": "Cash, conventional",
+              "Restrictions": "Unrestricted advertised; verify title"
+            }
+          ],
+          [
+            "Directions",
+            {
+              "Broker directions": "North from Thorndale on FM 486 about 4.5 mi; left FM 3061 about 1 mi; right Cummings Rd; property on right."
+            }
+          ]
+        ],
+        "history": [
+          [
+            "Sep 25–26, 2026",
+            "Later MLS listing",
+            "$255,000"
+          ],
+          [
+            "Jul 26, 2026",
+            "Price drop",
+            "$255,000"
+          ],
+          [
+            "Jun 25, 2026",
+            "Listed",
+            "$270,000"
+          ]
+        ],
+        "sourceLinks": [
+          [
+            "LandSearch · MLS facts and photos",
+            "https://www.landsearch.com/properties/240-cummings-rd-thorndale-tx-76577/5364720"
+          ],
+          [
+            "Coldwell Banker · MLS 4490815",
+            "https://www.coldwellbankerhomes.com/tx/thorndale/240-cummings-rd/pid_72188653/"
+          ],
+          [
+            "Zillow · later MLS 1435733",
+            "https://www.zillow.com/homedetails/240-Cummings-Rd-Thorndale-TX-76577/116397167_zpid/"
+          ]
+        ],
+        "reviewedOn": "2026-12-06"
+      }
     },
     {
       "id": "mls-179563",
@@ -671,7 +1720,86 @@
         "https://www.landsearch.com/properties/119-county-road-107-lampasas-tx-76550/5602186",
         "https://www.zillow.com/homedetails/119-County-Road-107-N-Lampasas-TX-76550/2081135611_zpid/"
       ],
-      "rank": 12
+      "rank": 12,
+      "geo": {
+        "lat": 30.97,
+        "lng": -98.3178,
+        "source": "LandSearch · MLS 179563",
+        "url": "https://www.landsearch.com/properties/119-county-road-107-lampasas-tx-76550/5602186",
+        "note": "Approximate listing pin for tract 7; verify survey and legal access."
+      },
+      "listing": {
+        "description": "A secluded 13.54-acre Hill Country tract with oak trees and views, improved with a 456-square-foot cabin built in 2021. The cabin includes a kitchen/living area, bedroom and bathroom, with electricity and rainwater collection advertised. A porch, fire pit and wildlife viewing are described. The seller claims agricultural valuation and light restrictions rather than an HOA, along with a road-maintenance agreement and possible allowance for a barndominium and limited short-term rental. Confirm the deed provisions, water capacity, wastewater, well feasibility and availability.",
+        "sections": [
+          [
+            "Listing and location",
+            {
+              "MLS": "HLAR 179563",
+              "Type": "Farm with cabin",
+              "Status": "Accepting backups / conflicting sources",
+              "Listed": "Oct 4, 2026",
+              "County": "Burnet",
+              "District": "Burnet ISD",
+              "Elevation at pin": "1,461 ft",
+              "Agent": "James Banks · Shipley Ranches · 254-630-6380",
+              "Photos": "13 at source"
+            }
+          ],
+          [
+            "Land and buildings",
+            {
+              "Size": "13.54 acres",
+              "Features": "Oak trees, views, secluded setting",
+              "Fencing": "Barbed wire",
+              "Cabin": "456 sq ft, 2021",
+              "Beds / baths": "1 / 1",
+              "Exterior": "Metal siding and roof",
+              "Outdoor space": "Porch, fire pit described"
+            }
+          ],
+          [
+            "Interior and utilities",
+            {
+              "Water": "Rainwater collection; no confirmed well/public meter",
+              "Power": "Grid available",
+              "Heating": "Space heater",
+              "Cooling": "Wall/window unit",
+              "Flooring": "Vinyl",
+              "Appliances": "Electric range, electric water heater, refrigerator",
+              "Wastewater": "Confirm permitted system"
+            }
+          ],
+          [
+            "Financial and legal",
+            {
+              "Parent parcel": "011275 (verify)",
+              "Legal description": "13.539 acres from ABS A0261 SHERROD J. DOVER, 135.895 ACRES",
+              "Ag valuation": "Claimed",
+              "HOA / restrictions": "No HOA advertised; light restrictions, road maintenance; verify rental/building permissions"
+            }
+          ],
+          [
+            "Directions",
+            {
+              "Broker directions": "US 281 north from Burnet about 12 mi; left Dobeyville Cemetery Rd about 6.6 mi; left Naruna-Goodrich Rd about 1.1 mi; confirm gate and tract 7."
+            }
+          ]
+        ],
+        "history": [
+          [
+            "Oct 4, 2026",
+            "Listed",
+            "$229,500"
+          ]
+        ],
+        "sourceLinks": [
+          [
+            "LandSearch · MLS facts and photos",
+            "https://www.landsearch.com/properties/119-county-road-107-lampasas-tx-76550/5602186"
+          ]
+        ],
+        "reviewedOn": "2026-12-06"
+      }
     },
     {
       "id": "mls-582687",
@@ -722,7 +1850,82 @@
         "https://www.landsearch.com/properties/county-road-4390-kempner-tx-76539/4537562",
         "https://www.saratogauwcd.org/new-well-information.html"
       ],
-      "rank": 13
+      "rank": 13,
+      "geo": {
+        "lat": 31.0499,
+        "lng": -98.0388,
+        "source": "LandSearch · MLS 582687",
+        "url": "https://www.landsearch.com/properties/county-road-4390-kempner-tx-76539/4537562",
+        "note": "Listing pin for tract 5 in larger offering; confirm surveyed boundaries."
+      },
+      "listing": {
+        "description": "A 10.01-acre wooded tract near a limestone hilltop in the Celestial View Estates offering. The agent describes mature live oaks, Spanish oaks, elm and juniper, with potential views across the Mesquite Creek valley. The larger offering is described as bordered by a county road and private easement. An older unevaluated drilled well is reported, with a claimed static water level of 130 feet; this does not demonstrate reliable yield. Agricultural valuation, wildlife and absence of seller-imposed restrictions are advertised. Verify survey, legal access, flood designation, water and title.",
+        "sections": [
+          [
+            "Listing and location",
+            {
+              "MLS": "CTXMLS 582687",
+              "Type": "Land",
+              "Listed": "Jun 9, 2025",
+              "County": "Lampasas",
+              "District": "Lampasas ISD",
+              "Elevation at pin": "972 ft",
+              "Agent": "Oraya Fernandez · Real Broker · 254-833-3379",
+              "Photos": "6 at source"
+            }
+          ],
+          [
+            "Land and utilities",
+            {
+              "Size": "10.01 acres, tract 5",
+              "Vegetation": "Mature woodland",
+              "Terrain": "Limestone hilltop; valley views described",
+              "Access": "County road and private easement for larger offering; verify tract",
+              "Water": "Old drilled unevaluated well; claimed static level 130 ft",
+              "Sewer": "Septic needed",
+              "MLS zoning / flood field": "FEMA; actual flood zone unverified",
+              "Restrictions": "None imposed by seller advertised"
+            }
+          ],
+          [
+            "Financial and legal",
+            {
+              "Price per acre": "$16,999",
+              "Parent parcel": "14436",
+              "Parent legal description": "383 acres ABST 1019 RICKS (SEE 582 SURV LocCd 108)",
+              "Ag valuation": "Reported; verify post-split eligibility"
+            }
+          ],
+          [
+            "Directions",
+            {
+              "Broker directions": "US 190 west to Kempner, left CR 19/CR 4390, cross creek; tracts 1–5 on left."
+            }
+          ]
+        ],
+        "history": [
+          [
+            "Nov 13, 2025",
+            "Price record (unchanged)",
+            "$170,160"
+          ],
+          [
+            "Jun 9, 2025",
+            "Listed",
+            "$170,160"
+          ]
+        ],
+        "sourceLinks": [
+          [
+            "LandSearch · MLS facts and photos",
+            "https://www.landsearch.com/properties/county-road-4390-kempner-tx-76539/4537562"
+          ]
+        ],
+        "reviewedOn": "2026-12-06"
+      },
+      "parcelIds": [
+        "14436 (parent listing ID)"
+      ]
     }
   ],
   "scoreWeights": {
