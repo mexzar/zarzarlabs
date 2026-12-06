@@ -37,7 +37,9 @@
       "risks": [
         "Verify permitted wastewater system; narrative and structured MLS conflict",
         "Inspect foundation, roof, HVAC, permits, completion and legal living area",
-        "Determine usable slope, independent well feasibility and full post-sale taxes"
+        "Determine usable slope, independent well feasibility and full post-sale taxes",
+        "Lampasas County well drilling requires prior Saratoga UWCD approval; district describes exempt wells as on parcels greater than 10 acres. Confirm actual surveyed size, intended use and spacing.",
+        "Kempner WSC published $80 monthly base charge for standard 5/8 x 3/4-inch meter; listed standard new-service fees total $5,650 before site-specific line extensions/other costs. Confirm provider and quote."
       ],
       "next": "Request permits, septic inspection, utility bills, survey, appraisal record and contractor inspection.",
       "url": "https://www.redfin.com/TX/Kempner/3051-County-Road-3270-76539/home/205378254",
@@ -61,7 +63,9 @@
       "asOf": "2026-12-06",
       "diligenceSources": [
         "https://www.redfin.com/TX/Kempner/3051-County-Road-3270-76539/home/205378254",
-        "https://www.landsearch.com/properties/3051-county-road-3270-kempner-tx-76539/5613348"
+        "https://www.landsearch.com/properties/3051-county-road-3270-kempner-tx-76539/5613348",
+        "https://www.saratogauwcd.org/new-well-information.html",
+        "https://kempnerwsc.com/current-rates"
       ],
       "rank": 1
     },
@@ -92,7 +96,8 @@
       "risks": [
         "Tract 1 well completion/pump test not obtained; adjacent tract 10's 12+ GPM is not evidence for this tract",
         "Verify recorded restrictions, residence size/materials, camping and future outbuildings",
-        "Confirm electricity connection cost, septic feasibility, exact boundaries and post-split tax basis"
+        "Confirm electricity connection cost, septic feasibility, exact boundaries and post-split tax basis",
+        "Central Texas GCD requires well registration and transfer of ownership within 90 days; request district well registration and pump installation records."
       ],
       "next": "Request tract 1 survey, recorded restrictions, tract-specific well report and pump test; obtain CAD record 49476.",
       "url": "https://www.coldwellbankerhomes.com/tx/burnet/4772-1-county-road-340/pid_74151179/",
@@ -103,7 +108,8 @@
       ],
       "diligenceSources": [
         "https://www.compass.com/homedetails/4772-1-County-Road-340-Burnet-TX-78611/26Y2ZT_pid/",
-        "https://www.land.com/property/4772-county-road-340-burnet-texas-78611/27185051/"
+        "https://www.land.com/property/4772-county-road-340-burnet-texas-78611/27185051/",
+        "https://centraltexasgcd.org/well-applications/"
       ],
       "pilotScore": 77,
       "scoreBreakdown": {
@@ -146,7 +152,9 @@
       "risks": [
         "10.01 acres out of 40.087-acre parent tract; confirm final survey, independent parcel and agricultural valuation",
         "Confirm SW Milam meter ownership, transfer, capacity and independent well feasibility",
-        "Floodplain, soil drainage/expansiveness and septic design unverified; limited tree cover"
+        "Floodplain, soil drainage/expansiveness and septic design unverified; limited tree cover",
+        "SW Milam WSC requires membership transfer, service application, deed, notarized right-of-way easement and $50 transfer fee; new meters require a hydraulic study.",
+        "Post Oak Savannah GCD requires registration and a certificate to drill even for qualifying exempt domestic wells."
       ],
       "next": "Request severed tract survey and CAD subdivision/tax confirmation; SW Milam written service confirmation.",
       "url": "https://www.coldwellbankerhomes.com/tx/thorndale/tbd-cr-3061/pid_73964666/",
@@ -157,7 +165,9 @@
       ],
       "diligenceSources": [
         "https://www.landsearch.com/properties/thorndale-tx-76577/5587400",
-        "https://www.redfin.com/TX/Thorndale/TBD-Cr-3061-76577/home/205706530"
+        "https://www.redfin.com/TX/Thorndale/TBD-Cr-3061-76577/home/205706530",
+        "https://swmilamwater.org/faq",
+        "https://www.posgcd.org/exempt-wells-household-livestock"
       ],
       "pilotScore": 74,
       "scoreBreakdown": {
@@ -200,7 +210,8 @@
       "risks": [
         "Drilled well does not prove productive equipped well; obtain report and test",
         "Private road agreement and recorded restrictions; confirm maintenance, access and permitted buildings",
-        "Confirm wildlife valuation continuity, FEMA overlay and exact route"
+        "Confirm wildlife valuation continuity, FEMA overlay and exact route",
+        "Central Texas GCD requires well registration and transfer of ownership within 90 days; request district well registration and pump installation records."
       ],
       "next": "Request well completion report, installed equipment details, restrictions, survey, wildlife plan and road agreement.",
       "url": "https://www.redfin.com/TX/Lampasas/Lot-1-Bluestem-LN-76550/home/198838533",
@@ -211,7 +222,8 @@
       ],
       "diligenceSources": [
         "https://www.landsearch.com/properties/bluestem-ln-lampasas-tx-76550/5247886",
-        "https://crossingsrealestate.com/listing/hlmls/177878/Lampasas/Lot-1-Bluestem-Lane/"
+        "https://crossingsrealestate.com/listing/hlmls/177878/Lampasas/Lot-1-Bluestem-Lane/",
+        "https://centraltexasgcd.org/well-applications/"
       ],
       "pilotScore": 69,
       "scoreBreakdown": {
@@ -233,7 +245,7 @@
       "score": 65,
       "title": "2099 FM 2313",
       "city": "Kempner",
-      "county": "Verify parcel county",
+      "county": "Lampasas",
       "zip": "76539",
       "price": 200000,
       "acres": 10,
@@ -254,9 +266,11 @@
       "risks": [
         "Two adjoining five-acre parcels; river divides them; verify legal and practical access on both sides and usable dry acres",
         "MLS says partial 500-year floodplain; independent boundary overlay and flood history needed",
-        "Confirm Kempner jurisdiction, restrictions, water meter and septic placement; agricultural valuation not established"
+        "Confirm Kempner jurisdiction, restrictions, water meter and septic placement; agricultural valuation not established",
+        "Saratoga UWCD describes exempt-well eligibility as requiring a parcel greater than 10 acres; two five-acre tracts totaling 10 acres require district-specific confirmation of any well registration or permit pathway.",
+        "Kempner WSC published $80 monthly base charge for standard 5/8 x 3/4-inch meter; listed standard new-service fees total $5,650 before site-specific line extensions/other costs. Confirm provider and quote."
       ],
-      "next": "Obtain surveys for parcels 19054 and 19055; overlay FEMA floodway and both flood zones; verify dry homesite and access before visit.",
+      "next": "Obtain surveys for parcels 19054 and 19055; overlay FEMA floodway and both flood zones; verify dry homesite and access before visit. Confirm independent-well eligibility with Saratoga UWCD.",
       "url": "https://www.landsearch.com/properties/2099-fm-2313-kempner-tx-76539/5432093",
       "source": "LandSearch / CTXMLS 620504",
       "extraUrl": "https://www.zillow.com/homedetails/2099-Fm-2313-Kempner-TX-76539/87404429_zpid/",
@@ -266,7 +280,9 @@
       ],
       "diligenceSources": [
         "https://www.landsearch.com/properties/2099-fm-2313-kempner-tx-76539/5432093",
-        "https://www.zillow.com/homedetails/2099-Fm-2313-Kempner-TX-76539/87404429_zpid/"
+        "https://www.zillow.com/homedetails/2099-Fm-2313-Kempner-TX-76539/87404429_zpid/",
+        "https://www.saratogauwcd.org/new-well-information.html",
+        "https://kempnerwsc.com/current-rates"
       ],
       "pilotScore": 69,
       "scoreBreakdown": {
@@ -361,7 +377,9 @@
       "risks": [
         "Listing references 157.457-acre parent legal description; confirm exact lot survey and recorded split",
         "Confirm water meter capacity and cost; well feasibility unknown",
-        "Verify restrictions, tree clearing, FEMA flood and electric access"
+        "Verify restrictions, tree clearing, FEMA flood and electric access",
+        "Lampasas County well drilling requires prior Saratoga UWCD approval; district describes exempt wells as on parcels greater than 10 acres. Confirm actual surveyed size, intended use and spacing.",
+        "Kempner WSC published $80 monthly base charge for standard 5/8 x 3/4-inch meter; listed standard new-service fees total $5,650 before site-specific line extensions/other costs. Confirm provider and quote."
       ],
       "next": "Request Lot 6 survey, deed restrictions and written Kempner WSC availability/cost.",
       "url": "https://www.landsearch.com/properties/county-road-4700-kempner-tx-76539/5018547",
@@ -385,7 +403,9 @@
       "asOf": "2026-12-06",
       "diligenceSources": [
         "https://www.landsearch.com/properties/county-road-4700-kempner-tx-76539/5018547",
-        "https://www.zillow.com/homedetails/County-Road-4700-Kempner-TX-76539/460064780_zpid/"
+        "https://www.zillow.com/homedetails/County-Road-4700-Kempner-TX-76539/460064780_zpid/",
+        "https://www.saratogauwcd.org/new-well-information.html",
+        "https://kempnerwsc.com/current-rates"
       ],
       "rank": 7
     },
@@ -678,7 +698,8 @@
       "risks": [
         "Old well not evaluated; static water level does not establish yield",
         "Flood designation unclear; obtain precise parcel boundaries",
-        "Confirm active status, restrictions and utility costs"
+        "Confirm active status, restrictions and utility costs",
+        "Lampasas County well drilling requires prior Saratoga UWCD approval; district describes exempt wells as on parcels greater than 10 acres. Confirm actual surveyed size, intended use and spacing."
       ],
       "next": "Request well test and driller report, survey, FEMA overlay and CAD record.",
       "url": "https://www.landsearch.com/properties/county-road-4390-kempner-tx-76539/4537562",
@@ -699,7 +720,7 @@
       "asOf": "2026-12-06",
       "diligenceSources": [
         "https://www.landsearch.com/properties/county-road-4390-kempner-tx-76539/4537562",
-        "https://www.landsearch.com/properties/county-road-4390-kempner-tx-76539/4537562"
+        "https://www.saratogauwcd.org/new-well-information.html"
       ],
       "rank": 13
     }
@@ -712,5 +733,15 @@
     "location": 12,
     "ownership": 12,
     "carrying": 6
+  },
+  "verificationSources": {
+    "parcelGIS": "https://geographic.texas.gov/stratmap/land-parcels",
+    "wellRecords": "https://www.twdb.texas.gov/groundwater/data/data-well-reports.asp",
+    "flood": "https://msc.fema.gov/portal/home",
+    "taxRules": "https://comptroller.texas.gov/taxes/property-tax/ag-timber/",
+    "burnetCAD": "https://esearch.burnet-cad.org/",
+    "milamCAD": "https://esearch.milamad.org/",
+    "lampasasCAD": "https://esearch.lampasascad.com/",
+    "bastropCAD": "https://esearch.bastropcad.org/"
   }
 }
