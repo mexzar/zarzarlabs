@@ -28,6 +28,11 @@ jobs:
           npm ci
           npm run build
 
+      - name: Validate land app
+        run: |
+          node --check land/app.js
+          node -e "const d=require('./land/candidates.json'); if(!d.candidates.length || new Set(d.candidates.map(p=>p.id)).size!==d.candidates.length || d.candidates.some(p=>!p.url || !Number.isFinite(p.price) || !Number.isFinite(p.acres) || !Number.isFinite(p.score))) process.exit(1)"
+
       - name: Assemble site
         run: |
           mkdir -p output
@@ -40,6 +45,8 @@ jobs:
           cp -r goatattack output/
           cp -r OttosVirtualAdventure output/
           cp -r italy output/
+          cp -r land output/
+          rm -f output/land/README.md
           rm -rf output/italy/tools output/italy/README.md
           cp -r parkplanner/dist output/parkplanner
 

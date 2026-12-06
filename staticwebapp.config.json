@@ -15,7 +15,8 @@
       "*.jpg",
       "*.ico",
       "*.json",
-      "*.webmanifest"
+      "*.webmanifest",
+      "/land/*"
     ]
   },
   "globalHeaders": {
@@ -56,6 +57,20 @@
       "route": "/italy/*",
       "headers": {
         "X-Robots-Tag": "noindex, nofollow"
+      }
+    },
+    {
+      "route": "/land",
+      "redirect": "/land/",
+      "statusCode": 301,
+      "headers": {
+        "X-Robots-Tag": "noindex, nofollow, noarchive"
+      }
+    },
+    {
+      "route": "/land/*",
+      "headers": {
+        "X-Robots-Tag": "noindex, nofollow, noarchive"
       }
     }
   ],
