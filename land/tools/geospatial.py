@@ -6,7 +6,7 @@ from pathlib import Path
 import requests
 from pyproj import Transformer
 from shapely import make_valid
-from shapely.geometry import Point, shape, mapping, GeometryCollection
+from shapely.geometry import Point, Polygon, LineString, shape, mapping, GeometryCollection
 from shapely.ops import transform, unary_union
 
 ROOT=Path(__file__).resolve().parents[1]
@@ -38,15 +38,43 @@ def get(url, params=None, post=False):
     if "error" in obj: raise ValueError("GIS API error: "+str(obj["error"].get("message","unknown"))[:180])
     if not isinstance(obj,dict): raise ValueError("Invalid service response")
     return obj
+def esri_geometry(g):
+    if not g: return None
+    sr=g.get("spatialReference",{}); wkid=sr.get("latestWkid") or sr.get("wkid") or 4326
+    def xy(a): return a[:2]
+    if "rings" in g:
+        result=GeometryCollection()
+        # Esri rings can be exterior or holes; parity handles ring order and disjoint parts.
+        for ring in g["rings"]:
+            if len(ring)>=4:
+                result=result.symmetric_difference(make_valid(Polygon([xy(a) for a in ring])))
+    elif "paths" in g:
+        result=unary_union([LineString([xy(a) for a in path]) for path in g["paths"] if len(path)>1])
+    elif "x" in g and "y" in g: result=Point(g["x"],g["y"])
+    else: return None
+    if wkid!=4326:
+        result=transform(Transformer.from_crs(3857 if wkid in (102100,102113) else wkid,4326,always_xy=True).transform,result)
+    elif not result.is_empty and (abs(result.bounds[0])>180 or abs(result.bounds[1])>90):
+        # A response without a reliable spatial reference must not be guessed.
+        raise ValueError("Geometry coordinates not in requested WGS84")
+    return mapping(result) if not result.is_empty else None
+def esri_features(rows,sr=None):
+    result=[]
+    for f in rows:
+        geom=f.get("geometry")
+        if geom and sr and not geom.get("spatialReference"): geom={**geom,"spatialReference":sr}
+        result.append({"type":"Feature","properties":f.get("attributes",{}),"geometry":esri_geometry(geom)})
+    return result
 def query(url,where="1=1",fields="",bounds=None):
-    args={"where":where,"outFields":fields,"returnGeometry":"true","outSR":4326,"f":"geojson","resultRecordCount":2000}
+    args={"where":where,"outFields":fields,"returnGeometry":"true","outSR":4326,"f":"json"}
     if bounds is not None:
-        args.update(geometry=",".join(map(str,bounds)),geometryType="esriGeometryEnvelope",inSR=4326,spatialRel="esriSpatialRelIntersects")
+        args.update(geometry=json.dumps(dict(zip(("xmin","ymin","xmax","ymax"),bounds))|{"spatialReference":{"wkid":4326}}),geometryType="esriGeometryEnvelope",inSR=4326,spatialRel="esriSpatialRelIntersects")
+    # Native ArcGIS JSON is more widely supported by public state and federal services.
     d=get(url+"/query",args)
-    if d.get("exceededTransferLimit") or d.get("properties",{}).get("exceededTransferLimit"): raise ValueError("Truncated feature query")
-    if d.get("type")!="FeatureCollection" or not isinstance(d.get("features"),list): raise ValueError("Feature collection not returned")
-    if len(d["features"])>=2000: raise ValueError("Potentially truncated feature query")
-    return d["features"]
+    if d.get("exceededTransferLimit"): raise ValueError("Truncated feature query")
+    if not isinstance(d.get("features"),list): raise ValueError("Feature collection not returned")
+    if len(d["features"])>=1000: raise ValueError("Potentially truncated feature query")
+    return esri_features(d["features"],d.get("spatialReference"))
 def props(f): return {str(k).lower():v for k,v in (f.get("properties") or {}).items()}
 def metric_geom(f):
     g=shape(f["geometry"])
@@ -73,23 +101,63 @@ def point(p):
 def sql(s): return "'"+str(s).replace("'","''")+"'"
 def county_name(p):
     return re.split(r"[\(\;]",str(p.get("county","")))[0].strip().lower()
+def identify_parcels(pin,acres,multi=False):
+    if pin is None: raise ValueError("No listing pin; county parcel map identify needs a location")
+    # The public StratMap service intentionally exposes Identify, not Query. Use its supported operation.
+    x,y=TO_LL(pin.x,pin.y)
+    search_m=max(350,min(1200,math.sqrt(float(acres)*ACRE)*2))
+    extent=bounds(pin.buffer(search_m))
+    ext=",".join(map(str,extent))
+    base={"sr":4326,"layers":"all:0","tolerance":2,"mapExtent":ext,"imageDisplay":"800,800,96","returnGeometry":"true","returnFieldName":"true","returnUnformattedValues":"true","f":"json"}
+    result=[]
+    # Envelope can return all adjacent parcels (useful for two-tract listings).
+    for geometry,typ in ((ext,"esriGeometryEnvelope"),(f"{x},{y}","esriGeometryPoint")):
+        try:
+            d=get(P.rsplit("/",1)[0]+"/identify",{**base,"geometry":geometry,"geometryType":typ})
+            rows=d.get("results")
+            if not isinstance(rows,list): raise ValueError("Identify results unavailable")
+            result.extend(esri_features(rows))
+            if result and not multi: break
+        except Exception:
+            if typ=="esriGeometryPoint" and not result: raise
+    dedup={}
+    for f in result:
+        pr=props(f)
+        if f.get("geometry"): dedup[(str(pr.get("prop_id")),str(pr.get("geo_id")),str(pr.get("county")))]=f
+    return list(dedup.values())
 def parcel(p,pin):
-    ids=[str(i).strip() for i in (p.get("parcelIds") or []) if re.fullmatch(r"[A-Za-z0-9._-]{1,50}",str(i).strip())]
+    # Listing notes may qualify a parcel ID as the parent tract. Preserve the qualification.
+    ids=[str(i).split(" (",1)[0].strip() for i in (p.get("parcelIds") or []) if re.fullmatch(r"[A-Za-z0-9._-]{1,50}",str(i).split(" (",1)[0].strip())]
     c=county_name(p)
     if not ids or c not in FIPS: return {"status":"unresolved","note":"No usable county/parcel ID; no parcel-wide metrics."},None
     groups=[]
     for i in ids:
         opts=[i]
         if c=="milam" and re.fullmatch(r"R\d+",i,re.I): opts.append(i[1:])
+        if i.isdigit(): opts.append(str(int(i)))
         groups.append(opts)
-    keys=",".join(sql(i) for i in sorted({v for group in groups for v in group}))
-    where="(fips="+sql(FIPS[c])+" OR UPPER(county)="+sql(c.upper())+") AND (prop_id IN ("+keys+") OR geo_id IN ("+keys+"))"
-    fs=query(P,where,"prop_id,geo_id,county,fips,legal_area,lgl_area_unit,tax_year,date_acq,land_value,imp_value,mkt_value")
+    fs=[]
+    # Bastrop County publishes a direct queryable appraisal layer; statewide map is the fallback.
+    if c=="bastrop" and all(i.isdigit() for i in ids):
+        try:
+            layer="https://maps.co.bastrop.tx.us/server/rest/services/Cadastral_BP/Bastrop_County_Parcels/FeatureServer/0"
+            fs=query(layer,"prop_id IN ("+",".join(str(int(i)) for i in ids)+")","prop_id,prop_id_text,owner_tax_yr")
+            for f in fs:
+                pr=f["properties"];pr["county"]="Bastrop";pr["fips"]=FIPS[c];pr["tax_year"]=props(f).get("owner_tax_yr")
+            r,g=match_parcel(p,groups,fs,pin)
+            if r.get("status")!="unresolved":
+                r["source"]=layer
+                return r,g
+        except Exception: pass
+    if pin is None:
+        return {"status":"unresolved","note":"No listing pin for map identification. Request surveyed tract coordinates and CAD IDs."},None
+    fs=identify_parcels(pin,p["acres"],len(ids)>1)
+    fs=[f for f in fs if str(props(f).get("county","")).strip().lower()==c or str(props(f).get("fips"))==FIPS[c]]
     return match_parcel(p,groups,fs,pin)
 def match_parcel(p,groups,fs,pin):
     selected=[]
     for group in groups:
-        matches=[f for f in fs if str(props(f).get("prop_id")) in group or str(props(f).get("geo_id")) in group]
+        matches=[f for f in fs if str(props(f).get("prop_id")).strip() in group or str(props(f).get("geo_id")).strip() in group]
         if len(matches)!=1: return {"status":"unresolved","note":"Missing or ambiguous appraisal parcel ID match; no parcel-wide metrics."},None
         if matches[0] not in selected: selected.append(matches[0])
     g=poly(unary_union([metric_geom(f) for f in selected]))
@@ -101,6 +169,9 @@ def match_parcel(p,groups,fs,pin):
         return result,None
     if pin is not None and g.distance(pin)>.5*MILE:
         result.update(status="locationMismatch",note="Listing pin is more than half a mile from appraisal geometry; resolve location before calculating parcel metrics.")
+        return result,None
+    if any("parent" in str(i).lower() for i in p.get("parcelIds",[])):
+        result.update(status="unresolved",note="Listing explicitly identifies a parent parcel; verify the separately conveyed survey before parcel-wide metrics.")
         return result,None
     result.update(boundary=geo(g),note="Matched county appraisal ID(s) and acreage; appraisal geometry, not survey-grade.")
     return result,g
@@ -200,7 +271,13 @@ def wells(g,pin):
     if base is None: return {"status":"unavailable","note":"No reliable candidate location."}
     # One-mile radius from verified appraisal parcel edge or approximate listing pin.
     radius=base.buffer(MILE)
-    fs=query(W,fields="WellReportTrackingNumber,WellType,ProposedUse,BoreholeDepthFt,DateOfWellCompletion,InjuriousWaterQuality,PluggingReportTrackingNumber",bounds=bounds(radius))
+    fs=None
+    fields="WellReportTrackingNumber,WellType,ProposedUse,BoreholeDepthFt,InjuriousWaterQuality,PluggingReportTrackingNumber"
+    for url in (W,W.replace("/FeatureServer/","/MapServer/"),"https://services2.twdb.texas.gov/server/rest/services/Public/WellReports/FeatureServer/0"):
+        try:
+            fs=query(url,fields=fields,bounds=bounds(radius));break
+        except Exception as exc: error=exc
+    if fs is None: raise error
     rows=[]
     for f in fs:
         pr=props(f)
@@ -250,6 +327,7 @@ def analyze(p):
     rec["route"]=guarded(route,pin)
     rec["wells"]=guarded(wells,g,pin)
     if g is None:
+        # Point context is useful, but cannot substitute for a parcel polygon.
         for k in ("flood","terrain","canopy","hydro"): rec[k]={"status":"unavailable","note":"Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."}
         return rec
     outside=None

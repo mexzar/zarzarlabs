@@ -20,6 +20,10 @@ class TestGeo(unittest.TestCase):
         r,b=g.match_parcel(self.p,[["1"]],[feat(self.base,prop_id="1")],Point(0,0))
         self.assertEqual(r["status"],"locationMismatch")
         self.assertIsNone(b)
+    def test_native_esri_polygon_hole(self):
+        rings=[[[0,0],[0,2],[2,2],[2,0],[0,0]],[[.5,.5],[1.5,.5],[1.5,1.5],[.5,1.5],[.5,.5]]]
+        geom=g.shape(g.esri_geometry({"rings":rings,"spatialReference":{"wkid":4326}}))
+        self.assertAlmostEqual(geom.area,3)
     def test_flood_partial_and_union(self):
         a=box(1000000,1000000,1000100,1000200)
         b=box(1000100,1000000,1000200,1000200)
