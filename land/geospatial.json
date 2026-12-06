@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "candidateRunId": "2026-12-06-v2",
-  "generatedAt": "2026-12-06T19:47:35+00:00",
+  "generatedAt": "2026-12-06T20:33:51+00:00",
   "sources": {
     "parcel": "https://feature.geographic.texas.gov/arcgis/rest/services/Parcels/stratmap_land_parcels_48_most_recent/MapServer/0",
     "flood": "https://hazards.fema.gov/arcgis/rest/services/public/NFHL/MapServer/28",
@@ -492,6 +492,83 @@
         "note": "Mapped surface features within 100 m; flowline is not frontage length and does not establish perennial flow, access or water rights."
       }
     },
+    "mls-6454122": {
+      "inputKey": "8a75245370d6d69bdfde",
+      "checkedAt": "2026-12-06T20:33:44+00:00",
+      "listingAcres": 10.1,
+      "listingPin": {
+        "lat": 30.021072,
+        "lng": -97.178576,
+        "source": "Redfin \u00b7 MLS 6454122 listing map center",
+        "url": "https://www.redfin.com/TX/Smithville/314-FM-2571-78957/home/172621343",
+        "note": "Advertised lot is carved from a larger tract. Listing pin does not establish the precise ten-acre boundary, river frontage length or safe building envelope."
+      },
+      "status": "attempted",
+      "parcel": {
+        "status": "acreageMismatch",
+        "gisAcres": 24.35,
+        "listedAcres": 10.1,
+        "source": "https://maps.co.bastrop.tx.us/server/rest/services/Cadastral_BP/Bastrop_County_Parcels/FeatureServer/0",
+        "records": [
+          {
+            "prop_id": 22238,
+            "geo_id": null,
+            "legal_area": null,
+            "lgl_area_unit": null,
+            "tax_year": 2026,
+            "date_acq": null,
+            "land_value": null,
+            "imp_value": null,
+            "mkt_value": null
+          }
+        ],
+        "note": "Appraisal geometry differs materially from advertised acreage (possible parent tract or subdivision); no parcel-wide metrics."
+      },
+      "route": {
+        "status": "estimated",
+        "miles": 62.7,
+        "minutes": 74,
+        "note": "OSRM estimate from public Cedar Park city reference to listing pin; not live traffic or private home."
+      },
+      "wells": {
+        "status": "queried",
+        "basis": "approximate listing pin",
+        "radiusMiles": 1,
+        "reportCount": 11,
+        "depthCount": 11,
+        "medianDepthFt": 260,
+        "minDepthFt": 30,
+        "maxDepthFt": 708,
+        "nearestMiles": 0.51,
+        "reportIds": [
+          "41291",
+          "325580",
+          "559192",
+          "699110",
+          "631292",
+          "585944",
+          "441569",
+          "89589"
+        ],
+        "note": "Submitted records since 2001, selected uses only; not a guarantee of active wells, yield, water quality or drilling permission."
+      },
+      "flood": {
+        "status": "unavailable",
+        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+      },
+      "terrain": {
+        "status": "unavailable",
+        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+      },
+      "canopy": {
+        "status": "unavailable",
+        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+      },
+      "hydro": {
+        "status": "unavailable",
+        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+      }
+    },
     "mls-620504": {
       "inputKey": "dc1aa1314585ad44c9fa",
       "checkedAt": "2026-12-06T19:30:55+00:00",
@@ -653,7 +730,7 @@
     },
     "mls-8108081": {
       "inputKey": "d73b72f6b3908f466140",
-      "checkedAt": "2026-12-06T19:47:24+00:00",
+      "checkedAt": "2026-12-06T20:33:46+00:00",
       "listingAcres": 12.43,
       "listingPin": {
         "lat": 30.97553496,
@@ -888,86 +965,9 @@
         "note": "Mapped surface features within 100 m; flowline is not frontage length and does not establish perennial flow, access or water rights."
       }
     },
-    "mls-6454122": {
-      "inputKey": "8a75245370d6d69bdfde",
-      "checkedAt": "2026-12-06T19:47:29+00:00",
-      "listingAcres": 10.1,
-      "listingPin": {
-        "lat": 30.021072,
-        "lng": -97.178576,
-        "source": "Redfin \u00b7 MLS 6454122 listing map center",
-        "url": "https://www.redfin.com/TX/Smithville/314-FM-2571-78957/home/172621343",
-        "note": "Advertised lot is carved from a larger tract. Listing pin does not establish the precise ten-acre boundary, river frontage length or safe building envelope."
-      },
-      "status": "attempted",
-      "parcel": {
-        "status": "acreageMismatch",
-        "gisAcres": 24.35,
-        "listedAcres": 10.1,
-        "source": "https://maps.co.bastrop.tx.us/server/rest/services/Cadastral_BP/Bastrop_County_Parcels/FeatureServer/0",
-        "records": [
-          {
-            "prop_id": 22238,
-            "geo_id": null,
-            "legal_area": null,
-            "lgl_area_unit": null,
-            "tax_year": 2026,
-            "date_acq": null,
-            "land_value": null,
-            "imp_value": null,
-            "mkt_value": null
-          }
-        ],
-        "note": "Appraisal geometry differs materially from advertised acreage (possible parent tract or subdivision); no parcel-wide metrics."
-      },
-      "route": {
-        "status": "estimated",
-        "miles": 62.7,
-        "minutes": 74,
-        "note": "OSRM estimate from public Cedar Park city reference to listing pin; not live traffic or private home."
-      },
-      "wells": {
-        "status": "queried",
-        "basis": "approximate listing pin",
-        "radiusMiles": 1,
-        "reportCount": 11,
-        "depthCount": 11,
-        "medianDepthFt": 260,
-        "minDepthFt": 30,
-        "maxDepthFt": 708,
-        "nearestMiles": 0.51,
-        "reportIds": [
-          "41291",
-          "325580",
-          "559192",
-          "699110",
-          "631292",
-          "585944",
-          "441569",
-          "89589"
-        ],
-        "note": "Submitted records since 2001, selected uses only; not a guarantee of active wells, yield, water quality or drilling permission."
-      },
-      "flood": {
-        "status": "unavailable",
-        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
-      },
-      "terrain": {
-        "status": "unavailable",
-        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
-      },
-      "canopy": {
-        "status": "unavailable",
-        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
-      },
-      "hydro": {
-        "status": "unavailable",
-        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
-      }
-    },
     "mls-4501980": {
       "inputKey": "d813370fe0c2882a0be5",
-      "checkedAt": "2026-12-06T19:47:30+00:00",
+      "checkedAt": "2026-12-06T20:33:47+00:00",
       "listingAcres": 10.02,
       "listingPin": {
         "lat": 30.696938,
@@ -1044,7 +1044,7 @@
     },
     "mls-602459": {
       "inputKey": "ba8166611fd1e9c6957c",
-      "checkedAt": "2026-12-06T19:47:31+00:00",
+      "checkedAt": "2026-12-06T20:33:48+00:00",
       "listingAcres": 10.1,
       "listingPin": null,
       "status": "attempted",
@@ -1079,7 +1079,7 @@
     },
     "mls-582687": {
       "inputKey": "14c9f1c8e5d7a6945049",
-      "checkedAt": "2026-12-06T19:47:31+00:00",
+      "checkedAt": "2026-12-06T20:33:48+00:00",
       "listingAcres": 10.01,
       "listingPin": {
         "lat": 31.0499,
@@ -1149,7 +1149,7 @@
     },
     "mls-179563": {
       "inputKey": "30d4c42055f8c6bf32f8",
-      "checkedAt": "2026-12-06T19:47:33+00:00",
+      "checkedAt": "2026-12-06T20:33:49+00:00",
       "listingAcres": 13.54,
       "listingPin": {
         "lat": 30.97,
@@ -1468,7 +1468,7 @@
     },
     "mls-626398": {
       "inputKey": "66719c879e5ff466ab82",
-      "checkedAt": "2026-12-06T19:47:34+00:00",
+      "checkedAt": "2026-12-06T20:33:50+00:00",
       "listingAcres": 10.01,
       "listingPin": {
         "lat": 30.7097,
