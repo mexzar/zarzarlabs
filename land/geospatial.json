@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "candidateRunId": "2026-12-06-v2",
-  "generatedAt": "2026-12-06T19:27:14+00:00",
+  "generatedAt": "2026-12-06T19:33:50+00:00",
   "sources": {
     "parcel": "https://feature.geographic.texas.gov/arcgis/rest/services/Parcels/stratmap_land_parcels_48_most_recent/MapServer/0",
     "flood": "https://hazards.fema.gov/arcgis/rest/services/public/NFHL/MapServer/28",
@@ -14,7 +14,7 @@
   "properties": {
     "mls-627250": {
       "inputKey": "d7b0a84bb43d88059fc1",
-      "checkedAt": "2026-12-06T19:27:02+00:00",
+      "checkedAt": "2026-12-06T19:29:58+00:00",
       "listingAcres": 10.2,
       "listingPin": {
         "lat": 31.1846,
@@ -25,8 +25,51 @@
       },
       "status": "attempted",
       "parcel": {
-        "status": "unavailable",
-        "note": "ValueError: GIS API error: Requested operation is not supported by this service."
+        "status": "matched",
+        "gisAcres": 10.21,
+        "listedAcres": 10.2,
+        "source": "https://feature.geographic.texas.gov/arcgis/rest/services/Parcels/stratmap_land_parcels_48_most_recent/MapServer/0",
+        "records": [
+          {
+            "prop_id": "187576",
+            "geo_id": "21531-010-000-31",
+            "legal_area": 10.2,
+            "lgl_area_unit": null,
+            "tax_year": "2026",
+            "date_acq": "2026-03-01",
+            "land_value": 172990,
+            "imp_value": 171560,
+            "mkt_value": 344550
+          }
+        ],
+        "boundary": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                -98.00627222559334,
+                31.183119819218145
+              ],
+              [
+                -98.00644962399733,
+                31.183542757700664
+              ],
+              [
+                -97.99824021885642,
+                31.186049100170642
+              ],
+              [
+                -97.99806909877796,
+                31.18562591697413
+              ],
+              [
+                -98.00627222559334,
+                31.183119819218145
+              ]
+            ]
+          ]
+        },
+        "note": "Matched county appraisal ID(s) and acreage; appraisal geometry, not survey-grade."
       },
       "route": {
         "status": "estimated",
@@ -35,29 +78,60 @@
         "note": "OSRM estimate from public Cedar Park city reference to listing pin; not live traffic or private home."
       },
       "wells": {
-        "status": "unavailable",
-        "note": "ValueError: GIS API error: Unable to complete operation."
+        "status": "queried",
+        "basis": "parcel edge",
+        "radiusMiles": 1,
+        "reportCount": 18,
+        "depthCount": 18,
+        "medianDepthFt": 698,
+        "minDepthFt": 430,
+        "maxDepthFt": 750,
+        "nearestMiles": 0.05,
+        "reportIds": [
+          "581996",
+          "488677",
+          "639537",
+          "571125",
+          "527608",
+          "545949",
+          "658426",
+          "587242"
+        ],
+        "note": "Submitted records since 2001, selected uses only; not a guarantee of active wells, yield, water quality or drilling permission."
       },
       "flood": {
-        "status": "unavailable",
-        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+        "status": "unmapped",
+        "coveragePct": 0.0,
+        "sfhaPct": null,
+        "mappedSfhaAcres": 0.0,
+        "mappedOutsideSfhaAcres": 0.0,
+        "floodwayAcres": null,
+        "moderateAcres": null,
+        "zones": [],
+        "sfhaGeometry": null,
+        "floodwayGeometry": null,
+        "note": "Only mapped classifications count. Outside SFHA is not flood-free; unmapped area remains unknown."
       },
       "terrain": {
         "status": "unavailable",
-        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+        "note": "HTTPError: 504 Server Error: Gateway Time-out for url: https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer/getSamples"
       },
       "canopy": {
-        "status": "unavailable",
-        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+        "status": "sampled",
+        "year": 2025,
+        "sampleCount": 139,
+        "coveragePct": 100.0,
+        "meanPct": 22.1,
+        "note": "30 m modeled canopy; not individual trees or a survey."
       },
       "hydro": {
         "status": "unavailable",
-        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+        "note": "ReadTimeout: HTTPSConnectionPool(host='hydro.nationalmap.gov', port=443): Read timed out. (read timeout=35)"
       }
     },
     "mls-4501980": {
       "inputKey": "d813370fe0c2882a0be5",
-      "checkedAt": "2026-12-06T19:27:04+00:00",
+      "checkedAt": "2026-12-06T19:30:51+00:00",
       "listingAcres": 10.02,
       "listingPin": {
         "lat": 30.696938,
@@ -68,8 +142,24 @@
       },
       "status": "attempted",
       "parcel": {
-        "status": "unavailable",
-        "note": "ValueError: GIS API error: Requested operation is not supported by this service."
+        "status": "acreageMismatch",
+        "gisAcres": 129.15,
+        "listedAcres": 10.02,
+        "source": "https://feature.geographic.texas.gov/arcgis/rest/services/Parcels/stratmap_land_parcels_48_most_recent/MapServer/0",
+        "records": [
+          {
+            "prop_id": "49476",
+            "geo_id": "B0202-0000-00302-000",
+            "legal_area": 125.5,
+            "lgl_area_unit": null,
+            "tax_year": "2026",
+            "date_acq": "2026-03-01",
+            "land_value": 1754038,
+            "imp_value": 143401,
+            "mkt_value": 1897439
+          }
+        ],
+        "note": "Appraisal geometry differs materially from advertised acreage (possible parent tract or subdivision); no parcel-wide metrics."
       },
       "route": {
         "status": "estimated",
@@ -78,8 +168,26 @@
         "note": "OSRM estimate from public Cedar Park city reference to listing pin; not live traffic or private home."
       },
       "wells": {
-        "status": "unavailable",
-        "note": "ValueError: GIS API error: Unable to complete operation."
+        "status": "queried",
+        "basis": "approximate listing pin",
+        "radiusMiles": 1,
+        "reportCount": 28,
+        "depthCount": 28,
+        "medianDepthFt": 232,
+        "minDepthFt": 105,
+        "maxDepthFt": 605,
+        "nearestMiles": 0.09,
+        "reportIds": [
+          "544423",
+          "718271",
+          "531836",
+          "228182",
+          "531838",
+          "40328",
+          "718272",
+          "718277"
+        ],
+        "note": "Submitted records since 2001, selected uses only; not a guarantee of active wells, yield, water quality or drilling permission."
       },
       "flood": {
         "status": "unavailable",
@@ -100,7 +208,7 @@
     },
     "mls-626398": {
       "inputKey": "66719c879e5ff466ab82",
-      "checkedAt": "2026-12-06T19:27:05+00:00",
+      "checkedAt": "2026-12-06T19:30:52+00:00",
       "listingAcres": 10.01,
       "listingPin": {
         "lat": 30.7097,
@@ -111,8 +219,24 @@
       },
       "status": "attempted",
       "parcel": {
-        "status": "unresolved",
-        "note": "No usable county/parcel ID; no parcel-wide metrics."
+        "status": "acreageMismatch",
+        "gisAcres": 39.5,
+        "listedAcres": 10.01,
+        "source": "https://feature.geographic.texas.gov/arcgis/rest/services/Parcels/stratmap_land_parcels_48_most_recent/MapServer/0",
+        "records": [
+          {
+            "prop_id": "25043",
+            "geo_id": "A020-265-013-00",
+            "legal_area": 40.087,
+            "lgl_area_unit": null,
+            "tax_year": "2026",
+            "date_acq": "2026-06-01",
+            "land_value": 592290,
+            "imp_value": 0,
+            "mkt_value": 592290
+          }
+        ],
+        "note": "Appraisal geometry differs materially from advertised acreage (possible parent tract or subdivision); no parcel-wide metrics."
       },
       "route": {
         "status": "estimated",
@@ -121,8 +245,21 @@
         "note": "OSRM estimate from public Cedar Park city reference to listing pin; not live traffic or private home."
       },
       "wells": {
-        "status": "unavailable",
-        "note": "ValueError: GIS API error: Unable to complete operation."
+        "status": "queried",
+        "basis": "approximate listing pin",
+        "radiusMiles": 1,
+        "reportCount": 3,
+        "depthCount": 3,
+        "medianDepthFt": 37,
+        "minDepthFt": 36,
+        "maxDepthFt": 45,
+        "nearestMiles": 0.34,
+        "reportIds": [
+          "676657",
+          "648390",
+          "201541"
+        ],
+        "note": "Submitted records since 2001, selected uses only; not a guarantee of active wells, yield, water quality or drilling permission."
       },
       "flood": {
         "status": "unavailable",
@@ -143,7 +280,7 @@
     },
     "mls-8108081": {
       "inputKey": "d73b72f6b3908f466140",
-      "checkedAt": "2026-12-06T19:27:06+00:00",
+      "checkedAt": "2026-12-06T19:30:54+00:00",
       "listingAcres": 12.43,
       "listingPin": {
         "lat": 30.97553496,
@@ -154,8 +291,24 @@
       },
       "status": "attempted",
       "parcel": {
-        "status": "unavailable",
-        "note": "ValueError: GIS API error: Requested operation is not supported by this service."
+        "status": "acreageMismatch",
+        "gisAcres": 99.72,
+        "listedAcres": 12.43,
+        "source": "https://feature.geographic.texas.gov/arcgis/rest/services/Parcels/stratmap_land_parcels_48_most_recent/MapServer/0",
+        "records": [
+          {
+            "prop_id": "112752",
+            "geo_id": "B0261-0000-00101-100",
+            "legal_area": 94.586,
+            "lgl_area_unit": null,
+            "tax_year": "2026",
+            "date_acq": "2026-03-01",
+            "land_value": 1310451,
+            "imp_value": 9552,
+            "mkt_value": 1320003
+          }
+        ],
+        "note": "Appraisal geometry differs materially from advertised acreage (possible parent tract or subdivision); no parcel-wide metrics."
       },
       "route": {
         "status": "estimated",
@@ -164,8 +317,26 @@
         "note": "OSRM estimate from public Cedar Park city reference to listing pin; not live traffic or private home."
       },
       "wells": {
-        "status": "unavailable",
-        "note": "ValueError: GIS API error: Unable to complete operation."
+        "status": "queried",
+        "basis": "approximate listing pin",
+        "radiusMiles": 1,
+        "reportCount": 10,
+        "depthCount": 10,
+        "medianDepthFt": 292,
+        "minDepthFt": 121,
+        "maxDepthFt": 580,
+        "nearestMiles": 0.06,
+        "reportIds": [
+          "702404",
+          "352927",
+          "728138",
+          "104075",
+          "578760",
+          "233963",
+          "180651",
+          "319737"
+        ],
+        "note": "Submitted records since 2001, selected uses only; not a guarantee of active wells, yield, water quality or drilling permission."
       },
       "flood": {
         "status": "unavailable",
@@ -186,7 +357,7 @@
     },
     "mls-620504": {
       "inputKey": "dc1aa1314585ad44c9fa",
-      "checkedAt": "2026-12-06T19:27:07+00:00",
+      "checkedAt": "2026-12-06T19:30:55+00:00",
       "listingAcres": 10,
       "listingPin": {
         "lat": 31.1269,
@@ -197,8 +368,62 @@
       },
       "status": "attempted",
       "parcel": {
-        "status": "unavailable",
-        "note": "ValueError: GIS API error: Requested operation is not supported by this service."
+        "status": "matched",
+        "gisAcres": 10.0,
+        "listedAcres": 10,
+        "source": "https://feature.geographic.texas.gov/arcgis/rest/services/Parcels/stratmap_land_parcels_48_most_recent/MapServer/0",
+        "records": [
+          {
+            "prop_id": "19054",
+            "geo_id": "12180-018-000-00",
+            "legal_area": 5,
+            "lgl_area_unit": null,
+            "tax_year": "2026",
+            "date_acq": "2026-03-01",
+            "land_value": 85000,
+            "imp_value": 0,
+            "mkt_value": 85000
+          },
+          {
+            "prop_id": "19055",
+            "geo_id": "12180-019-000-00",
+            "legal_area": 5,
+            "lgl_area_unit": null,
+            "tax_year": "2026",
+            "date_acq": "2026-03-01",
+            "land_value": 85000,
+            "imp_value": 0,
+            "mkt_value": 85000
+          }
+        ],
+        "boundary": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                -98.04047540306807,
+                31.128881767350986
+              ],
+              [
+                -98.03903664424104,
+                31.129294657726902
+              ],
+              [
+                -98.03810823898816,
+                31.126900559846163
+              ],
+              [
+                -98.03954696637416,
+                31.12648767904481
+              ],
+              [
+                -98.04047540306807,
+                31.128881767350986
+              ]
+            ]
+          ]
+        },
+        "note": "Matched county appraisal ID(s) and acreage; appraisal geometry, not survey-grade."
       },
       "route": {
         "status": "estimated",
@@ -207,29 +432,91 @@
         "note": "OSRM estimate from public Cedar Park city reference to listing pin; not live traffic or private home."
       },
       "wells": {
-        "status": "unavailable",
-        "note": "ValueError: GIS API error: Unable to complete operation."
+        "status": "queried",
+        "basis": "parcel edge",
+        "radiusMiles": 1,
+        "reportCount": 0,
+        "depthCount": 0,
+        "medianDepthFt": null,
+        "minDepthFt": null,
+        "maxDepthFt": null,
+        "nearestMiles": null,
+        "reportIds": [],
+        "note": "Submitted records since 2001, selected uses only; not a guarantee of active wells, yield, water quality or drilling permission."
       },
       "flood": {
-        "status": "unavailable",
-        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+        "status": "unmapped",
+        "coveragePct": 0.0,
+        "sfhaPct": null,
+        "mappedSfhaAcres": 0.0,
+        "mappedOutsideSfhaAcres": 0.0,
+        "floodwayAcres": null,
+        "moderateAcres": null,
+        "zones": [],
+        "sfhaGeometry": null,
+        "floodwayGeometry": null,
+        "note": "Only mapped classifications count. Outside SFHA is not flood-free; unmapped area remains unknown."
       },
       "terrain": {
-        "status": "unavailable",
-        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+        "status": "sampled",
+        "sampleCount": 180,
+        "sampleCoveragePct": 100.0,
+        "gridMeters": 15,
+        "minFt": 915,
+        "maxFt": 938,
+        "reliefFt": 23,
+        "slopeSamples": 130,
+        "slopeCoveragePct": 72.2,
+        "gentleSamplePct": 97.7,
+        "gentleOutsideSfhaSamplePct": null,
+        "note": "USGS elevation grid; slope is a central-difference screening estimate, gentle <=10% grade. Samples are not surveyed buildable acres."
       },
       "canopy": {
-        "status": "unavailable",
-        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+        "status": "sampled",
+        "year": 2025,
+        "sampleCount": 180,
+        "coveragePct": 100.0,
+        "meanPct": 26.5,
+        "note": "30 m modeled canopy; not individual trees or a survey."
       },
       "hydro": {
-        "status": "unavailable",
-        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+        "status": "queried",
+        "mappedFlowlineFt": 509,
+        "mappedWaterbodyAcres": 0.0,
+        "nearestMappedWaterFt": 0,
+        "names": [],
+        "flowGeometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -98.03840851690865,
+              31.127674906841698
+            ],
+            [
+              -98.03866103436623,
+              31.127558656688908
+            ],
+            [
+              -98.03887203515173,
+              31.12736625598879
+            ],
+            [
+              -98.03949236766951,
+              31.126893456009892
+            ],
+            [
+              -98.0396711119377,
+              31.12680781112355
+            ]
+          ]
+        },
+        "waterGeometry": null,
+        "note": "Mapped surface features within 100 m; flowline is not frontage length and does not establish perennial flow, access or water rights."
       }
     },
     "mls-6454122": {
       "inputKey": "8a75245370d6d69bdfde",
-      "checkedAt": "2026-12-06T19:27:08+00:00",
+      "checkedAt": "2026-12-06T19:31:17+00:00",
       "listingAcres": 10.1,
       "listingPin": {
         "lat": 30.021072,
@@ -240,8 +527,24 @@
       },
       "status": "attempted",
       "parcel": {
-        "status": "unresolved",
-        "note": "No usable county/parcel ID; no parcel-wide metrics."
+        "status": "acreageMismatch",
+        "gisAcres": 24.35,
+        "listedAcres": 10.1,
+        "source": "https://maps.co.bastrop.tx.us/server/rest/services/Cadastral_BP/Bastrop_County_Parcels/FeatureServer/0",
+        "records": [
+          {
+            "prop_id": 22238,
+            "geo_id": null,
+            "legal_area": null,
+            "lgl_area_unit": null,
+            "tax_year": 2026,
+            "date_acq": null,
+            "land_value": null,
+            "imp_value": null,
+            "mkt_value": null
+          }
+        ],
+        "note": "Appraisal geometry differs materially from advertised acreage (possible parent tract or subdivision); no parcel-wide metrics."
       },
       "route": {
         "status": "estimated",
@@ -250,8 +553,26 @@
         "note": "OSRM estimate from public Cedar Park city reference to listing pin; not live traffic or private home."
       },
       "wells": {
-        "status": "unavailable",
-        "note": "ValueError: GIS API error: Unable to complete operation."
+        "status": "queried",
+        "basis": "approximate listing pin",
+        "radiusMiles": 1,
+        "reportCount": 11,
+        "depthCount": 11,
+        "medianDepthFt": 260,
+        "minDepthFt": 30,
+        "maxDepthFt": 708,
+        "nearestMiles": 0.51,
+        "reportIds": [
+          "41291",
+          "325580",
+          "559192",
+          "699110",
+          "631292",
+          "585944",
+          "441569",
+          "89589"
+        ],
+        "note": "Submitted records since 2001, selected uses only; not a guarantee of active wells, yield, water quality or drilling permission."
       },
       "flood": {
         "status": "unavailable",
@@ -272,13 +593,13 @@
     },
     "mls-602459": {
       "inputKey": "ba8166611fd1e9c6957c",
-      "checkedAt": "2026-12-06T19:27:09+00:00",
+      "checkedAt": "2026-12-06T19:31:18+00:00",
       "listingAcres": 10.1,
       "listingPin": null,
       "status": "attempted",
       "parcel": {
         "status": "unresolved",
-        "note": "No usable county/parcel ID; no parcel-wide metrics."
+        "note": "No listing pin for map identification. Request surveyed tract coordinates and CAD IDs."
       },
       "route": {
         "status": "unavailable",
@@ -307,7 +628,7 @@
     },
     "mls-8022483": {
       "inputKey": "4c40c074d982048decc9",
-      "checkedAt": "2026-12-06T19:27:09+00:00",
+      "checkedAt": "2026-12-06T19:31:18+00:00",
       "listingAcres": 10.07,
       "listingPin": {
         "lat": 30.15084,
@@ -318,8 +639,75 @@
       },
       "status": "attempted",
       "parcel": {
-        "status": "unavailable",
-        "note": "ValueError: GIS API error: Requested operation is not supported by this service."
+        "status": "matched",
+        "gisAcres": 9.99,
+        "listedAcres": 10.07,
+        "source": "https://maps.co.bastrop.tx.us/server/rest/services/Cadastral_BP/Bastrop_County_Parcels/FeatureServer/0",
+        "records": [
+          {
+            "prop_id": 8731891,
+            "geo_id": null,
+            "legal_area": null,
+            "lgl_area_unit": null,
+            "tax_year": 2026,
+            "date_acq": null,
+            "land_value": null,
+            "imp_value": null,
+            "mkt_value": null
+          }
+        ],
+        "boundary": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                -97.49622152236562,
+                30.147597799522426
+              ],
+              [
+                -97.49641121054968,
+                30.147462779204197
+              ],
+              [
+                -97.49648030498402,
+                30.147531422788333
+              ],
+              [
+                -97.49653035452046,
+                30.147641155468477
+              ],
+              [
+                -97.49663093777777,
+                30.147660728901894
+              ],
+              [
+                -97.49680225149571,
+                30.147631258241834
+              ],
+              [
+                -97.49698506841786,
+                30.147425472595927
+              ],
+              [
+                -97.5023298545478,
+                30.150020271978935
+              ],
+              [
+                -97.50208338990171,
+                30.15055396794522
+              ],
+              [
+                -97.49623913284094,
+                30.147761482072763
+              ],
+              [
+                -97.49622152236562,
+                30.147597799522426
+              ]
+            ]
+          ]
+        },
+        "note": "Matched county appraisal ID(s) and acreage; appraisal geometry, not survey-grade."
       },
       "route": {
         "status": "estimated",
@@ -328,29 +716,158 @@
         "note": "OSRM estimate from public Cedar Park city reference to listing pin; not live traffic or private home."
       },
       "wells": {
-        "status": "unavailable",
-        "note": "ValueError: GIS API error: Unable to complete operation."
+        "status": "queried",
+        "basis": "parcel edge",
+        "radiusMiles": 1,
+        "reportCount": 0,
+        "depthCount": 0,
+        "medianDepthFt": null,
+        "minDepthFt": null,
+        "maxDepthFt": null,
+        "nearestMiles": null,
+        "reportIds": [],
+        "note": "Submitted records since 2001, selected uses only; not a guarantee of active wells, yield, water quality or drilling permission."
       },
       "flood": {
-        "status": "unavailable",
-        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+        "status": "complete",
+        "coveragePct": 100,
+        "sfhaPct": 3.7,
+        "mappedSfhaAcres": 0.37,
+        "mappedOutsideSfhaAcres": 9.62,
+        "floodwayAcres": 0.0,
+        "moderateAcres": 0.0,
+        "zones": [
+          "A",
+          "X \u2014 AREA OF MINIMAL FLOOD HAZARD"
+        ],
+        "sfhaGeometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [
+                  -97.49648030498402,
+                  30.147531422788333
+                ],
+                [
+                  -97.49653035452046,
+                  30.147641155468477
+                ],
+                [
+                  -97.49663093777777,
+                  30.147660728901894
+                ],
+                [
+                  -97.49675936360724,
+                  30.14763863615872
+                ],
+                [
+                  -97.49643324129624,
+                  30.14785397669223
+                ],
+                [
+                  -97.49623913284094,
+                  30.147761482072763
+                ],
+                [
+                  -97.49622152236562,
+                  30.147597799522426
+                ],
+                [
+                  -97.49641121054968,
+                  30.147462779204197
+                ],
+                [
+                  -97.49648030498402,
+                  30.147531422788333
+                ]
+              ]
+            ],
+            [
+              [
+                [
+                  -97.49694091373769,
+                  30.148094235131495
+                ],
+                [
+                  -97.49700907830344,
+                  30.148054778602784
+                ],
+                [
+                  -97.49704163154117,
+                  30.148000968056415
+                ],
+                [
+                  -97.49729154733127,
+                  30.147934606903508
+                ],
+                [
+                  -97.49734065091384,
+                  30.147946530167125
+                ],
+                [
+                  -97.49742003414245,
+                  30.14793076300788
+                ],
+                [
+                  -97.49743972246313,
+                  30.14796417932039
+                ],
+                [
+                  -97.4974863167124,
+                  30.147992261332742
+                ],
+                [
+                  -97.49746027516886,
+                  30.148011009306366
+                ],
+                [
+                  -97.49729178176683,
+                  30.148020264773304
+                ],
+                [
+                  -97.49718596409352,
+                  30.14807289923564
+                ],
+                [
+                  -97.4970466528339,
+                  30.148111727123712
+                ],
+                [
+                  -97.49702740536644,
+                  30.148137819113614
+                ],
+                [
+                  -97.49694091373769,
+                  30.148094235131495
+                ]
+              ]
+            ]
+          ]
+        },
+        "floodwayGeometry": null,
+        "note": "Only mapped classifications count. Outside SFHA is not flood-free; unmapped area remains unknown."
       },
       "terrain": {
         "status": "unavailable",
-        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+        "note": "HTTPError: 502 Server Error: Bad Gateway for url: https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer/getSamples"
       },
       "canopy": {
-        "status": "unavailable",
-        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+        "status": "sampled",
+        "year": 2025,
+        "sampleCount": 180,
+        "coveragePct": 100.0,
+        "meanPct": 41.6,
+        "note": "30 m modeled canopy; not individual trees or a survey."
       },
       "hydro": {
         "status": "unavailable",
-        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+        "note": "ReadTimeout: HTTPSConnectionPool(host='hydro.nationalmap.gov', port=443): Read timed out. (read timeout=35)"
       }
     },
     "mls-8081558": {
       "inputKey": "68226294dacc3ee07103",
-      "checkedAt": "2026-12-06T19:27:10+00:00",
+      "checkedAt": "2026-12-06T19:31:59+00:00",
       "listingAcres": 10,
       "listingPin": {
         "lat": 31.0196,
@@ -361,8 +878,59 @@
       },
       "status": "attempted",
       "parcel": {
-        "status": "unavailable",
-        "note": "ValueError: GIS API error: Requested operation is not supported by this service."
+        "status": "matched",
+        "gisAcres": 10.09,
+        "listedAcres": 10,
+        "source": "https://feature.geographic.texas.gov/arcgis/rest/services/Parcels/stratmap_land_parcels_48_most_recent/MapServer/0",
+        "records": [
+          {
+            "prop_id": "36504",
+            "geo_id": "07283-0100-00002-000",
+            "legal_area": 10,
+            "lgl_area_unit": null,
+            "tax_year": "2026",
+            "date_acq": "2026-03-01",
+            "land_value": 162848,
+            "imp_value": 3152,
+            "mkt_value": 166000
+          }
+        ],
+        "boundary": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                -97.918950965581,
+                31.018465997882984
+              ],
+              [
+                -97.91888921628669,
+                31.01891002438317
+              ],
+              [
+                -97.91866102983147,
+                31.019785140062233
+              ],
+              [
+                -97.91593597065416,
+                31.020674298045456
+              ],
+              [
+                -97.91553023128472,
+                31.020006757876445
+              ],
+              [
+                -97.91542461186519,
+                31.01963919472723
+              ],
+              [
+                -97.918950965581,
+                31.018465997882984
+              ]
+            ]
+          ]
+        },
+        "note": "Matched county appraisal ID(s) and acreage; appraisal geometry, not survey-grade."
       },
       "route": {
         "status": "estimated",
@@ -371,29 +939,193 @@
         "note": "OSRM estimate from public Cedar Park city reference to listing pin; not live traffic or private home."
       },
       "wells": {
-        "status": "unavailable",
-        "note": "ValueError: GIS API error: Unable to complete operation."
+        "status": "queried",
+        "basis": "parcel edge",
+        "radiusMiles": 1,
+        "reportCount": 26,
+        "depthCount": 26,
+        "medianDepthFt": 355,
+        "minDepthFt": 180,
+        "maxDepthFt": 420,
+        "nearestMiles": 0.19,
+        "reportIds": [
+          "501343",
+          "523159",
+          "167318",
+          "161615",
+          "524322",
+          "128853",
+          "346035",
+          "429377"
+        ],
+        "note": "Submitted records since 2001, selected uses only; not a guarantee of active wells, yield, water quality or drilling permission."
       },
       "flood": {
-        "status": "unavailable",
-        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+        "status": "complete",
+        "coveragePct": 100.0,
+        "sfhaPct": 53.4,
+        "mappedSfhaAcres": 5.39,
+        "mappedOutsideSfhaAcres": 4.71,
+        "floodwayAcres": 0.0,
+        "moderateAcres": 0.0,
+        "zones": [
+          "A",
+          "X \u2014 AREA OF MINIMAL FLOOD HAZARD"
+        ],
+        "sfhaGeometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                -97.91866102983147,
+                31.019785140062233
+              ],
+              [
+                -97.91639420281759,
+                31.020524785891617
+              ],
+              [
+                -97.91604340587081,
+                31.020503888307374
+              ],
+              [
+                -97.91591272273635,
+                31.02048474874751
+              ],
+              [
+                -97.91579895638557,
+                31.02044887168869
+              ],
+              [
+                -97.91553023128472,
+                31.020006757876445
+              ],
+              [
+                -97.91542461186519,
+                31.01963919472723
+              ],
+              [
+                -97.91633882370564,
+                31.0193350539711
+              ],
+              [
+                -97.91652472254816,
+                31.01940837411635
+              ],
+              [
+                -97.91671015919947,
+                31.019507445652085
+              ],
+              [
+                -97.91700439303406,
+                31.019621264104437
+              ],
+              [
+                -97.91712401597732,
+                31.0196422083944
+              ],
+              [
+                -97.91750728139607,
+                31.019591927404253
+              ],
+              [
+                -97.91803644836122,
+                31.019713746641415
+              ],
+              [
+                -97.91817442637405,
+                31.01969452849081
+              ],
+              [
+                -97.91835335132478,
+                31.019701038869716
+              ],
+              [
+                -97.91862609210652,
+                31.019739945322467
+              ],
+              [
+                -97.91866901667882,
+                31.019753505197386
+              ],
+              [
+                -97.91866102983147,
+                31.019785140062233
+              ]
+            ]
+          ]
+        },
+        "floodwayGeometry": null,
+        "note": "Only mapped classifications count. Outside SFHA is not flood-free; unmapped area remains unknown."
       },
       "terrain": {
-        "status": "unavailable",
-        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+        "status": "sampled",
+        "sampleCount": 181,
+        "sampleCoveragePct": 100.0,
+        "gridMeters": 15.1,
+        "minFt": 841,
+        "maxFt": 900,
+        "reliefFt": 60,
+        "slopeSamples": 128,
+        "slopeCoveragePct": 70.7,
+        "gentleSamplePct": 78.9,
+        "gentleOutsideSfhaSamplePct": 27.3,
+        "note": "USGS elevation grid; slope is a central-difference screening estimate, gentle <=10% grade. Samples are not surveyed buildable acres."
       },
       "canopy": {
-        "status": "unavailable",
-        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+        "status": "sampled",
+        "year": 2025,
+        "sampleCount": 181,
+        "coveragePct": 100.0,
+        "meanPct": 26.0,
+        "note": "30 m modeled canopy; not individual trees or a survey."
       },
       "hydro": {
-        "status": "unavailable",
-        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+        "status": "queried",
+        "mappedFlowlineFt": 523,
+        "mappedWaterbodyAcres": 0.0,
+        "nearestMappedWaterFt": 0,
+        "names": [],
+        "flowGeometry": {
+          "type": "MultiLineString",
+          "coordinates": [
+            [
+              [
+                -97.91685632221697,
+                31.020374003599237
+              ],
+              [
+                -97.91662599896326,
+                31.020302174615114
+              ],
+              [
+                -97.9159363317769,
+                31.020247040789013
+              ],
+              [
+                -97.91563609686139,
+                31.02018093135394
+              ]
+            ],
+            [
+              [
+                -97.9155227169397,
+                31.019980607515297
+              ],
+              [
+                -97.91549584556803,
+                31.01961549694313
+              ]
+            ]
+          ]
+        },
+        "waterGeometry": null,
+        "note": "Mapped surface features within 100 m; flowline is not frontage length and does not establish perennial flow, access or water rights."
       }
     },
     "mls-606340": {
       "inputKey": "0e1ac76d4aee91d6c94f",
-      "checkedAt": "2026-12-06T19:27:11+00:00",
+      "checkedAt": "2026-12-06T19:32:54+00:00",
       "listingAcres": 10.5,
       "listingPin": {
         "lat": 31.1235,
@@ -404,8 +1136,59 @@
       },
       "status": "attempted",
       "parcel": {
-        "status": "unavailable",
-        "note": "ValueError: GIS API error: Requested operation is not supported by this service."
+        "status": "matched",
+        "gisAcres": 11.46,
+        "listedAcres": 10.5,
+        "source": "https://feature.geographic.texas.gov/arcgis/rest/services/Parcels/stratmap_land_parcels_48_most_recent/MapServer/0",
+        "records": [
+          {
+            "prop_id": "4208",
+            "geo_id": "11059-100-070-00",
+            "legal_area": 10.5,
+            "lgl_area_unit": null,
+            "tax_year": "2026",
+            "date_acq": "2026-03-01",
+            "land_value": 177450,
+            "imp_value": 112470,
+            "mkt_value": 289920
+          }
+        ],
+        "boundary": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                -98.09862291213295,
+                31.121990274856923
+              ],
+              [
+                -98.10039379608682,
+                31.124648763206434
+              ],
+              [
+                -98.10014912913942,
+                31.12478773029299
+              ],
+              [
+                -98.10001665727943,
+                31.12489554514827
+              ],
+              [
+                -98.0987325578016,
+                31.125095886113055
+              ],
+              [
+                -98.09756310132032,
+                31.12232598364548
+              ],
+              [
+                -98.09862291213295,
+                31.121990274856923
+              ]
+            ]
+          ]
+        },
+        "note": "Matched county appraisal ID(s) and acreage; appraisal geometry, not survey-grade."
       },
       "route": {
         "status": "estimated",
@@ -414,29 +1197,95 @@
         "note": "OSRM estimate from public Cedar Park city reference to listing pin; not live traffic or private home."
       },
       "wells": {
-        "status": "unavailable",
-        "note": "ValueError: GIS API error: Unable to complete operation."
+        "status": "queried",
+        "basis": "parcel edge",
+        "radiusMiles": 1,
+        "reportCount": 0,
+        "depthCount": 0,
+        "medianDepthFt": null,
+        "minDepthFt": null,
+        "maxDepthFt": null,
+        "nearestMiles": null,
+        "reportIds": [],
+        "note": "Submitted records since 2001, selected uses only; not a guarantee of active wells, yield, water quality or drilling permission."
       },
       "flood": {
-        "status": "unavailable",
-        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+        "status": "unmapped",
+        "coveragePct": 0.0,
+        "sfhaPct": null,
+        "mappedSfhaAcres": 0.0,
+        "mappedOutsideSfhaAcres": 0.0,
+        "floodwayAcres": null,
+        "moderateAcres": null,
+        "zones": [],
+        "sfhaGeometry": null,
+        "floodwayGeometry": null,
+        "note": "Only mapped classifications count. Outside SFHA is not flood-free; unmapped area remains unknown."
       },
       "terrain": {
-        "status": "unavailable",
-        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+        "status": "sampled",
+        "sampleCount": 180,
+        "sampleCoveragePct": 100.0,
+        "gridMeters": 16.1,
+        "minFt": 981,
+        "maxFt": 1043,
+        "reliefFt": 62,
+        "slopeSamples": 130,
+        "slopeCoveragePct": 72.2,
+        "gentleSamplePct": 70.8,
+        "gentleOutsideSfhaSamplePct": null,
+        "note": "USGS elevation grid; slope is a central-difference screening estimate, gentle <=10% grade. Samples are not surveyed buildable acres."
       },
       "canopy": {
-        "status": "unavailable",
-        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+        "status": "sampled",
+        "year": 2025,
+        "sampleCount": 180,
+        "coveragePct": 100.0,
+        "meanPct": 12.2,
+        "note": "30 m modeled canopy; not individual trees or a survey."
       },
       "hydro": {
-        "status": "unavailable",
-        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+        "status": "queried",
+        "mappedFlowlineFt": 415,
+        "mappedWaterbodyAcres": 0.0,
+        "nearestMappedWaterFt": 0,
+        "names": [],
+        "flowGeometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -98.09913034337055,
+              31.12275205921221
+            ],
+            [
+              -98.09911338239661,
+              31.122779453397523
+            ],
+            [
+              -98.09896638208352,
+              31.12284545316939
+            ],
+            [
+              -98.09837818230346,
+              31.122955653399245
+            ],
+            [
+              -98.09818638210886,
+              31.123021653048557
+            ],
+            [
+              -98.09792109637539,
+              31.12317392713448
+            ]
+          ]
+        },
+        "waterGeometry": null,
+        "note": "Mapped surface features within 100 m; flowline is not frontage length and does not establish perennial flow, access or water rights."
       }
     },
     "mls-4490815": {
       "inputKey": "5e7ac1d871648f1f6ee6",
-      "checkedAt": "2026-12-06T19:27:12+00:00",
+      "checkedAt": "2026-12-06T19:33:21+00:00",
       "listingAcres": 14.072,
       "listingPin": {
         "lat": 30.7444,
@@ -447,8 +1296,193 @@
       },
       "status": "attempted",
       "parcel": {
-        "status": "unavailable",
-        "note": "ValueError: GIS API error: Requested operation is not supported by this service."
+        "status": "matched",
+        "gisAcres": 13.94,
+        "listedAcres": 14.072,
+        "source": "https://feature.geographic.texas.gov/arcgis/rest/services/Parcels/stratmap_land_parcels_48_most_recent/MapServer/0",
+        "records": [
+          {
+            "prop_id": "72086",
+            "geo_id": "A103-260-001-02",
+            "legal_area": 14.072,
+            "lgl_area_unit": null,
+            "tax_year": "2026",
+            "date_acq": "2026-06-01",
+            "land_value": 236410,
+            "imp_value": 69860,
+            "mkt_value": 306270
+          }
+        ],
+        "boundary": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [
+                  -97.20826755033866,
+                  30.74455171216957
+                ],
+                [
+                  -97.20773901306653,
+                  30.74439959507129
+                ],
+                [
+                  -97.20795955396035,
+                  30.743826481880888
+                ],
+                [
+                  -97.21040021909513,
+                  30.744533412764156
+                ],
+                [
+                  -97.2101724243054,
+                  30.745081054668415
+                ],
+                [
+                  -97.2100179832468,
+                  30.7453473021357
+                ],
+                [
+                  -97.20983468201307,
+                  30.74559952374996
+                ],
+                [
+                  -97.2095093849807,
+                  30.745946510077466
+                ],
+                [
+                  -97.20926187217047,
+                  30.74615382314584
+                ],
+                [
+                  -97.20903693132837,
+                  30.746310484833653
+                ],
+                [
+                  -97.20894652757312,
+                  30.74621597304975
+                ],
+                [
+                  -97.20885502158502,
+                  30.746004542772944
+                ],
+                [
+                  -97.2087780197955,
+                  30.74593096638542
+                ],
+                [
+                  -97.20867569988802,
+                  30.745883977062476
+                ],
+                [
+                  -97.20824202740482,
+                  30.745852600908353
+                ],
+                [
+                  -97.20814037314895,
+                  30.74583003693851
+                ],
+                [
+                  -97.20808324029689,
+                  30.745809593016954
+                ],
+                [
+                  -97.20799315634189,
+                  30.74572213112255
+                ],
+                [
+                  -97.20796757501753,
+                  30.745596867114894
+                ],
+                [
+                  -97.2082578251774,
+                  30.74483185585301
+                ],
+                [
+                  -97.20841337475707,
+                  30.744541386617414
+                ],
+                [
+                  -97.20829780380082,
+                  30.744495215002313
+                ],
+                [
+                  -97.20826755033866,
+                  30.74455171216957
+                ]
+              ]
+            ],
+            [
+              [
+                [
+                  -97.20773000386255,
+                  30.746219201755476
+                ],
+                [
+                  -97.20789351610887,
+                  30.745791197343934
+                ],
+                [
+                  -97.20793312372807,
+                  30.74584172965542
+                ],
+                [
+                  -97.20801482101159,
+                  30.74590415924312
+                ],
+                [
+                  -97.20809995614769,
+                  30.7459346228167
+                ],
+                [
+                  -97.20821876014065,
+                  30.745960992969923
+                ],
+                [
+                  -97.20863895609796,
+                  30.745991665751067
+                ],
+                [
+                  -97.2086985269777,
+                  30.74601902411264
+                ],
+                [
+                  -97.20874333943566,
+                  30.746061842758476
+                ],
+                [
+                  -97.20883298860605,
+                  30.74626659778411
+                ],
+                [
+                  -97.20893180777888,
+                  30.74637566492089
+                ],
+                [
+                  -97.2087036761209,
+                  30.746502339215755
+                ],
+                [
+                  -97.20839814022816,
+                  30.746640326889878
+                ],
+                [
+                  -97.20659989269241,
+                  30.747359677760652
+                ],
+                [
+                  -97.20710545555114,
+                  30.746045960927265
+                ],
+                [
+                  -97.20773000386255,
+                  30.746219201755476
+                ]
+              ]
+            ]
+          ]
+        },
+        "note": "Matched county appraisal ID(s) and acreage; appraisal geometry, not survey-grade."
       },
       "route": {
         "status": "estimated",
@@ -457,29 +1491,222 @@
         "note": "OSRM estimate from public Cedar Park city reference to listing pin; not live traffic or private home."
       },
       "wells": {
-        "status": "unavailable",
-        "note": "ValueError: GIS API error: Unable to complete operation."
+        "status": "queried",
+        "basis": "parcel edge",
+        "radiusMiles": 1,
+        "reportCount": 2,
+        "depthCount": 2,
+        "medianDepthFt": 27,
+        "minDepthFt": 25,
+        "maxDepthFt": 29,
+        "nearestMiles": 0.42,
+        "reportIds": [
+          "408430",
+          "81581"
+        ],
+        "note": "Submitted records since 2001, selected uses only; not a guarantee of active wells, yield, water quality or drilling permission."
       },
       "flood": {
-        "status": "unavailable",
-        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+        "status": "unmapped",
+        "coveragePct": 0.0,
+        "sfhaPct": null,
+        "mappedSfhaAcres": 0.0,
+        "mappedOutsideSfhaAcres": 0.0,
+        "floodwayAcres": null,
+        "moderateAcres": null,
+        "zones": [],
+        "sfhaGeometry": null,
+        "floodwayGeometry": null,
+        "note": "Only mapped classifications count. Outside SFHA is not flood-free; unmapped area remains unknown."
       },
       "terrain": {
-        "status": "unavailable",
-        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+        "status": "sampled",
+        "sampleCount": 183,
+        "sampleCoveragePct": 100.0,
+        "gridMeters": 17.7,
+        "minFt": 461,
+        "maxFt": 482,
+        "reliefFt": 21,
+        "slopeSamples": 116,
+        "slopeCoveragePct": 63.4,
+        "gentleSamplePct": 100.0,
+        "gentleOutsideSfhaSamplePct": null,
+        "note": "USGS elevation grid; slope is a central-difference screening estimate, gentle <=10% grade. Samples are not surveyed buildable acres."
       },
       "canopy": {
-        "status": "unavailable",
-        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+        "status": "sampled",
+        "year": 2025,
+        "sampleCount": 183,
+        "coveragePct": 100.0,
+        "meanPct": 1.0,
+        "note": "30 m modeled canopy; not individual trees or a survey."
       },
       "hydro": {
-        "status": "unavailable",
-        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+        "status": "queried",
+        "mappedFlowlineFt": 1388,
+        "mappedWaterbodyAcres": 0.31,
+        "nearestMappedWaterFt": 0,
+        "names": [],
+        "flowGeometry": {
+          "type": "MultiLineString",
+          "coordinates": [
+            [
+              [
+                -97.20856279148535,
+                30.746569736439433
+              ],
+              [
+                -97.20850740860436,
+                30.746307348004652
+              ],
+              [
+                -97.20843754213314,
+                30.746125814757367
+              ],
+              [
+                -97.20840969085754,
+                30.745977447432377
+              ]
+            ],
+            [
+              [
+                -97.208480173054,
+                30.74587086517792
+              ],
+              [
+                -97.20859014164543,
+                30.74579581498475
+              ],
+              [
+                -97.20872394211374,
+                30.74573534788325
+              ],
+              [
+                -97.20897840878256,
+                30.74527341487967
+              ],
+              [
+                -97.20915034183636,
+                30.745004014895535
+              ],
+              [
+                -97.20925214251761,
+                30.74475654761137
+              ],
+              [
+                -97.20930300872227,
+                30.744597014416676
+              ],
+              [
+                -97.20930300872227,
+                30.74450354786757
+              ],
+              [
+                -97.20940430414436,
+                30.74424495623245
+              ]
+            ],
+            [
+              [
+                -97.2074571395307,
+                30.7470167588163
+              ],
+              [
+                -97.20754620855543,
+                30.746769215058396
+              ],
+              [
+                -97.20765440883478,
+                30.746604348049253
+              ],
+              [
+                -97.20798554222154,
+                30.74623581545969
+              ],
+              [
+                -97.20820180893124,
+                30.74607634802312
+              ],
+              [
+                -97.20837160126003,
+                30.745975505894634
+              ]
+            ]
+          ]
+        },
+        "waterGeometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                -97.2082781423742,
+                30.745328548140744
+              ],
+              [
+                -97.20820174155759,
+                30.74524601461532
+              ],
+              [
+                -97.20818274218932,
+                30.74515801485778
+              ],
+              [
+                -97.20819540933314,
+                30.745125014831448
+              ],
+              [
+                -97.20828454197228,
+                30.745048014468683
+              ],
+              [
+                -97.20836094189056,
+                30.745015015176758
+              ],
+              [
+                -97.20845640855075,
+                30.745026147478598
+              ],
+              [
+                -97.20858374204732,
+                30.74509754812801
+              ],
+              [
+                -97.20862820865389,
+                30.745163548188202
+              ],
+              [
+                -97.20863474210095,
+                30.74523494796371
+              ],
+              [
+                -97.20860280878925,
+                30.745301015098654
+              ],
+              [
+                -97.20850740860436,
+                30.74534494813933
+              ],
+              [
+                -97.20844374230523,
+                30.745356014778412
+              ],
+              [
+                -97.20833554202589,
+                30.745350415062298
+              ],
+              [
+                -97.2082781423742,
+                30.745328548140744
+              ]
+            ]
+          ]
+        },
+        "note": "Mapped surface features within 100 m; flowline is not frontage length and does not establish perennial flow, access or water rights."
       }
     },
     "mls-179563": {
       "inputKey": "30d4c42055f8c6bf32f8",
-      "checkedAt": "2026-12-06T19:27:13+00:00",
+      "checkedAt": "2026-12-06T19:33:47+00:00",
       "listingAcres": 13.54,
       "listingPin": {
         "lat": 30.97,
@@ -491,7 +1718,7 @@
       "status": "attempted",
       "parcel": {
         "status": "unresolved",
-        "note": "No usable county/parcel ID; no parcel-wide metrics."
+        "note": "Missing or ambiguous appraisal parcel ID match; no parcel-wide metrics."
       },
       "route": {
         "status": "estimated",
@@ -500,8 +1727,26 @@
         "note": "OSRM estimate from public Cedar Park city reference to listing pin; not live traffic or private home."
       },
       "wells": {
-        "status": "unavailable",
-        "note": "ValueError: GIS API error: Unable to complete operation."
+        "status": "queried",
+        "basis": "approximate listing pin",
+        "radiusMiles": 1,
+        "reportCount": 11,
+        "depthCount": 11,
+        "medianDepthFt": 280,
+        "minDepthFt": 121,
+        "maxDepthFt": 580,
+        "nearestMiles": 0.15,
+        "reportIds": [
+          "578760",
+          "233963",
+          "319737",
+          "728138",
+          "180651",
+          "702404",
+          "641601",
+          "104075"
+        ],
+        "note": "Submitted records since 2001, selected uses only; not a guarantee of active wells, yield, water quality or drilling permission."
       },
       "flood": {
         "status": "unavailable",
@@ -522,7 +1767,7 @@
     },
     "mls-582687": {
       "inputKey": "14c9f1c8e5d7a6945049",
-      "checkedAt": "2026-12-06T19:27:13+00:00",
+      "checkedAt": "2026-12-06T19:33:49+00:00",
       "listingAcres": 10.01,
       "listingPin": {
         "lat": 31.0499,
@@ -533,8 +1778,24 @@
       },
       "status": "attempted",
       "parcel": {
-        "status": "unresolved",
-        "note": "No usable county/parcel ID; no parcel-wide metrics."
+        "status": "acreageMismatch",
+        "gisAcres": 175.89,
+        "listedAcres": 10.01,
+        "source": "https://feature.geographic.texas.gov/arcgis/rest/services/Parcels/stratmap_land_parcels_48_most_recent/MapServer/0",
+        "records": [
+          {
+            "prop_id": "14436",
+            "geo_id": "21019-010-000-00",
+            "legal_area": 195.132,
+            "lgl_area_unit": null,
+            "tax_year": "2026",
+            "date_acq": "2026-03-01",
+            "land_value": 1483930,
+            "imp_value": 25190,
+            "mkt_value": 1509120
+          }
+        ],
+        "note": "Appraisal geometry differs materially from advertised acreage (possible parent tract or subdivision); no parcel-wide metrics."
       },
       "route": {
         "status": "estimated",
@@ -543,8 +1804,19 @@
         "note": "OSRM estimate from public Cedar Park city reference to listing pin; not live traffic or private home."
       },
       "wells": {
-        "status": "unavailable",
-        "note": "ValueError: GIS API error: Unable to complete operation."
+        "status": "queried",
+        "basis": "approximate listing pin",
+        "radiusMiles": 1,
+        "reportCount": 1,
+        "depthCount": 1,
+        "medianDepthFt": 210,
+        "minDepthFt": 210,
+        "maxDepthFt": 210,
+        "nearestMiles": 0.76,
+        "reportIds": [
+          "587247"
+        ],
+        "note": "Submitted records since 2001, selected uses only; not a guarantee of active wells, yield, water quality or drilling permission."
       },
       "flood": {
         "status": "unavailable",
