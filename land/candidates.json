@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "runId": "2026-12-06-v2",
   "asOf": "2026-12-06",
-  "scoreMethod": "V3.1 recreational acquisition fit (0–5 per category, weighted to 100). Natural beauty and usable terrain are separate dimensions. Readiness measures immediate recreational use (including functional infrastructure and accommodation capacity); economics measures price and remaining development burden, not a guaranteed appraisal. Unknown evidence receives neutral treatment, and confirmed scenic mismatch or pending/backup status is flagged separately. Location uses OSRM Cedar Park city-reference routes: <=45 min 5, <=60 4, <=75 3.5, <=90 2.5, >90 1, unknown 2.5. Older V2 scores retained. Other ratings are documented qualitative screening judgments, not mechanically derived from canopy or appraisal values. No flood safety inferred from unmapped areas; no parcel metrics from parent tracts. Personal ratings/notes remain separate.",
+  "scoreMethod": "V3.2 recreational acquisition fit (0–5 per category, weighted to 100). Natural beauty and usable terrain are separate dimensions. Readiness measures immediate recreational use (including functional infrastructure and accommodation capacity); economics measures price and remaining development burden, not a guaranteed appraisal. Unknown evidence receives neutral treatment, and confirmed scenic mismatch or pending/backup status is flagged separately. Location uses OSRM Cedar Park city-reference routes: <=45 min 5, <=60 4, <=75 3.5, <=90 2.5, >90 1, unknown 2.5. Older V2 scores retained. Other ratings are documented qualitative screening judgments, not mechanically derived from canopy or appraisal values. No flood safety inferred from unmapped areas; no parcel metrics from parent tracts. Personal ratings/notes remain separate. Negotiability is 10% of the overall score, with remaining weights scaled to 90%; current asking-price economics remain independent. N1: 35% observed listing span, 30% documented asking-price reduction, 15% relisting/contract history, 10% documented seller flexibility, 10% comparable market evidence. Unknowns score 2.5/5; evidence coverage is weight of established inputs, not a probability. Historical listing span includes possible gaps. Pending/stale status overrides action priority. No implied discount.",
   "criteria": [
     "10+ acres; exceptional features over acreage alone",
     "Target price $250,000 or less; flag premium exceptions",
@@ -11,169 +11,14 @@
     "Preserve future residential buildability; shooting optional; annual carrying costs target under $10,000",
     "Prefer attractive mixed woodland, mature trees, privacy, views and recreational character; mostly open cropland is normally low-fit, regardless of utility availability.",
     "Consider all acquisition tracks; recognize functioning utilities, condition, immediate usability and accommodation capacity; compare total cost to equivalent end state. Do not require a home or bedroom minimum.",
-    "Flag pending/backup properties and scenic mismatches outside the active shortlist; retain them for review and potential changes."
+    "Flag pending/backup properties and scenic mismatches outside the active shortlist; retain them for review and potential changes.",
+    "Track observed listing age across listing IDs, price changes, relisting, contract history and documented seller flexibility; compare with similar closed sales and market times where available. Do not interpret historical reductions as additional guaranteed concessions."
   ],
   "candidates": [
     {
-      "id": "mls-627250",
-      "title": "3051 County Road 3270",
-      "city": "Kempner",
-      "county": "Lampasas",
-      "zip": "76539",
-      "price": 360000,
-      "acres": 10.2,
-      "status": "Active reported",
-      "waterType": "public",
-      "water": "Kempner WSC water serving home per MLS narrative",
-      "land": "Partly wooded; rising hilltop terrain; 960 sq ft 2025 2BR/1BA house",
-      "access": "County road frontage; perimeter fence reported",
-      "restrictions": "Advertised no HOA/deed restrictions; verify title",
-      "flood": "Redfin building Flood Factor 1/10; not a parcel-wide FEMA overlay",
-      "tax": "$2,943 (2026 listing); ag valuation claimed; improvements reassessment risk",
-      "utilities": "Electric; listing narrative says on-site sewer, structured data conflict",
-      "strengths": [
-        "Existing 2025 cabin-sized home and storage building",
-        "Water and electricity reportedly connected",
-        "Advertised unrestricted with agricultural valuation"
-      ],
-      "risks": [
-        "Verify permitted wastewater system; narrative and structured MLS conflict",
-        "Inspect foundation, roof, HVAC, permits, completion and legal living area",
-        "Determine usable slope, independent well feasibility and full post-sale taxes",
-        "Lampasas County well drilling requires prior Saratoga UWCD approval; district describes exempt wells as on parcels greater than 10 acres. Confirm actual surveyed size, intended use and spacing.",
-        "Kempner WSC published $80 monthly base charge for standard 5/8 x 3/4-inch meter; listed standard new-service fees total $5,650 before site-specific line extensions/other costs. Confirm provider and quote."
-      ],
-      "next": "Request permits, septic inspection, utility bills, survey, appraisal record and contractor inspection.",
-      "url": "https://www.redfin.com/TX/Kempner/3051-County-Road-3270-76539/home/205378254",
-      "source": "Redfin / CTXMLS 627250",
-      "extraUrl": "https://www.landsearch.com/properties/3051-county-road-3270-kempner-tx-76539/5613348",
-      "parcelIds": [
-        "187576"
-      ],
-      "track": "improved",
-      "scoreBreakdown": {
-        "water": 4,
-        "beauty": 3.5,
-        "usable": 2.5,
-        "readiness": 4,
-        "economics": 4,
-        "investment": 2.5,
-        "location": 2.5,
-        "ownership": 3.5,
-        "carrying": 3.5
-      },
-      "score": 70,
-      "evidenceConfidence": "Preliminary: MLS/broker claims corroborated where possible; no complete official parcel, title, utility, route or well verification",
-      "asOf": "2026-12-06",
-      "diligenceSources": [
-        "https://www.redfin.com/TX/Kempner/3051-County-Road-3270-76539/home/205378254",
-        "https://www.landsearch.com/properties/3051-county-road-3270-kempner-tx-76539/5613348",
-        "https://www.saratogauwcd.org/new-well-information.html",
-        "https://kempnerwsc.com/current-rates"
-      ],
-      "rank": 1,
-      "geo": {
-        "lat": 31.1846,
-        "lng": -98.0023,
-        "source": "LandSearch · MLS 627250",
-        "url": "https://www.landsearch.com/properties/3051-county-road-3270-kempner-tx-76539/5613348",
-        "note": "Agent warns against address-based Google Maps navigation. Confirm gate using broker directions."
-      },
-      "listing": {
-        "description": "A newly built, single-story 960-square-foot house sits on 10.2 fenced acres, with wooded and open areas and a hilltop location. Two bedrooms, one full bath, a covered porch, high ceilings and an open living/kitchen layout are advertised. The kitchen features granite, a walk-in pantry and electric appliances. The agent describes vinyl plank floors, individual-room cooling and a detached storage building. Agricultural valuation, no deed restrictions or HOA, and Kempner WSC water service are claimed. The rural setting offers access to Copperas Cove and Fort Hood. Completion and wastewater information is inconsistent across listing fields; verify.",
-        "sections": [
-          [
-            "Listing and location",
-            {
-              "MLS": "CTXMLS 627250",
-              "Type": "Single-family residence",
-              "Listed": "Oct 9, 2026",
-              "County": "Lampasas",
-              "School district": "Lampasas ISD",
-              "Elevation at pin": "1,220 ft",
-              "Agent": "Andy Padron · Anchor Realty · 210-391-6888"
-            }
-          ],
-          [
-            "Land and improvements",
-            {
-              "Acreage": "10.2 acres",
-              "Land": "Wooded and open, mature trees, outside city limits",
-              "View": "Hills",
-              "Fencing": "Perimeter",
-              "Home": "960 sq ft, 2025, one story",
-              "Bedrooms / baths": "2 / 1 full",
-              "Condition": "Under construction in MLS structured data; verify completion",
-              "Exterior": "Hardiplank-type siding, composition shingles",
-              "Outdoor areas": "Deck, porch, storage building"
-            }
-          ],
-          [
-            "Interior and utilities",
-            {
-              "Heating / cooling": "Electric; window units in MLS; minisplits described",
-              "Flooring": "Carpet, vinyl",
-              "Features": "Granite counters, pantry, high/cathedral ceilings, eat-in kitchen, recessed lighting, ceiling fans, separate shower",
-              "Appliances": "Electric range, microwave, disposal, washer, dryer, electric water heater",
-              "Water": "Kempner WSC reported",
-              "Wastewater": "Public sewer field conflicts with on-site system in description"
-            }
-          ],
-          [
-            "Financial and legal",
-            {
-              "Annual tax": "$2,943 (2026)",
-              "Parcel": "187576",
-              "Legal description": "ABST 1531 A B STORM, TRACT 2, ACRES 10.2",
-              "Ag valuation": "Reported",
-              "HOA / restrictions": "None advertised; confirm title"
-            }
-          ],
-          [
-            "Directions",
-            {
-              "Broker directions": "IH-14 west, SH-9/FM 116, N First St, Lutheran Church Rd, Summers Rd, FM 1113, CR 3295, CR 3270; property on left. Agent recommends Apple Maps for address navigation."
-            }
-          ]
-        ],
-        "history": [
-          [
-            "Oct 9, 2026",
-            "Listed",
-            "$360,000"
-          ]
-        ],
-        "sourceLinks": [
-          [
-            "Original listing",
-            "https://www.redfin.com/TX/Kempner/3051-County-Road-3270-76539/home/205378254"
-          ],
-          [
-            "LandSearch · MLS facts and photos",
-            "https://www.landsearch.com/properties/3051-county-road-3270-kempner-tx-76539/5613348"
-          ]
-        ],
-        "reviewedOn": "2026-12-06"
-      },
-      "previousScore": 68,
-      "previousScoreBreakdown": {
-        "water": 4,
-        "land": 3.5,
-        "investment": 2.5,
-        "economics": 4,
-        "location": 2.5,
-        "ownership": 3.5,
-        "carrying": 3.5
-      },
-      "screeningStatus": "Eligible",
-      "scoreRationale": "Newer 960 sq ft home, connected utilities reported; immediate use is attractive, but 2 bedrooms/1 bathroom limit capacity. Verify completion, wastewater and inspection. GIS shows 22.1% modeled canopy; FEMA coverage unavailable.",
-      "scoreRevision": "V3.1",
-      "gisEvidenceAsOf": "2026-12-06T19:33:50+00:00"
-    },
-    {
       "id": "mls-8022483",
-      "rank": 2,
-      "score": 65,
+      "rank": 1,
+      "score": 68,
       "title": "221 Fawn Ridge Road",
       "city": "Cedar Creek",
       "county": "Bastrop",
@@ -220,7 +65,8 @@
         "investment": 2.5,
         "location": 5,
         "ownership": 2.5,
-        "carrying": 2
+        "carrying": 2,
+        "negotiability": 4.6
       },
       "evidenceConfidence": "Preliminary: MLS/broker claims corroborated where possible; no complete official parcel, title, utility, route or well verification",
       "asOf": "2026-12-06",
@@ -347,20 +193,336 @@
         ],
         "reviewedOn": "2026-12-06"
       },
-      "previousScore": 60,
+      "previousScore": 65,
       "previousScoreBreakdown": {
         "water": 3,
-        "land": 3.5,
+        "beauty": 4.5,
+        "usable": 3.5,
+        "readiness": 1.5,
+        "economics": 3.5,
         "investment": 2.5,
-        "economics": 4,
-        "location": 2.5,
+        "location": 5,
         "ownership": 2.5,
         "carrying": 2
       },
       "screeningStatus": "Eligible",
       "scoreRationale": "Matched 9.99-acre appraisal geometry, modeled canopy 41.6%, mapped SFHA 3.7%, and 45-minute city-reference drive. Verify surveyed 10+ acres, legal access, utility connection and reason for price reduction; slope remains unknown.",
-      "scoreRevision": "V3.1",
-      "gisEvidenceAsOf": "2026-12-06T19:33:50+00:00"
+      "scoreRevision": "V3.2",
+      "gisEvidenceAsOf": "2026-12-06T19:33:50+00:00",
+      "negotiationEvidence": {
+        "sellerSignal": {
+          "rating": 5,
+          "detail": "Listing snapshot describes a motivated seller willing to consider offers."
+        }
+      },
+      "previousScoreRevision": "V3.1",
+      "negotiation": {
+        "method": "N1",
+        "asOf": "2026-12-06",
+        "rating": 4.6,
+        "band": "High",
+        "evidenceCoveragePct": 90,
+        "firstObservedListing": "2025-04-03",
+        "latestObservedListingEntry": "2026-08-03",
+        "observedMarketingSpanDays": 612,
+        "daysSinceLatestObservedEntry": 125,
+        "firstObservedAsk": 425000,
+        "currentAsk": 200000,
+        "historicalReductionPct": 52.9,
+        "explicitPriceCutCount": 2,
+        "latestPriceCutDate": "2026-10-20",
+        "daysSinceLatestCut": 47,
+        "relisted": true,
+        "priorContractThenRelisted": false,
+        "signals": [
+          {
+            "key": "marketAge",
+            "label": "Observed marketing span",
+            "weight": 35,
+            "rating": 5,
+            "detail": "612 days since first observed listing (2025-04-03); not continuous active DOM."
+          },
+          {
+            "key": "priceReductions",
+            "label": "Price reductions",
+            "weight": 30,
+            "rating": 5,
+            "detail": "52.9% below first observed ask of $425,000; 2 explicitly recorded price cut(s)."
+          },
+          {
+            "key": "relisting",
+            "label": "Relisting / contract history",
+            "weight": 15,
+            "rating": 4,
+            "detail": "Prior listing and later listing/relisting recorded; continuity and reason need confirmation."
+          },
+          {
+            "key": "sellerFlexibility",
+            "label": "Seller flexibility",
+            "weight": 10,
+            "rating": 5,
+            "detail": "Listing snapshot describes a motivated seller willing to consider offers."
+          },
+          {
+            "key": "localMarket",
+            "label": "Comparable market evidence",
+            "weight": 10,
+            "rating": null,
+            "detail": "No matched closed-sale/list-to-sale or segment-specific DOM evidence established."
+          }
+        ],
+        "flags": [
+          "Large historical price decline: confirm identical tract, reasons, title/access and other defects; not a discount to appraised value.",
+          "Relisting may reset portal DOM; observed span includes possible off-market gaps."
+        ],
+        "sourceLinks": [
+          [
+            "Zillow · description, photos, virtual tour and history",
+            "https://www.zillow.com/homedetails/221-Fawn-Ridge-Rd-Cedar-Creek-TX-78612/126866223_zpid/"
+          ],
+          [
+            "EXIT Realty · MLS and map",
+            "https://exitrealty.com/listing/kAsYOeA7Gj2i0eB5x-h9X/221-fawn-ridge-rd-cedar-creek-tx-78612"
+          ],
+          [
+            "Broker feed · legal and 2026 assessment",
+            "https://devorarealty.com/listing/actris/8022483/Cedar-Creek/221-Fawn-Ridge-Road/"
+          ],
+          [
+            "Trulia · additional fields",
+            "https://www.trulia.com/home/221-fawn-ridge-rd-cedar-creek-tx-78612-126866223"
+          ]
+        ],
+        "note": "Heuristic leverage score, not probability of accepting an offer or an estimate of fair value. Listing snapshots may omit events; elapsed span is not MLS cumulative active days. Unknown signals are neutral. No assumed discount is included in economics."
+      }
+    },
+    {
+      "id": "mls-627250",
+      "title": "3051 County Road 3270",
+      "city": "Kempner",
+      "county": "Lampasas",
+      "zip": "76539",
+      "price": 360000,
+      "acres": 10.2,
+      "status": "Active reported",
+      "waterType": "public",
+      "water": "Kempner WSC water serving home per MLS narrative",
+      "land": "Partly wooded; rising hilltop terrain; 960 sq ft 2025 2BR/1BA house",
+      "access": "County road frontage; perimeter fence reported",
+      "restrictions": "Advertised no HOA/deed restrictions; verify title",
+      "flood": "Redfin building Flood Factor 1/10; not a parcel-wide FEMA overlay",
+      "tax": "$2,943 (2026 listing); ag valuation claimed; improvements reassessment risk",
+      "utilities": "Electric; listing narrative says on-site sewer, structured data conflict",
+      "strengths": [
+        "Existing 2025 cabin-sized home and storage building",
+        "Water and electricity reportedly connected",
+        "Advertised unrestricted with agricultural valuation"
+      ],
+      "risks": [
+        "Verify permitted wastewater system; narrative and structured MLS conflict",
+        "Inspect foundation, roof, HVAC, permits, completion and legal living area",
+        "Determine usable slope, independent well feasibility and full post-sale taxes",
+        "Lampasas County well drilling requires prior Saratoga UWCD approval; district describes exempt wells as on parcels greater than 10 acres. Confirm actual surveyed size, intended use and spacing.",
+        "Kempner WSC published $80 monthly base charge for standard 5/8 x 3/4-inch meter; listed standard new-service fees total $5,650 before site-specific line extensions/other costs. Confirm provider and quote."
+      ],
+      "next": "Request permits, septic inspection, utility bills, survey, appraisal record and contractor inspection.",
+      "url": "https://www.redfin.com/TX/Kempner/3051-County-Road-3270-76539/home/205378254",
+      "source": "Redfin / CTXMLS 627250",
+      "extraUrl": "https://www.landsearch.com/properties/3051-county-road-3270-kempner-tx-76539/5613348",
+      "parcelIds": [
+        "187576"
+      ],
+      "track": "improved",
+      "scoreBreakdown": {
+        "water": 4,
+        "beauty": 3.5,
+        "usable": 2.5,
+        "readiness": 4,
+        "economics": 4,
+        "investment": 2.5,
+        "location": 2.5,
+        "ownership": 3.5,
+        "carrying": 3.5,
+        "negotiability": 2.3
+      },
+      "score": 68,
+      "evidenceConfidence": "Preliminary: MLS/broker claims corroborated where possible; no complete official parcel, title, utility, route or well verification",
+      "asOf": "2026-12-06",
+      "diligenceSources": [
+        "https://www.redfin.com/TX/Kempner/3051-County-Road-3270-76539/home/205378254",
+        "https://www.landsearch.com/properties/3051-county-road-3270-kempner-tx-76539/5613348",
+        "https://www.saratogauwcd.org/new-well-information.html",
+        "https://kempnerwsc.com/current-rates"
+      ],
+      "rank": 2,
+      "geo": {
+        "lat": 31.1846,
+        "lng": -98.0023,
+        "source": "LandSearch · MLS 627250",
+        "url": "https://www.landsearch.com/properties/3051-county-road-3270-kempner-tx-76539/5613348",
+        "note": "Agent warns against address-based Google Maps navigation. Confirm gate using broker directions."
+      },
+      "listing": {
+        "description": "A newly built, single-story 960-square-foot house sits on 10.2 fenced acres, with wooded and open areas and a hilltop location. Two bedrooms, one full bath, a covered porch, high ceilings and an open living/kitchen layout are advertised. The kitchen features granite, a walk-in pantry and electric appliances. The agent describes vinyl plank floors, individual-room cooling and a detached storage building. Agricultural valuation, no deed restrictions or HOA, and Kempner WSC water service are claimed. The rural setting offers access to Copperas Cove and Fort Hood. Completion and wastewater information is inconsistent across listing fields; verify.",
+        "sections": [
+          [
+            "Listing and location",
+            {
+              "MLS": "CTXMLS 627250",
+              "Type": "Single-family residence",
+              "Listed": "Oct 9, 2026",
+              "County": "Lampasas",
+              "School district": "Lampasas ISD",
+              "Elevation at pin": "1,220 ft",
+              "Agent": "Andy Padron · Anchor Realty · 210-391-6888"
+            }
+          ],
+          [
+            "Land and improvements",
+            {
+              "Acreage": "10.2 acres",
+              "Land": "Wooded and open, mature trees, outside city limits",
+              "View": "Hills",
+              "Fencing": "Perimeter",
+              "Home": "960 sq ft, 2025, one story",
+              "Bedrooms / baths": "2 / 1 full",
+              "Condition": "Under construction in MLS structured data; verify completion",
+              "Exterior": "Hardiplank-type siding, composition shingles",
+              "Outdoor areas": "Deck, porch, storage building"
+            }
+          ],
+          [
+            "Interior and utilities",
+            {
+              "Heating / cooling": "Electric; window units in MLS; minisplits described",
+              "Flooring": "Carpet, vinyl",
+              "Features": "Granite counters, pantry, high/cathedral ceilings, eat-in kitchen, recessed lighting, ceiling fans, separate shower",
+              "Appliances": "Electric range, microwave, disposal, washer, dryer, electric water heater",
+              "Water": "Kempner WSC reported",
+              "Wastewater": "Public sewer field conflicts with on-site system in description"
+            }
+          ],
+          [
+            "Financial and legal",
+            {
+              "Annual tax": "$2,943 (2026)",
+              "Parcel": "187576",
+              "Legal description": "ABST 1531 A B STORM, TRACT 2, ACRES 10.2",
+              "Ag valuation": "Reported",
+              "HOA / restrictions": "None advertised; confirm title"
+            }
+          ],
+          [
+            "Directions",
+            {
+              "Broker directions": "IH-14 west, SH-9/FM 116, N First St, Lutheran Church Rd, Summers Rd, FM 1113, CR 3295, CR 3270; property on left. Agent recommends Apple Maps for address navigation."
+            }
+          ]
+        ],
+        "history": [
+          [
+            "Oct 9, 2026",
+            "Listed",
+            "$360,000"
+          ]
+        ],
+        "sourceLinks": [
+          [
+            "Original listing",
+            "https://www.redfin.com/TX/Kempner/3051-County-Road-3270-76539/home/205378254"
+          ],
+          [
+            "LandSearch · MLS facts and photos",
+            "https://www.landsearch.com/properties/3051-county-road-3270-kempner-tx-76539/5613348"
+          ]
+        ],
+        "reviewedOn": "2026-12-06"
+      },
+      "previousScore": 70,
+      "previousScoreBreakdown": {
+        "water": 4,
+        "beauty": 3.5,
+        "usable": 2.5,
+        "readiness": 4,
+        "economics": 4,
+        "investment": 2.5,
+        "location": 2.5,
+        "ownership": 3.5,
+        "carrying": 3.5
+      },
+      "screeningStatus": "Eligible",
+      "scoreRationale": "Newer 960 sq ft home, connected utilities reported; immediate use is attractive, but 2 bedrooms/1 bathroom limit capacity. Verify completion, wastewater and inspection. GIS shows 22.1% modeled canopy; FEMA coverage unavailable.",
+      "scoreRevision": "V3.2",
+      "gisEvidenceAsOf": "2026-12-06T19:33:50+00:00",
+      "previousScoreRevision": "V3.1",
+      "negotiation": {
+        "method": "N1",
+        "asOf": "2026-12-06",
+        "rating": 2.3,
+        "band": "Limited",
+        "evidenceCoveragePct": 35,
+        "firstObservedListing": "2026-10-09",
+        "latestObservedListingEntry": "2026-10-09",
+        "observedMarketingSpanDays": 58,
+        "daysSinceLatestObservedEntry": 58,
+        "firstObservedAsk": 360000,
+        "currentAsk": 360000,
+        "historicalReductionPct": null,
+        "explicitPriceCutCount": 0,
+        "latestPriceCutDate": null,
+        "daysSinceLatestCut": null,
+        "relisted": false,
+        "priorContractThenRelisted": false,
+        "signals": [
+          {
+            "key": "marketAge",
+            "label": "Observed marketing span",
+            "weight": 35,
+            "rating": 2,
+            "detail": "58 days since first observed listing (2026-10-09); not continuous active DOM."
+          },
+          {
+            "key": "priceReductions",
+            "label": "Price reductions",
+            "weight": 30,
+            "rating": null,
+            "detail": "0% below first observed ask of $360,000; 0 explicitly recorded price cut(s)."
+          },
+          {
+            "key": "relisting",
+            "label": "Relisting / contract history",
+            "weight": 15,
+            "rating": null,
+            "detail": "No qualifying relisting signal established in snapshot."
+          },
+          {
+            "key": "sellerFlexibility",
+            "label": "Seller flexibility",
+            "weight": 10,
+            "rating": null,
+            "detail": "No explicit seller signal documented."
+          },
+          {
+            "key": "localMarket",
+            "label": "Comparable market evidence",
+            "weight": 10,
+            "rating": null,
+            "detail": "No matched closed-sale/list-to-sale or segment-specific DOM evidence established."
+          }
+        ],
+        "flags": [],
+        "sourceLinks": [
+          [
+            "Original listing",
+            "https://www.redfin.com/TX/Kempner/3051-County-Road-3270-76539/home/205378254"
+          ],
+          [
+            "LandSearch · MLS facts and photos",
+            "https://www.landsearch.com/properties/3051-county-road-3270-kempner-tx-76539/5613348"
+          ]
+        ],
+        "note": "Heuristic leverage score, not probability of accepting an offer or an estimate of fair value. Listing snapshots may omit events; elapsed span is not MLS cumulative active days. Unknown signals are neutral. No assumed discount is included in economics."
+      }
     },
     {
       "id": "mls-620504",
@@ -417,7 +579,8 @@
         "investment": 3,
         "location": 3.5,
         "ownership": 2.5,
-        "carrying": 3
+        "carrying": 3,
+        "negotiability": 3.1
       },
       "evidenceConfidence": "Preliminary: MLS/broker claims corroborated where possible; no complete official parcel, title, utility, route or well verification",
       "asOf": "2026-12-06",
@@ -512,191 +675,93 @@
       "previousScore": 65,
       "previousScoreBreakdown": {
         "water": 4,
-        "land": 3,
-        "investment": 3,
+        "beauty": 4,
+        "usable": 2.5,
+        "readiness": 1.5,
         "economics": 4,
-        "location": 2.5,
+        "investment": 3,
+        "location": 3.5,
         "ownership": 2.5,
         "carrying": 3
       },
       "screeningStatus": "Eligible",
       "scoreRationale": "River and woodland add recreational appeal; modeled canopy 26.5%, gentle slope samples 97.7%. River divides the two tracts; FEMA mapping unavailable, and actual access and utility connections remain unverified.",
-      "scoreRevision": "V3.1",
-      "gisEvidenceAsOf": "2026-12-06T19:33:50+00:00"
-    },
-    {
-      "id": "mls-606340",
-      "title": "770 Private Road 3447",
-      "city": "Kempner",
-      "county": "Lampasas",
-      "zip": "76539",
-      "price": 295000,
-      "acres": 10.5,
-      "status": "Relisted Sep 28; active reported",
-      "waterType": "public",
-      "water": "Public water reported",
-      "land": "Single-wide manufactured home; workshop reported",
-      "access": "Private road; verify legal access",
-      "restrictions": "$400 annual HOA reported; review restrictions",
-      "flood": "Not independently checked",
-      "tax": "Not independently checked",
-      "utilities": "Public water, electricity, septic reported",
-      "strengths": [
-        "Existing living space and utility infrastructure",
-        "Under improved property ceiling",
-        "Relisted following contingent status"
-      ],
-      "risks": [
-        "Inspect older manufactured home and workshop; determine usable value",
-        "Ask why prior contingent sale fell through",
-        "HOA and road agreement may limit future structures"
-      ],
-      "next": "Obtain title/HOA rules, home inspection, septic records and seller disclosure.",
-      "url": "https://www.redfin.com/TX/Kempner/770-Private-Road-3447-76539/home/136496449",
-      "source": "Redfin / CTXMLS 606340",
-      "extraUrl": "https://www.landsearch.com/properties/770-private-rd-3447-kempner-tx-76539/5101170",
-      "track": "improved",
-      "scoreBreakdown": {
-        "water": 4,
-        "beauty": 2.5,
-        "usable": 2.5,
-        "readiness": 3.5,
-        "economics": 3.5,
-        "investment": 2.5,
-        "location": 3.5,
-        "ownership": 2.5,
-        "carrying": 2.5
-      },
-      "score": 63,
-      "evidenceConfidence": "Preliminary: MLS/broker claims corroborated where possible; no complete official parcel, title, utility, route or well verification",
-      "asOf": "2026-12-06",
-      "diligenceSources": [
-        "https://www.redfin.com/TX/Kempner/770-Private-Road-3447-76539/home/136496449",
-        "https://www.landsearch.com/properties/770-private-rd-3447-kempner-tx-76539/5101170"
-      ],
-      "rank": 4,
-      "geo": {
-        "lat": 31.1235,
-        "lng": -98.0988,
-        "source": "LandSearch · MLS 606340",
-        "url": "https://www.landsearch.com/properties/770-private-rd-3447-kempner-tx-76539/5101170",
-        "note": "Listing pin for tract 70; confirm private-road entrance."
-      },
-      "listing": {
-        "description": "A gated 10.5-acre tract in Hill Country Ranches Unit Two, improved with a 2011 manufactured home of 1,216 square feet, three bedrooms and two bathrooms. The home has an open layout, kitchen island and pantry. A porch, carport, barn or workshop and livestock facilities are advertised. Mature trees, trails and a natural creek area toward the back are described as supporting outdoor recreation, with room for livestock. Public water, septic and electricity are reported. Verify the creek, usable land, access, association rules and structure condition.",
-        "sections": [
-          [
-            "Listing and location",
-            {
-              "MLS": "CTXMLS 606340",
-              "Type": "Manufactured home",
-              "Listed": "Mar 11, 2026",
-              "County": "Lampasas",
-              "Subdivision": "Hill Country Ranches Unit Two",
-              "District": "Lampasas ISD",
-              "Elevation at pin": "1,008 ft",
-              "Agent": "Sarah Muniz · Coldwell Banker Realty · 254-317-1294",
-              "Photos": "34 at source"
-            }
-          ],
-          [
-            "Land and improvements",
-            {
-              "Size": "10.5 acres",
-              "Features": "Mature trees, ranch, outside city limits",
-              "Access": "Gated private road",
-              "Water feature": "Natural creek area described; flow unverified",
-              "Home": "2011, 1,216 sq ft, one story",
-              "Beds / baths": "3 / 2",
-              "Exterior": "Vinyl siding; composition shingles",
-              "Structures": "Barn, porch; carport and workshop described"
-            }
-          ],
-          [
-            "Interior and utilities",
-            {
-              "Water": "Public",
-              "Wastewater": "Septic tank",
-              "Heating": "Electric",
-              "Flooring": "Laminate and linoleum",
-              "Kitchen": "Island, pantry, laminate counters, eat-in kitchen, open plan",
-              "Bath": "Separate shower, soaking/garden tub",
-              "Appliances": "Electric range, refrigerator, other electric appliances"
-            }
-          ],
-          [
-            "Financial and legal",
-            {
-              "Tax": "$4,509 (2025)",
-              "HOA": "$400 annually",
-              "Parcel": "4208",
-              "Legal description": "TR: 70 ADDN: HILL COUNTRY RANCHES UNIT TWO",
-              "Restrictions": "Verify HOA and road documents"
-            }
-          ],
-          [
-            "Directions",
-            {
-              "Broker directions": "US 190 west, right FM 2313, right Private Road 3440; ranch on left."
-            }
-          ]
+      "scoreRevision": "V3.2",
+      "gisEvidenceAsOf": "2026-12-06T19:33:50+00:00",
+      "previousScoreRevision": "V3.1",
+      "negotiation": {
+        "method": "N1",
+        "asOf": "2026-12-06",
+        "rating": 3.1,
+        "band": "Moderate",
+        "evidenceCoveragePct": 65,
+        "firstObservedListing": "2026-07-23",
+        "latestObservedListingEntry": "2026-07-23",
+        "observedMarketingSpanDays": 136,
+        "daysSinceLatestObservedEntry": 136,
+        "firstObservedAsk": 240000,
+        "currentAsk": 200000,
+        "historicalReductionPct": 16.7,
+        "explicitPriceCutCount": 1,
+        "latestPriceCutDate": "2026-07-27",
+        "daysSinceLatestCut": 132,
+        "relisted": false,
+        "priorContractThenRelisted": false,
+        "signals": [
+          {
+            "key": "marketAge",
+            "label": "Observed marketing span",
+            "weight": 35,
+            "rating": 3,
+            "detail": "136 days since first observed listing (2026-07-23); not continuous active DOM."
+          },
+          {
+            "key": "priceReductions",
+            "label": "Price reductions",
+            "weight": 30,
+            "rating": 4,
+            "detail": "16.7% below first observed ask of $240,000; 1 explicitly recorded price cut(s)."
+          },
+          {
+            "key": "relisting",
+            "label": "Relisting / contract history",
+            "weight": 15,
+            "rating": null,
+            "detail": "No qualifying relisting signal established in snapshot."
+          },
+          {
+            "key": "sellerFlexibility",
+            "label": "Seller flexibility",
+            "weight": 10,
+            "rating": null,
+            "detail": "No explicit seller signal documented."
+          },
+          {
+            "key": "localMarket",
+            "label": "Comparable market evidence",
+            "weight": 10,
+            "rating": null,
+            "detail": "No matched closed-sale/list-to-sale or segment-specific DOM evidence established."
+          }
         ],
-        "history": [
-          [
-            "Sep 28, 2026",
-            "Back on market",
-            "$295,000"
-          ],
-          [
-            "Sep 13, 2026",
-            "Under contract",
-            "$295,000"
-          ],
-          [
-            "Aug 31, 2026",
-            "Reduced",
-            "$295,000"
-          ],
-          [
-            "Mar 11, 2026",
-            "Listed",
-            "$300,000"
-          ]
-        ],
+        "flags": [],
         "sourceLinks": [
           [
-            "Original listing",
-            "https://www.redfin.com/TX/Kempner/770-Private-Road-3447-76539/home/136496449"
+            "LandSearch · MLS, map, photographs and history",
+            "https://www.landsearch.com/properties/2099-fm-2313-kempner-tx-76539/5432093"
           ],
           [
-            "LandSearch · MLS facts and photos",
-            "https://www.landsearch.com/properties/770-private-rd-3447-kempner-tx-76539/5101170"
+            "Zillow · secondary listing",
+            "https://www.zillow.com/homedetails/2099-Fm-2313-Kempner-TX-76539/87404429_zpid/"
           ]
         ],
-        "reviewedOn": "2026-12-06"
-      },
-      "parcelIds": [
-        "4208"
-      ],
-      "previousScore": 60,
-      "previousScoreBreakdown": {
-        "water": 4,
-        "land": 2.5,
-        "investment": 2.5,
-        "economics": 3.5,
-        "location": 2.5,
-        "ownership": 2.5,
-        "carrying": 2.5
-      },
-      "screeningStatus": "Eligible",
-      "scoreRationale": "3 bedrooms/2 baths, workshop and established utilities offer practical weekend capacity. Older manufactured home condition is unknown; modeled canopy 12.2%, FEMA coverage unavailable and appraisal acreage differs from listing.",
-      "scoreRevision": "V3.1",
-      "gisEvidenceAsOf": "2026-12-06T19:33:50+00:00"
+        "note": "Heuristic leverage score, not probability of accepting an offer or an estimate of fair value. Listing snapshots may omit events; elapsed span is not MLS cumulative active days. Unknown signals are neutral. No assumed discount is included in economics."
+      }
     },
     {
       "id": "mls-8108081",
-      "rank": 5,
-      "score": 62,
+      "rank": 4,
+      "score": 65,
       "title": "Lot 1 Bluestem Lane",
       "city": "Lampasas",
       "county": "Burnet",
@@ -745,7 +810,8 @@
         "investment": 2.5,
         "location": 3.5,
         "ownership": 3,
-        "carrying": 4
+        "carrying": 4,
+        "negotiability": 4.5
       },
       "evidenceConfidence": "Preliminary: MLS/broker claims corroborated where possible; no complete official parcel, title, utility, route or well verification",
       "asOf": "2026-12-06",
@@ -859,25 +925,344 @@
         ],
         "reviewedOn": "2026-12-06"
       },
-      "previousScore": 65,
+      "previousScore": 62,
       "previousScoreBreakdown": {
         "water": 3,
-        "land": 4,
-        "investment": 2.5,
+        "beauty": 4,
+        "usable": 2.5,
+        "readiness": 1.5,
         "economics": 4,
-        "location": 2.5,
+        "investment": 2.5,
+        "location": 3.5,
         "ownership": 3,
         "carrying": 4
       },
       "screeningStatus": "Eligible",
       "scoreRationale": "Reported substantial tree cover, drilled well, attractive acreage and reduced price. Pump, yield, utilities, exact parcel and flood exposure remain unverified.",
-      "scoreRevision": "V3.1",
-      "gisEvidenceAsOf": "2026-12-06T19:33:50+00:00"
+      "scoreRevision": "V3.2",
+      "gisEvidenceAsOf": "2026-12-06T19:33:50+00:00",
+      "previousScoreRevision": "V3.1",
+      "negotiation": {
+        "method": "N1",
+        "asOf": "2026-12-06",
+        "rating": 4.5,
+        "band": "High",
+        "evidenceCoveragePct": 80,
+        "firstObservedListing": "2025-11-03",
+        "latestObservedListingEntry": "2026-05-11",
+        "observedMarketingSpanDays": 398,
+        "daysSinceLatestObservedEntry": 209,
+        "firstObservedAsk": 294000,
+        "currentAsk": 189000,
+        "historicalReductionPct": 35.7,
+        "explicitPriceCutCount": 3,
+        "latestPriceCutDate": "2026-10-04",
+        "daysSinceLatestCut": 63,
+        "relisted": true,
+        "priorContractThenRelisted": true,
+        "signals": [
+          {
+            "key": "marketAge",
+            "label": "Observed marketing span",
+            "weight": 35,
+            "rating": 5,
+            "detail": "398 days since first observed listing (2025-11-03); not continuous active DOM."
+          },
+          {
+            "key": "priceReductions",
+            "label": "Price reductions",
+            "weight": 30,
+            "rating": 5,
+            "detail": "35.7% below first observed ask of $294,000; 3 explicitly recorded price cut(s)."
+          },
+          {
+            "key": "relisting",
+            "label": "Relisting / contract history",
+            "weight": 15,
+            "rating": 5,
+            "detail": "Prior contract/contingency followed by documented return to market; cause unknown."
+          },
+          {
+            "key": "sellerFlexibility",
+            "label": "Seller flexibility",
+            "weight": 10,
+            "rating": null,
+            "detail": "No explicit seller signal documented."
+          },
+          {
+            "key": "localMarket",
+            "label": "Comparable market evidence",
+            "weight": 10,
+            "rating": null,
+            "detail": "No matched closed-sale/list-to-sale or segment-specific DOM evidence established."
+          }
+        ],
+        "flags": [
+          "Large historical price decline: confirm identical tract, reasons, title/access and other defects; not a discount to appraised value.",
+          "Ask why prior contract ended; do not infer seller distress or inspection failure.",
+          "Relisting may reset portal DOM; observed span includes possible off-market gaps."
+        ],
+        "sourceLinks": [
+          [
+            "Redfin · MLS fields, history and environmental screening",
+            "https://www.redfin.com/TX/Lampasas/Lot-1-Bluestem-LN-76550/home/198838533"
+          ],
+          [
+            "Compass · additional listing",
+            "https://www.compass.com/homedetails/Lot-1-Bluestem-Ln-Lampasas-TX-76550/21EKEJ_pid/"
+          ]
+        ],
+        "note": "Heuristic leverage score, not probability of accepting an offer or an estimate of fair value. Listing snapshots may omit events; elapsed span is not MLS cumulative active days. Unknown signals are neutral. No assumed discount is included in economics."
+      }
+    },
+    {
+      "id": "mls-606340",
+      "title": "770 Private Road 3447",
+      "city": "Kempner",
+      "county": "Lampasas",
+      "zip": "76539",
+      "price": 295000,
+      "acres": 10.5,
+      "status": "Relisted Sep 28; active reported",
+      "waterType": "public",
+      "water": "Public water reported",
+      "land": "Single-wide manufactured home; workshop reported",
+      "access": "Private road; verify legal access",
+      "restrictions": "$400 annual HOA reported; review restrictions",
+      "flood": "Not independently checked",
+      "tax": "Not independently checked",
+      "utilities": "Public water, electricity, septic reported",
+      "strengths": [
+        "Existing living space and utility infrastructure",
+        "Under improved property ceiling",
+        "Relisted following contingent status"
+      ],
+      "risks": [
+        "Inspect older manufactured home and workshop; determine usable value",
+        "Ask why prior contingent sale fell through",
+        "HOA and road agreement may limit future structures"
+      ],
+      "next": "Obtain title/HOA rules, home inspection, septic records and seller disclosure.",
+      "url": "https://www.redfin.com/TX/Kempner/770-Private-Road-3447-76539/home/136496449",
+      "source": "Redfin / CTXMLS 606340",
+      "extraUrl": "https://www.landsearch.com/properties/770-private-rd-3447-kempner-tx-76539/5101170",
+      "track": "improved",
+      "scoreBreakdown": {
+        "water": 4,
+        "beauty": 2.5,
+        "usable": 2.5,
+        "readiness": 3.5,
+        "economics": 3.5,
+        "investment": 2.5,
+        "location": 3.5,
+        "ownership": 2.5,
+        "carrying": 2.5,
+        "negotiability": 3.3
+      },
+      "score": 63,
+      "evidenceConfidence": "Preliminary: MLS/broker claims corroborated where possible; no complete official parcel, title, utility, route or well verification",
+      "asOf": "2026-12-06",
+      "diligenceSources": [
+        "https://www.redfin.com/TX/Kempner/770-Private-Road-3447-76539/home/136496449",
+        "https://www.landsearch.com/properties/770-private-rd-3447-kempner-tx-76539/5101170"
+      ],
+      "rank": 5,
+      "geo": {
+        "lat": 31.1235,
+        "lng": -98.0988,
+        "source": "LandSearch · MLS 606340",
+        "url": "https://www.landsearch.com/properties/770-private-rd-3447-kempner-tx-76539/5101170",
+        "note": "Listing pin for tract 70; confirm private-road entrance."
+      },
+      "listing": {
+        "description": "A gated 10.5-acre tract in Hill Country Ranches Unit Two, improved with a 2011 manufactured home of 1,216 square feet, three bedrooms and two bathrooms. The home has an open layout, kitchen island and pantry. A porch, carport, barn or workshop and livestock facilities are advertised. Mature trees, trails and a natural creek area toward the back are described as supporting outdoor recreation, with room for livestock. Public water, septic and electricity are reported. Verify the creek, usable land, access, association rules and structure condition.",
+        "sections": [
+          [
+            "Listing and location",
+            {
+              "MLS": "CTXMLS 606340",
+              "Type": "Manufactured home",
+              "Listed": "Mar 11, 2026",
+              "County": "Lampasas",
+              "Subdivision": "Hill Country Ranches Unit Two",
+              "District": "Lampasas ISD",
+              "Elevation at pin": "1,008 ft",
+              "Agent": "Sarah Muniz · Coldwell Banker Realty · 254-317-1294",
+              "Photos": "34 at source"
+            }
+          ],
+          [
+            "Land and improvements",
+            {
+              "Size": "10.5 acres",
+              "Features": "Mature trees, ranch, outside city limits",
+              "Access": "Gated private road",
+              "Water feature": "Natural creek area described; flow unverified",
+              "Home": "2011, 1,216 sq ft, one story",
+              "Beds / baths": "3 / 2",
+              "Exterior": "Vinyl siding; composition shingles",
+              "Structures": "Barn, porch; carport and workshop described"
+            }
+          ],
+          [
+            "Interior and utilities",
+            {
+              "Water": "Public",
+              "Wastewater": "Septic tank",
+              "Heating": "Electric",
+              "Flooring": "Laminate and linoleum",
+              "Kitchen": "Island, pantry, laminate counters, eat-in kitchen, open plan",
+              "Bath": "Separate shower, soaking/garden tub",
+              "Appliances": "Electric range, refrigerator, other electric appliances"
+            }
+          ],
+          [
+            "Financial and legal",
+            {
+              "Tax": "$4,509 (2025)",
+              "HOA": "$400 annually",
+              "Parcel": "4208",
+              "Legal description": "TR: 70 ADDN: HILL COUNTRY RANCHES UNIT TWO",
+              "Restrictions": "Verify HOA and road documents"
+            }
+          ],
+          [
+            "Directions",
+            {
+              "Broker directions": "US 190 west, right FM 2313, right Private Road 3440; ranch on left."
+            }
+          ]
+        ],
+        "history": [
+          [
+            "Sep 28, 2026",
+            "Back on market",
+            "$295,000"
+          ],
+          [
+            "Sep 13, 2026",
+            "Under contract",
+            "$295,000"
+          ],
+          [
+            "Aug 31, 2026",
+            "Reduced",
+            "$295,000"
+          ],
+          [
+            "Mar 11, 2026",
+            "Listed",
+            "$300,000"
+          ]
+        ],
+        "sourceLinks": [
+          [
+            "Original listing",
+            "https://www.redfin.com/TX/Kempner/770-Private-Road-3447-76539/home/136496449"
+          ],
+          [
+            "LandSearch · MLS facts and photos",
+            "https://www.landsearch.com/properties/770-private-rd-3447-kempner-tx-76539/5101170"
+          ]
+        ],
+        "reviewedOn": "2026-12-06"
+      },
+      "parcelIds": [
+        "4208"
+      ],
+      "previousScore": 63,
+      "previousScoreBreakdown": {
+        "water": 4,
+        "beauty": 2.5,
+        "usable": 2.5,
+        "readiness": 3.5,
+        "economics": 3.5,
+        "investment": 2.5,
+        "location": 3.5,
+        "ownership": 2.5,
+        "carrying": 2.5
+      },
+      "screeningStatus": "Eligible",
+      "scoreRationale": "3 bedrooms/2 baths, workshop and established utilities offer practical weekend capacity. Older manufactured home condition is unknown; modeled canopy 12.2%, FEMA coverage unavailable and appraisal acreage differs from listing.",
+      "scoreRevision": "V3.2",
+      "gisEvidenceAsOf": "2026-12-06T19:33:50+00:00",
+      "previousScoreRevision": "V3.1",
+      "negotiation": {
+        "method": "N1",
+        "asOf": "2026-12-06",
+        "rating": 3.3,
+        "band": "Moderate",
+        "evidenceCoveragePct": 80,
+        "firstObservedListing": "2026-03-11",
+        "latestObservedListingEntry": "2026-09-28",
+        "observedMarketingSpanDays": 270,
+        "daysSinceLatestObservedEntry": 69,
+        "firstObservedAsk": 300000,
+        "currentAsk": 295000,
+        "historicalReductionPct": 1.7,
+        "explicitPriceCutCount": 1,
+        "latestPriceCutDate": "2026-08-31",
+        "daysSinceLatestCut": 97,
+        "relisted": true,
+        "priorContractThenRelisted": true,
+        "signals": [
+          {
+            "key": "marketAge",
+            "label": "Observed marketing span",
+            "weight": 35,
+            "rating": 4,
+            "detail": "270 days since first observed listing (2026-03-11); not continuous active DOM."
+          },
+          {
+            "key": "priceReductions",
+            "label": "Price reductions",
+            "weight": 30,
+            "rating": 2,
+            "detail": "1.7% below first observed ask of $300,000; 1 explicitly recorded price cut(s)."
+          },
+          {
+            "key": "relisting",
+            "label": "Relisting / contract history",
+            "weight": 15,
+            "rating": 5,
+            "detail": "Prior contract/contingency followed by documented return to market; cause unknown."
+          },
+          {
+            "key": "sellerFlexibility",
+            "label": "Seller flexibility",
+            "weight": 10,
+            "rating": null,
+            "detail": "No explicit seller signal documented."
+          },
+          {
+            "key": "localMarket",
+            "label": "Comparable market evidence",
+            "weight": 10,
+            "rating": null,
+            "detail": "No matched closed-sale/list-to-sale or segment-specific DOM evidence established."
+          }
+        ],
+        "flags": [
+          "Ask why prior contract ended; do not infer seller distress or inspection failure.",
+          "Relisting may reset portal DOM; observed span includes possible off-market gaps."
+        ],
+        "sourceLinks": [
+          [
+            "Original listing",
+            "https://www.redfin.com/TX/Kempner/770-Private-Road-3447-76539/home/136496449"
+          ],
+          [
+            "LandSearch · MLS facts and photos",
+            "https://www.landsearch.com/properties/770-private-rd-3447-kempner-tx-76539/5101170"
+          ]
+        ],
+        "note": "Heuristic leverage score, not probability of accepting an offer or an estimate of fair value. Listing snapshots may omit events; elapsed span is not MLS cumulative active days. Unknown signals are neutral. No assumed discount is included in economics."
+      }
     },
     {
       "id": "mls-6454122",
       "rank": 6,
-      "score": 61,
+      "score": 62,
       "title": "314 FM 2571",
       "city": "Smithville",
       "county": "Bastrop",
@@ -924,7 +1309,8 @@
         "investment": 3,
         "location": 3.5,
         "ownership": 2.5,
-        "carrying": 3.5
+        "carrying": 3.5,
+        "negotiability": 3.2
       },
       "evidenceConfidence": "Preliminary: MLS/broker claims corroborated where possible; no complete official parcel, title, utility, route or well verification",
       "asOf": "2026-12-06",
@@ -1026,169 +1412,100 @@
         ],
         "reviewedOn": "2026-12-06"
       },
-      "previousScore": 63,
+      "previousScore": 61,
       "previousScoreBreakdown": {
         "water": 4,
-        "land": 4,
-        "investment": 3,
+        "beauty": 4.5,
+        "usable": 2.5,
+        "readiness": 1,
         "economics": 2,
-        "location": 2.5,
+        "investment": 3,
+        "location": 3.5,
         "ownership": 2.5,
         "carrying": 3.5
       },
       "screeningStatus": "Eligible",
       "scoreRationale": "Pecan trees, river and pasture offer exceptional character; high price, bank access work and parent tract mismatch constrain value.",
-      "scoreRevision": "V3.1",
-      "gisEvidenceAsOf": "2026-12-06T19:33:50+00:00"
-    },
-    {
-      "id": "mls-602459",
-      "title": "County Road 4700 · Lot 6",
-      "city": "Kempner",
-      "county": "Lampasas",
-      "zip": "76539",
-      "price": 180000,
-      "acres": 10.1,
-      "status": "Active reported",
-      "waterType": "public",
-      "water": "Kempner WSC co-op water advertised available; no installed meter confirmed",
-      "land": "Heavily wooded 10.1-acre lot",
-      "access": "County road area; specific frontage and access unverified",
-      "restrictions": "Not verified",
-      "flood": "Not independently checked",
-      "tax": "$262 (2025 listing; parent tract allocation unknown)",
-      "utilities": "Water available claimed; septic needed; power quote needed",
-      "strengths": [
-        "Low asking price and wooded setting",
-        "Co-op water potentially available",
-        "Outside city limits per listing"
-      ],
-      "risks": [
-        "Listing references 157.457-acre parent legal description; confirm exact lot survey and recorded split",
-        "Confirm water meter capacity and cost; well feasibility unknown",
-        "Verify restrictions, tree clearing, FEMA flood and electric access",
-        "Lampasas County well drilling requires prior Saratoga UWCD approval; district describes exempt wells as on parcels greater than 10 acres. Confirm actual surveyed size, intended use and spacing.",
-        "Kempner WSC published $80 monthly base charge for standard 5/8 x 3/4-inch meter; listed standard new-service fees total $5,650 before site-specific line extensions/other costs. Confirm provider and quote."
-      ],
-      "next": "Request Lot 6 survey, deed restrictions and written Kempner WSC availability/cost.",
-      "url": "https://www.landsearch.com/properties/county-road-4700-kempner-tx-76539/5018547",
-      "source": "LandSearch / CTXMLS 602459",
-      "extraUrl": "https://www.zillow.com/homedetails/County-Road-4700-Kempner-TX-76539/460064780_zpid/",
-      "parcelIds": [
-        "177202 (parent listing ID)"
-      ],
-      "track": "raw",
-      "scoreBreakdown": {
-        "water": 3,
-        "beauty": 4.5,
-        "usable": 2.5,
-        "readiness": 1,
-        "economics": 4,
-        "investment": 2.5,
-        "location": 2.5,
-        "ownership": 2.5,
-        "carrying": 3
-      },
-      "score": 60,
-      "evidenceConfidence": "Preliminary: MLS/broker claims corroborated where possible; no complete official parcel, title, utility, route or well verification",
-      "asOf": "2026-12-06",
-      "diligenceSources": [
-        "https://www.landsearch.com/properties/county-road-4700-kempner-tx-76539/5018547",
-        "https://www.zillow.com/homedetails/County-Road-4700-Kempner-TX-76539/460064780_zpid/",
-        "https://www.saratogauwcd.org/new-well-information.html",
-        "https://kempnerwsc.com/current-rates"
-      ],
-      "rank": 7,
-      "geo": null,
-      "listing": {
-        "description": "A heavily wooded 10.1-acre portion of a larger tract, marketed as a private rural homesite, workshop location, recreational retreat or land investment. Co-op water from Kempner Water Supply is advertised as available, but installation of a meter is not established. Outside city limits in Lampasas ISD, the tract is described as accessible to Copperas Cove, Fort Hood, Lampasas and Austin. Septic installation and verification of legal access, utilities and the specific surveyed lot are needed.",
-        "sections": [
-          [
-            "Listing and location",
-            {
-              "MLS": "CTXMLS 602459",
-              "Type": "Unimproved land",
-              "Listed": "Jan 30, 2026",
-              "County": "Lampasas",
-              "District": "Lampasas ISD",
-              "Agent": "Bradley Sheppard · HB Sheppard Real Estate · 254-541-2731",
-              "Photos": "8 at source"
-            }
-          ],
-          [
-            "Land and utilities",
-            {
-              "Size": "10.1 acres, Lot 6",
-              "Vegetation": "Heavily wooded",
-              "Zoning": "Agriculture per MLS",
-              "City limits": "Outside",
-              "Fencing / structures": "None reported",
-              "Water": "Community/co-op, availability claimed",
-              "Sewer": "Septic needed",
-              "HOA": "None reported",
-              "Waterfront": "None reported"
-            }
-          ],
-          [
-            "Financial and legal",
-            {
-              "Annual tax": "$262 (2025; parent assessment may differ)",
-              "Parent parcel": "177202",
-              "Parent legal description": "157.457 acres ABST 0194 E T R R CO & 0.287 acres MJ SMITH ABST 1026",
-              "Terms": "Cash, conventional, VA",
-              "Location confidence": "No reliable Lot 6 pin exposed; multiple listings use the parent address."
-            }
-          ],
-          [
-            "Directions",
-            {
-              "Broker directions": "US 190 west to Copperas Cove bypass; left FM 2657 for 1.7 mi; right FM 2808 for 1.4 mi; left CR 4700 about a mile; look for signs."
-            }
-          ]
+      "scoreRevision": "V3.2",
+      "gisEvidenceAsOf": "2026-12-06T19:33:50+00:00",
+      "previousScoreRevision": "V3.1",
+      "negotiation": {
+        "method": "N1",
+        "asOf": "2026-12-06",
+        "rating": 3.2,
+        "band": "Moderate",
+        "evidenceCoveragePct": 65,
+        "firstObservedListing": "2026-06-09",
+        "latestObservedListingEntry": "2026-06-09",
+        "observedMarketingSpanDays": 180,
+        "daysSinceLatestObservedEntry": 180,
+        "firstObservedAsk": 359000,
+        "currentAsk": 339000,
+        "historicalReductionPct": 5.6,
+        "explicitPriceCutCount": 1,
+        "latestPriceCutDate": "2026-10-19",
+        "daysSinceLatestCut": 48,
+        "relisted": false,
+        "priorContractThenRelisted": false,
+        "signals": [
+          {
+            "key": "marketAge",
+            "label": "Observed marketing span",
+            "weight": 35,
+            "rating": 4,
+            "detail": "180 days since first observed listing (2026-06-09); not continuous active DOM."
+          },
+          {
+            "key": "priceReductions",
+            "label": "Price reductions",
+            "weight": 30,
+            "rating": 3,
+            "detail": "5.6% below first observed ask of $359,000; 1 explicitly recorded price cut(s)."
+          },
+          {
+            "key": "relisting",
+            "label": "Relisting / contract history",
+            "weight": 15,
+            "rating": null,
+            "detail": "No qualifying relisting signal established in snapshot."
+          },
+          {
+            "key": "sellerFlexibility",
+            "label": "Seller flexibility",
+            "weight": 10,
+            "rating": null,
+            "detail": "No explicit seller signal documented."
+          },
+          {
+            "key": "localMarket",
+            "label": "Comparable market evidence",
+            "weight": 10,
+            "rating": null,
+            "detail": "No matched closed-sale/list-to-sale or segment-specific DOM evidence established."
+          }
         ],
-        "history": [
-          [
-            "Jan 30, 2026",
-            "Listed under MLS 602459",
-            "$180,000"
-          ]
-        ],
+        "flags": [],
         "sourceLinks": [
           [
-            "LandSearch · MLS facts and photos",
-            "https://www.landsearch.com/properties/county-road-4700-kempner-tx-76539/5018547"
+            "Redfin · current MLS listing and location",
+            "https://www.redfin.com/TX/Smithville/314-FM-2571-78957/home/172621343"
           ],
           [
-            "Realtor.com · Lot 6",
-            "https://www.realtor.com/realestateandhomes-detail/County-4700-Rd-Lot-6_Kempner_TX_76539_M99334-22496"
+            "Coldwell Banker · property facts and legal description",
+            "https://www.coldwellbankerhomes.com/tx/smithville/314-fm-2571/pid_71877719/"
           ],
           [
-            "HAR · lot information and map",
-            "https://www.har.com/homedetail/county-road-4700-lot:-6-kempner-tx-76539/17531765"
+            "Realtor.com · updated asking price",
+            "https://www.realtor.com/realestateandhomes-detail/314-FM-2571_Smithville_TX_78957_M96713-75513"
           ]
         ],
-        "reviewedOn": "2026-12-06"
-      },
-      "geoUnavailableReason": "Lot 6 shares a parent parcel and address with several listings. No reliable tract-specific pin was exposed. Obtain the lot survey or coordinates from the agent.",
-      "previousScore": 61,
-      "previousScoreBreakdown": {
-        "water": 3,
-        "land": 3.5,
-        "investment": 2.5,
-        "economics": 4,
-        "location": 2.5,
-        "ownership": 2.5,
-        "carrying": 3
-      },
-      "screeningStatus": "Eligible",
-      "scoreRationale": "Heavily wooded acreage advertised at attractive price; no dependable parcel location or confirmed installed water meter. Scenic fit based on listing only.",
-      "scoreRevision": "V3.1",
-      "gisEvidenceAsOf": "2026-12-06T19:33:50+00:00"
+        "note": "Heuristic leverage score, not probability of accepting an offer or an estimate of fair value. Listing snapshots may omit events; elapsed span is not MLS cumulative active days. Unknown signals are neutral. No assumed discount is included in economics."
+      }
     },
     {
       "id": "mls-4501980",
-      "rank": 8,
-      "score": 59,
+      "rank": 7,
+      "score": 61,
       "title": "4772-1 County Road 340",
       "city": "Burnet",
       "county": "Burnet",
@@ -1237,7 +1554,8 @@
         "investment": 3,
         "location": 4,
         "ownership": 3,
-        "carrying": 3
+        "carrying": 3,
+        "negotiability": 4.1
       },
       "evidenceConfidence": "Preliminary: MLS/broker claims corroborated where possible; no complete official parcel, title, utility, route or well verification",
       "asOf": "2026-12-06",
@@ -1362,20 +1680,321 @@
         ],
         "reviewedOn": "2026-12-06"
       },
-      "previousScore": 66,
+      "previousScore": 59,
       "previousScoreBreakdown": {
         "water": 3.5,
-        "land": 4,
+        "beauty": 2.5,
+        "usable": 3.5,
+        "readiness": 2,
+        "economics": 2.5,
         "investment": 3,
-        "economics": 3.5,
-        "location": 2.5,
+        "location": 4,
         "ownership": 3,
         "carrying": 3
       },
       "screeningStatus": "Eligible",
       "scoreRationale": "Well and gate offer a head start, but the $210k price still leaves substantial development work. Moderate scenic fit. Level terrain/no floodplain are listing claims; CAD returned the 129.15-acre parent, not the offered tract.",
-      "scoreRevision": "V3.1",
-      "gisEvidenceAsOf": "2026-12-06T19:33:50+00:00"
+      "scoreRevision": "V3.2",
+      "gisEvidenceAsOf": "2026-12-06T19:33:50+00:00",
+      "negotiationEvidence": {
+        "sellerSignal": {
+          "rating": 3,
+          "detail": "Seller financing advertised; signals possible flexibility on terms, not proof of flexibility on price."
+        }
+      },
+      "previousScoreRevision": "V3.1",
+      "negotiation": {
+        "method": "N1",
+        "asOf": "2026-12-06",
+        "rating": 4.1,
+        "band": "High",
+        "evidenceCoveragePct": 90,
+        "firstObservedListing": "2026-03-13",
+        "latestObservedListingEntry": "2026-10-07",
+        "observedMarketingSpanDays": 268,
+        "daysSinceLatestObservedEntry": 60,
+        "firstObservedAsk": 270540,
+        "currentAsk": 210000,
+        "historicalReductionPct": 22.4,
+        "explicitPriceCutCount": 1,
+        "latestPriceCutDate": "2026-11-30",
+        "daysSinceLatestCut": 6,
+        "relisted": true,
+        "priorContractThenRelisted": false,
+        "signals": [
+          {
+            "key": "marketAge",
+            "label": "Observed marketing span",
+            "weight": 35,
+            "rating": 4,
+            "detail": "268 days since first observed listing (2026-03-13); not continuous active DOM."
+          },
+          {
+            "key": "priceReductions",
+            "label": "Price reductions",
+            "weight": 30,
+            "rating": 5,
+            "detail": "22.4% below first observed ask of $270,540; 1 explicitly recorded price cut(s)."
+          },
+          {
+            "key": "relisting",
+            "label": "Relisting / contract history",
+            "weight": 15,
+            "rating": 4,
+            "detail": "Prior listing and later listing/relisting recorded; continuity and reason need confirmation."
+          },
+          {
+            "key": "sellerFlexibility",
+            "label": "Seller flexibility",
+            "weight": 10,
+            "rating": 3,
+            "detail": "Seller financing advertised; signals possible flexibility on terms, not proof of flexibility on price."
+          },
+          {
+            "key": "localMarket",
+            "label": "Comparable market evidence",
+            "weight": 10,
+            "rating": null,
+            "detail": "No matched closed-sale/list-to-sale or segment-specific DOM evidence established."
+          }
+        ],
+        "flags": [
+          "Large historical price decline: confirm identical tract, reasons, title/access and other defects; not a discount to appraised value.",
+          "Recent price cut: additional immediate concessions are uncertain.",
+          "Relisting may reset portal DOM; observed span includes possible off-market gaps."
+        ],
+        "sourceLinks": [
+          [
+            "Coldwell Banker · property facts",
+            "https://www.coldwellbankerhomes.com/tx/burnet/4772-1-county-road-340/pid_74151179/"
+          ],
+          [
+            "Compass · MLS details and price history",
+            "https://www.compass.com/homedetails/4772-1-County-Road-340-Burnet-TX-78611/26Y2ZT_pid/"
+          ]
+        ],
+        "note": "Heuristic leverage score, not probability of accepting an offer or an estimate of fair value. Listing snapshots may omit events; elapsed span is not MLS cumulative active days. Unknown signals are neutral. No assumed discount is included in economics."
+      }
+    },
+    {
+      "id": "mls-602459",
+      "title": "County Road 4700 · Lot 6",
+      "city": "Kempner",
+      "county": "Lampasas",
+      "zip": "76539",
+      "price": 180000,
+      "acres": 10.1,
+      "status": "Active reported",
+      "waterType": "public",
+      "water": "Kempner WSC co-op water advertised available; no installed meter confirmed",
+      "land": "Heavily wooded 10.1-acre lot",
+      "access": "County road area; specific frontage and access unverified",
+      "restrictions": "Not verified",
+      "flood": "Not independently checked",
+      "tax": "$262 (2025 listing; parent tract allocation unknown)",
+      "utilities": "Water available claimed; septic needed; power quote needed",
+      "strengths": [
+        "Low asking price and wooded setting",
+        "Co-op water potentially available",
+        "Outside city limits per listing"
+      ],
+      "risks": [
+        "Listing references 157.457-acre parent legal description; confirm exact lot survey and recorded split",
+        "Confirm water meter capacity and cost; well feasibility unknown",
+        "Verify restrictions, tree clearing, FEMA flood and electric access",
+        "Lampasas County well drilling requires prior Saratoga UWCD approval; district describes exempt wells as on parcels greater than 10 acres. Confirm actual surveyed size, intended use and spacing.",
+        "Kempner WSC published $80 monthly base charge for standard 5/8 x 3/4-inch meter; listed standard new-service fees total $5,650 before site-specific line extensions/other costs. Confirm provider and quote."
+      ],
+      "next": "Request Lot 6 survey, deed restrictions and written Kempner WSC availability/cost.",
+      "url": "https://www.landsearch.com/properties/county-road-4700-kempner-tx-76539/5018547",
+      "source": "LandSearch / CTXMLS 602459",
+      "extraUrl": "https://www.zillow.com/homedetails/County-Road-4700-Kempner-TX-76539/460064780_zpid/",
+      "parcelIds": [
+        "177202 (parent listing ID)"
+      ],
+      "track": "raw",
+      "scoreBreakdown": {
+        "water": 3,
+        "beauty": 4.5,
+        "usable": 2.5,
+        "readiness": 1,
+        "economics": 4,
+        "investment": 2.5,
+        "location": 2.5,
+        "ownership": 2.5,
+        "carrying": 3,
+        "negotiability": 3
+      },
+      "score": 60,
+      "evidenceConfidence": "Preliminary: MLS/broker claims corroborated where possible; no complete official parcel, title, utility, route or well verification",
+      "asOf": "2026-12-06",
+      "diligenceSources": [
+        "https://www.landsearch.com/properties/county-road-4700-kempner-tx-76539/5018547",
+        "https://www.zillow.com/homedetails/County-Road-4700-Kempner-TX-76539/460064780_zpid/",
+        "https://www.saratogauwcd.org/new-well-information.html",
+        "https://kempnerwsc.com/current-rates"
+      ],
+      "rank": 8,
+      "geo": null,
+      "listing": {
+        "description": "A heavily wooded 10.1-acre portion of a larger tract, marketed as a private rural homesite, workshop location, recreational retreat or land investment. Co-op water from Kempner Water Supply is advertised as available, but installation of a meter is not established. Outside city limits in Lampasas ISD, the tract is described as accessible to Copperas Cove, Fort Hood, Lampasas and Austin. Septic installation and verification of legal access, utilities and the specific surveyed lot are needed.",
+        "sections": [
+          [
+            "Listing and location",
+            {
+              "MLS": "CTXMLS 602459",
+              "Type": "Unimproved land",
+              "Listed": "Jan 30, 2026",
+              "County": "Lampasas",
+              "District": "Lampasas ISD",
+              "Agent": "Bradley Sheppard · HB Sheppard Real Estate · 254-541-2731",
+              "Photos": "8 at source"
+            }
+          ],
+          [
+            "Land and utilities",
+            {
+              "Size": "10.1 acres, Lot 6",
+              "Vegetation": "Heavily wooded",
+              "Zoning": "Agriculture per MLS",
+              "City limits": "Outside",
+              "Fencing / structures": "None reported",
+              "Water": "Community/co-op, availability claimed",
+              "Sewer": "Septic needed",
+              "HOA": "None reported",
+              "Waterfront": "None reported"
+            }
+          ],
+          [
+            "Financial and legal",
+            {
+              "Annual tax": "$262 (2025; parent assessment may differ)",
+              "Parent parcel": "177202",
+              "Parent legal description": "157.457 acres ABST 0194 E T R R CO & 0.287 acres MJ SMITH ABST 1026",
+              "Terms": "Cash, conventional, VA",
+              "Location confidence": "No reliable Lot 6 pin exposed; multiple listings use the parent address."
+            }
+          ],
+          [
+            "Directions",
+            {
+              "Broker directions": "US 190 west to Copperas Cove bypass; left FM 2657 for 1.7 mi; right FM 2808 for 1.4 mi; left CR 4700 about a mile; look for signs."
+            }
+          ]
+        ],
+        "history": [
+          [
+            "Jan 30, 2026",
+            "Listed under MLS 602459",
+            "$180,000"
+          ]
+        ],
+        "sourceLinks": [
+          [
+            "LandSearch · MLS facts and photos",
+            "https://www.landsearch.com/properties/county-road-4700-kempner-tx-76539/5018547"
+          ],
+          [
+            "Realtor.com · Lot 6",
+            "https://www.realtor.com/realestateandhomes-detail/County-4700-Rd-Lot-6_Kempner_TX_76539_M99334-22496"
+          ],
+          [
+            "HAR · lot information and map",
+            "https://www.har.com/homedetail/county-road-4700-lot:-6-kempner-tx-76539/17531765"
+          ]
+        ],
+        "reviewedOn": "2026-12-06"
+      },
+      "geoUnavailableReason": "Lot 6 shares a parent parcel and address with several listings. No reliable tract-specific pin was exposed. Obtain the lot survey or coordinates from the agent.",
+      "previousScore": 60,
+      "previousScoreBreakdown": {
+        "water": 3,
+        "beauty": 4.5,
+        "usable": 2.5,
+        "readiness": 1,
+        "economics": 4,
+        "investment": 2.5,
+        "location": 2.5,
+        "ownership": 2.5,
+        "carrying": 3
+      },
+      "screeningStatus": "Eligible",
+      "scoreRationale": "Heavily wooded acreage advertised at attractive price; no dependable parcel location or confirmed installed water meter. Scenic fit based on listing only.",
+      "scoreRevision": "V3.2",
+      "gisEvidenceAsOf": "2026-12-06T19:33:50+00:00",
+      "previousScoreRevision": "V3.1",
+      "negotiation": {
+        "method": "N1",
+        "asOf": "2026-12-06",
+        "rating": 3,
+        "band": "Moderate",
+        "evidenceCoveragePct": 35,
+        "firstObservedListing": "2026-01-30",
+        "latestObservedListingEntry": "2026-01-30",
+        "observedMarketingSpanDays": 310,
+        "daysSinceLatestObservedEntry": 310,
+        "firstObservedAsk": 180000,
+        "currentAsk": 180000,
+        "historicalReductionPct": null,
+        "explicitPriceCutCount": 0,
+        "latestPriceCutDate": null,
+        "daysSinceLatestCut": null,
+        "relisted": false,
+        "priorContractThenRelisted": false,
+        "signals": [
+          {
+            "key": "marketAge",
+            "label": "Observed marketing span",
+            "weight": 35,
+            "rating": 4,
+            "detail": "310 days since first observed listing (2026-01-30); not continuous active DOM."
+          },
+          {
+            "key": "priceReductions",
+            "label": "Price reductions",
+            "weight": 30,
+            "rating": null,
+            "detail": "0% below first observed ask of $180,000; 0 explicitly recorded price cut(s)."
+          },
+          {
+            "key": "relisting",
+            "label": "Relisting / contract history",
+            "weight": 15,
+            "rating": null,
+            "detail": "No qualifying relisting signal established in snapshot."
+          },
+          {
+            "key": "sellerFlexibility",
+            "label": "Seller flexibility",
+            "weight": 10,
+            "rating": null,
+            "detail": "No explicit seller signal documented."
+          },
+          {
+            "key": "localMarket",
+            "label": "Comparable market evidence",
+            "weight": 10,
+            "rating": null,
+            "detail": "No matched closed-sale/list-to-sale or segment-specific DOM evidence established."
+          }
+        ],
+        "flags": [],
+        "sourceLinks": [
+          [
+            "LandSearch · MLS facts and photos",
+            "https://www.landsearch.com/properties/county-road-4700-kempner-tx-76539/5018547"
+          ],
+          [
+            "Realtor.com · Lot 6",
+            "https://www.realtor.com/realestateandhomes-detail/County-4700-Rd-Lot-6_Kempner_TX_76539_M99334-22496"
+          ],
+          [
+            "HAR · lot information and map",
+            "https://www.har.com/homedetail/county-road-4700-lot:-6-kempner-tx-76539/17531765"
+          ]
+        ],
+        "note": "Heuristic leverage score, not probability of accepting an offer or an estimate of fair value. Listing snapshots may omit events; elapsed span is not MLS cumulative active days. Unknown signals are neutral. No assumed discount is included in economics."
+      }
     },
     {
       "id": "mls-582687",
@@ -1419,9 +2038,10 @@
         "investment": 2.5,
         "location": 3.5,
         "ownership": 2.5,
-        "carrying": 3
+        "carrying": 3,
+        "negotiability": 3.1
       },
-      "score": 55,
+      "score": 56,
       "evidenceConfidence": "Preliminary: MLS/broker claims corroborated where possible; no complete official parcel, title, utility, route or well verification",
       "asOf": "2026-12-06",
       "diligenceSources": [
@@ -1504,20 +2124,89 @@
       "parcelIds": [
         "14436 (parent listing ID)"
       ],
-      "previousScore": 57,
+      "previousScore": 55,
       "previousScoreBreakdown": {
         "water": 2,
-        "land": 3.5,
-        "investment": 2.5,
+        "beauty": 4,
+        "usable": 2.5,
+        "readiness": 1,
         "economics": 4,
-        "location": 2.5,
+        "investment": 2.5,
+        "location": 3.5,
         "ownership": 2.5,
         "carrying": 3
       },
       "screeningStatus": "Eligible",
       "scoreRationale": "Wooded hilltop and views advertised; untested old well, stale listing, parent parcel mismatch and unconfirmed power/access reduce readiness.",
-      "scoreRevision": "V3.1",
-      "gisEvidenceAsOf": "2026-12-06T19:33:50+00:00"
+      "scoreRevision": "V3.2",
+      "gisEvidenceAsOf": "2026-12-06T19:33:50+00:00",
+      "previousScoreRevision": "V3.1",
+      "negotiation": {
+        "method": "N1",
+        "asOf": "2026-12-06",
+        "rating": 3.1,
+        "band": "Verify availability",
+        "evidenceCoveragePct": 65,
+        "firstObservedListing": "2025-06-09",
+        "latestObservedListingEntry": "2025-06-09",
+        "observedMarketingSpanDays": 545,
+        "daysSinceLatestObservedEntry": 545,
+        "firstObservedAsk": 170160,
+        "currentAsk": 170160,
+        "historicalReductionPct": 0,
+        "explicitPriceCutCount": 0,
+        "latestPriceCutDate": null,
+        "daysSinceLatestCut": null,
+        "relisted": false,
+        "priorContractThenRelisted": false,
+        "signals": [
+          {
+            "key": "marketAge",
+            "label": "Observed marketing span",
+            "weight": 35,
+            "rating": 5,
+            "detail": "545 days since first observed listing (2025-06-09); not continuous active DOM."
+          },
+          {
+            "key": "priceReductions",
+            "label": "Price reductions",
+            "weight": 30,
+            "rating": 1.5,
+            "detail": "0% below first observed ask of $170,160; 0 explicitly recorded price cut(s)."
+          },
+          {
+            "key": "relisting",
+            "label": "Relisting / contract history",
+            "weight": 15,
+            "rating": null,
+            "detail": "No qualifying relisting signal established in snapshot."
+          },
+          {
+            "key": "sellerFlexibility",
+            "label": "Seller flexibility",
+            "weight": 10,
+            "rating": null,
+            "detail": "No explicit seller signal documented."
+          },
+          {
+            "key": "localMarket",
+            "label": "Comparable market evidence",
+            "weight": 10,
+            "rating": null,
+            "detail": "No matched closed-sale/list-to-sale or segment-specific DOM evidence established."
+          }
+        ],
+        "flags": [
+          "Confirm current active status before relying on marketing age."
+        ],
+        "sourceLinks": [
+          [
+            "LandSearch · MLS facts and photos",
+            "https://www.landsearch.com/properties/county-road-4390-kempner-tx-76539/4537562"
+          ]
+        ],
+        "note": "Heuristic leverage score, not probability of accepting an offer or an estimate of fair value. Listing snapshots may omit events; elapsed span is not MLS cumulative active days. Unknown signals are neutral. No assumed discount is included in economics."
+      }
     },
     {
       "id": "mls-179563",
@@ -1563,9 +2252,10 @@
         "investment": 2.5,
         "location": 3.5,
         "ownership": 3,
-        "carrying": 3.5
+        "carrying": 3.5,
+        "negotiability": 2.3
       },
-      "score": 61,
+      "score": 59,
       "evidenceConfidence": "Preliminary: MLS/broker claims corroborated where possible; no complete official parcel, title, utility, route or well verification",
       "asOf": "2026-12-06",
       "diligenceSources": [
@@ -1652,25 +2342,94 @@
         ],
         "reviewedOn": "2026-12-06"
       },
-      "previousScore": 58,
+      "previousScore": 61,
       "previousScoreBreakdown": {
         "water": 1.5,
-        "land": 4,
-        "investment": 2.5,
+        "beauty": 4.5,
+        "usable": 2.5,
+        "readiness": 2.5,
         "economics": 4,
-        "location": 2.5,
+        "investment": 2.5,
+        "location": 3.5,
         "ownership": 3,
         "carrying": 3.5
       },
       "screeningStatus": "Availability watch",
       "scoreRationale": "Wooded acreage, views, small cabin and power provide a useful base; 456 sq ft and rainwater-only service limit immediate capacity. Backup offers only; parcel unresolved.",
-      "scoreRevision": "V3.1",
-      "gisEvidenceAsOf": "2026-12-06T19:33:50+00:00"
+      "scoreRevision": "V3.2",
+      "gisEvidenceAsOf": "2026-12-06T19:33:50+00:00",
+      "previousScoreRevision": "V3.1",
+      "negotiation": {
+        "method": "N1",
+        "asOf": "2026-12-06",
+        "rating": 2.3,
+        "band": "Availability watch",
+        "evidenceCoveragePct": 35,
+        "firstObservedListing": "2026-10-04",
+        "latestObservedListingEntry": "2026-10-04",
+        "observedMarketingSpanDays": 63,
+        "daysSinceLatestObservedEntry": 63,
+        "firstObservedAsk": 229500,
+        "currentAsk": 229500,
+        "historicalReductionPct": null,
+        "explicitPriceCutCount": 0,
+        "latestPriceCutDate": null,
+        "daysSinceLatestCut": null,
+        "relisted": false,
+        "priorContractThenRelisted": false,
+        "signals": [
+          {
+            "key": "marketAge",
+            "label": "Observed marketing span",
+            "weight": 35,
+            "rating": 2,
+            "detail": "63 days since first observed listing (2026-10-04); not continuous active DOM."
+          },
+          {
+            "key": "priceReductions",
+            "label": "Price reductions",
+            "weight": 30,
+            "rating": null,
+            "detail": "0% below first observed ask of $229,500; 0 explicitly recorded price cut(s)."
+          },
+          {
+            "key": "relisting",
+            "label": "Relisting / contract history",
+            "weight": 15,
+            "rating": null,
+            "detail": "No qualifying relisting signal established in snapshot."
+          },
+          {
+            "key": "sellerFlexibility",
+            "label": "Seller flexibility",
+            "weight": 10,
+            "rating": null,
+            "detail": "No explicit seller signal documented."
+          },
+          {
+            "key": "localMarket",
+            "label": "Comparable market evidence",
+            "weight": 10,
+            "rating": null,
+            "detail": "No matched closed-sale/list-to-sale or segment-specific DOM evidence established."
+          }
+        ],
+        "flags": [
+          "Not an active acquisition priority until availability is confirmed."
+        ],
+        "sourceLinks": [
+          [
+            "LandSearch · MLS facts and photos",
+            "https://www.landsearch.com/properties/119-county-road-107-lampasas-tx-76550/5602186"
+          ]
+        ],
+        "note": "Heuristic leverage score, not probability of accepting an offer or an estimate of fair value. Listing snapshots may omit events; elapsed span is not MLS cumulative active days. Unknown signals are neutral. No assumed discount is included in economics."
+      }
     },
     {
       "id": "mls-8081558",
       "rank": 11,
-      "score": 60,
+      "score": 59,
       "title": "12291 FM 2657 · Shady Oaks",
       "city": "Kempner",
       "county": "Burnet",
@@ -1717,7 +2476,8 @@
         "investment": 2.5,
         "location": 4,
         "ownership": 3,
-        "carrying": 3
+        "carrying": 3,
+        "negotiability": 2.5
       },
       "evidenceConfidence": "Preliminary: MLS/broker claims corroborated where possible; no complete official parcel, title, utility, route or well verification",
       "asOf": "2026-12-06",
@@ -1809,22 +2569,95 @@
       "previousScore": 60,
       "previousScoreBreakdown": {
         "water": 3.5,
-        "land": 3,
-        "investment": 2.5,
+        "beauty": 3.5,
+        "usable": 1,
+        "readiness": 2.5,
         "economics": 3,
-        "location": 2.5,
+        "investment": 2.5,
+        "location": 4,
         "ownership": 3,
         "carrying": 3
       },
       "screeningStatus": "Availability watch",
       "scoreRationale": "Existing meters, septic and barn are useful, but pending status and 53.4% mapped SFHA materially reduce priority. Only 27.3% of sampled slopes were gentle and outside SFHA.",
-      "scoreRevision": "V3.1",
-      "gisEvidenceAsOf": "2026-12-06T19:33:50+00:00"
+      "scoreRevision": "V3.2",
+      "gisEvidenceAsOf": "2026-12-06T19:33:50+00:00",
+      "previousScoreRevision": "V3.1",
+      "negotiation": {
+        "method": "N1",
+        "asOf": "2026-12-06",
+        "rating": 2.5,
+        "band": "Availability watch",
+        "evidenceCoveragePct": 0,
+        "firstObservedListing": null,
+        "latestObservedListingEntry": null,
+        "observedMarketingSpanDays": null,
+        "daysSinceLatestObservedEntry": null,
+        "firstObservedAsk": null,
+        "currentAsk": 285000,
+        "historicalReductionPct": null,
+        "explicitPriceCutCount": 0,
+        "latestPriceCutDate": null,
+        "daysSinceLatestCut": null,
+        "relisted": false,
+        "priorContractThenRelisted": false,
+        "signals": [
+          {
+            "key": "marketAge",
+            "label": "Observed marketing span",
+            "weight": 35,
+            "rating": null,
+            "detail": "No dated listing start in snapshot."
+          },
+          {
+            "key": "priceReductions",
+            "label": "Price reductions",
+            "weight": 30,
+            "rating": null,
+            "detail": "No comparable dated asking price."
+          },
+          {
+            "key": "relisting",
+            "label": "Relisting / contract history",
+            "weight": 15,
+            "rating": null,
+            "detail": "No qualifying relisting signal established in snapshot."
+          },
+          {
+            "key": "sellerFlexibility",
+            "label": "Seller flexibility",
+            "weight": 10,
+            "rating": null,
+            "detail": "No explicit seller signal documented."
+          },
+          {
+            "key": "localMarket",
+            "label": "Comparable market evidence",
+            "weight": 10,
+            "rating": null,
+            "detail": "No matched closed-sale/list-to-sale or segment-specific DOM evidence established."
+          }
+        ],
+        "flags": [
+          "Not an active acquisition priority until availability is confirmed."
+        ],
+        "sourceLinks": [
+          [
+            "Texas Ranch Brokers · current status, photographs, survey and aerial",
+            "https://www.txranchbrokers.com/property/shady-oaks"
+          ],
+          [
+            "Texas Parcels · location and parcel screening",
+            "https://www.texasparcels.com/land/tx/burnet-county/kempner-city/10-acres-in-burnet-1696348"
+          ]
+        ],
+        "note": "Heuristic leverage score, not probability of accepting an offer or an estimate of fair value. Listing snapshots may omit events; elapsed span is not MLS cumulative active days. Unknown signals are neutral. No assumed discount is included in economics."
+      }
     },
     {
       "id": "mls-626398",
       "rank": 12,
-      "score": 56,
+      "score": 55,
       "title": "TBD CR 3061",
       "city": "Thorndale",
       "county": "Milam",
@@ -1875,7 +2708,8 @@
         "investment": 3,
         "location": 3.5,
         "ownership": 3.5,
-        "carrying": 3.5
+        "carrying": 3.5,
+        "negotiability": 2.3
       },
       "evidenceConfidence": "Preliminary: MLS/broker claims corroborated where possible; no complete official parcel, title, utility, route or well verification",
       "asOf": "2026-12-06",
@@ -1965,20 +2799,91 @@
         ],
         "reviewedOn": "2026-12-06"
       },
-      "previousScore": 66,
+      "previousScore": 56,
       "previousScoreBreakdown": {
         "water": 4,
-        "land": 2.5,
-        "investment": 3,
+        "beauty": 1,
+        "usable": 3,
+        "readiness": 1.5,
         "economics": 4,
-        "location": 2.5,
+        "investment": 3,
+        "location": 3.5,
         "ownership": 3.5,
         "carrying": 3.5
       },
       "screeningStatus": "Low scenic fit",
       "scoreRationale": "Predominantly open agricultural land, with trees along the western edge; installed public meter and low price do not offset the lack of a wooded recreational setting. Parent parcel mismatch.",
-      "scoreRevision": "V3.1",
-      "gisEvidenceAsOf": "2026-12-06T19:33:50+00:00"
+      "scoreRevision": "V3.2",
+      "gisEvidenceAsOf": "2026-12-06T19:33:50+00:00",
+      "previousScoreRevision": "V3.1",
+      "negotiation": {
+        "method": "N1",
+        "asOf": "2026-12-06",
+        "rating": 2.3,
+        "band": "Limited",
+        "evidenceCoveragePct": 35,
+        "firstObservedListing": "2026-09-27",
+        "latestObservedListingEntry": "2026-09-27",
+        "observedMarketingSpanDays": 70,
+        "daysSinceLatestObservedEntry": 70,
+        "firstObservedAsk": 185000,
+        "currentAsk": 185000,
+        "historicalReductionPct": null,
+        "explicitPriceCutCount": 0,
+        "latestPriceCutDate": null,
+        "daysSinceLatestCut": null,
+        "relisted": false,
+        "priorContractThenRelisted": false,
+        "signals": [
+          {
+            "key": "marketAge",
+            "label": "Observed marketing span",
+            "weight": 35,
+            "rating": 2,
+            "detail": "70 days since first observed listing (2026-09-27); not continuous active DOM."
+          },
+          {
+            "key": "priceReductions",
+            "label": "Price reductions",
+            "weight": 30,
+            "rating": null,
+            "detail": "0% below first observed ask of $185,000; 0 explicitly recorded price cut(s)."
+          },
+          {
+            "key": "relisting",
+            "label": "Relisting / contract history",
+            "weight": 15,
+            "rating": null,
+            "detail": "No qualifying relisting signal established in snapshot."
+          },
+          {
+            "key": "sellerFlexibility",
+            "label": "Seller flexibility",
+            "weight": 10,
+            "rating": null,
+            "detail": "No explicit seller signal documented."
+          },
+          {
+            "key": "localMarket",
+            "label": "Comparable market evidence",
+            "weight": 10,
+            "rating": null,
+            "detail": "No matched closed-sale/list-to-sale or segment-specific DOM evidence established."
+          }
+        ],
+        "flags": [],
+        "sourceLinks": [
+          [
+            "Coldwell Banker · MLS fields",
+            "https://www.coldwellbankerhomes.com/tx/thorndale/tbd-cr-3061/pid_73964666/"
+          ],
+          [
+            "LandSearch · parcel and location",
+            "https://www.landsearch.com/properties/thorndale-tx-76577/5587400"
+          ]
+        ],
+        "note": "Heuristic leverage score, not probability of accepting an offer or an estimate of fair value. Listing snapshots may omit events; elapsed span is not MLS cumulative active days. Unknown signals are neutral. No assumed discount is included in economics."
+      }
     },
     {
       "id": "mls-4490815",
@@ -2024,9 +2929,10 @@
         "investment": 2.5,
         "location": 3.5,
         "ownership": 3,
-        "carrying": 2
+        "carrying": 2,
+        "negotiability": 2.8
       },
-      "score": 50,
+      "score": 51,
       "evidenceConfidence": "Preliminary: MLS/broker claims corroborated where possible; no complete official parcel, title, utility, route or well verification",
       "asOf": "2026-12-06",
       "diligenceSources": [
@@ -2122,32 +3028,108 @@
         ],
         "reviewedOn": "2026-12-06"
       },
-      "previousScore": 59,
+      "previousScore": 50,
       "previousScoreBreakdown": {
         "water": 4,
-        "land": 2.5,
-        "investment": 2.5,
+        "beauty": 0.5,
+        "usable": 3.5,
+        "readiness": 1.5,
         "economics": 3,
-        "location": 2.5,
+        "investment": 2.5,
+        "location": 3.5,
         "ownership": 3,
         "carrying": 2
       },
       "screeningStatus": "Low scenic fit",
       "scoreRationale": "Approximately 1% modeled tree canopy despite mostly gentle terrain and a water meter. High value placed on natural character makes this a low-fit recreational candidate.",
-      "scoreRevision": "V3.1",
-      "gisEvidenceAsOf": "2026-12-06T19:33:50+00:00"
+      "scoreRevision": "V3.2",
+      "gisEvidenceAsOf": "2026-12-06T19:33:50+00:00",
+      "previousScoreRevision": "V3.1",
+      "negotiation": {
+        "method": "N1",
+        "asOf": "2026-12-06",
+        "rating": 2.8,
+        "band": "Limited",
+        "evidenceCoveragePct": 65,
+        "firstObservedListing": "2026-06-25",
+        "latestObservedListingEntry": "2026-06-25",
+        "observedMarketingSpanDays": 164,
+        "daysSinceLatestObservedEntry": 164,
+        "firstObservedAsk": 270000,
+        "currentAsk": 255000,
+        "historicalReductionPct": 5.6,
+        "explicitPriceCutCount": 1,
+        "latestPriceCutDate": "2026-07-26",
+        "daysSinceLatestCut": 133,
+        "relisted": false,
+        "priorContractThenRelisted": false,
+        "signals": [
+          {
+            "key": "marketAge",
+            "label": "Observed marketing span",
+            "weight": 35,
+            "rating": 3,
+            "detail": "164 days since first observed listing (2026-06-25); not continuous active DOM."
+          },
+          {
+            "key": "priceReductions",
+            "label": "Price reductions",
+            "weight": 30,
+            "rating": 3,
+            "detail": "5.6% below first observed ask of $270,000; 1 explicitly recorded price cut(s)."
+          },
+          {
+            "key": "relisting",
+            "label": "Relisting / contract history",
+            "weight": 15,
+            "rating": null,
+            "detail": "No qualifying relisting signal established in snapshot."
+          },
+          {
+            "key": "sellerFlexibility",
+            "label": "Seller flexibility",
+            "weight": 10,
+            "rating": null,
+            "detail": "No explicit seller signal documented."
+          },
+          {
+            "key": "localMarket",
+            "label": "Comparable market evidence",
+            "weight": 10,
+            "rating": null,
+            "detail": "No matched closed-sale/list-to-sale or segment-specific DOM evidence established."
+          }
+        ],
+        "flags": [],
+        "sourceLinks": [
+          [
+            "LandSearch · MLS facts and photos",
+            "https://www.landsearch.com/properties/240-cummings-rd-thorndale-tx-76577/5364720"
+          ],
+          [
+            "Coldwell Banker · MLS 4490815",
+            "https://www.coldwellbankerhomes.com/tx/thorndale/240-cummings-rd/pid_72188653/"
+          ],
+          [
+            "Zillow · later MLS 1435733",
+            "https://www.zillow.com/homedetails/240-Cummings-Rd-Thorndale-TX-76577/116397167_zpid/"
+          ]
+        ],
+        "note": "Heuristic leverage score, not probability of accepting an offer or an estimate of fair value. Listing snapshots may omit events; elapsed span is not MLS cumulative active days. Unknown signals are neutral. No assumed discount is included in economics."
+      }
     }
   ],
   "scoreWeights": {
-    "water": 20,
-    "beauty": 20,
-    "usable": 10,
-    "readiness": 14,
-    "economics": 12,
-    "investment": 6,
-    "location": 8,
-    "ownership": 7,
-    "carrying": 3
+    "water": 18,
+    "beauty": 18,
+    "usable": 9,
+    "readiness": 13,
+    "economics": 11,
+    "investment": 5,
+    "location": 7,
+    "ownership": 6,
+    "carrying": 3,
+    "negotiability": 10
   },
   "verificationSources": {
     "parcelGIS": "https://geographic.texas.gov/stratmap/land-parcels",
@@ -2159,6 +3141,7 @@
     "lampasasCAD": "https://esearch.lampasascad.com/",
     "bastropCAD": "https://esearch.bastropcad.org/"
   },
-  "scoreRevision": "V3.1",
-  "scoreRevisedOn": "2026-12-06"
+  "scoreRevision": "V3.2",
+  "scoreRevisedOn": "2026-12-06",
+  "negotiationMethod": "N1: 35% observed listing span, 30% documented asking-price reduction, 15% relisting/contract history, 10% documented seller flexibility, 10% comparable market evidence. Unknowns score 2.5/5; evidence coverage is weight of established inputs, not a probability. Historical listing span includes possible gaps. Pending/stale status overrides action priority. No implied discount."
 }

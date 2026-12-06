@@ -40,6 +40,7 @@ jobs:
       - name: Validate land app
         run: |
           node --check land/app.js
+          node land/tools/test_negotiation.cjs
           node --check land/explore.js
           node --check land/geospatial.js
           node land/test-explore.cjs
