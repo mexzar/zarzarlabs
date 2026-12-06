@@ -1,6 +1,567 @@
 {
   "schemaVersion": 1,
   "candidateRunId": "2026-12-06-v2",
-  "generatedAt": null,
-  "properties": {}
+  "generatedAt": "2026-12-06T19:27:14+00:00",
+  "sources": {
+    "parcel": "https://feature.geographic.texas.gov/arcgis/rest/services/Parcels/stratmap_land_parcels_48_most_recent/MapServer/0",
+    "flood": "https://hazards.fema.gov/arcgis/rest/services/public/NFHL/MapServer/28",
+    "terrain": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer",
+    "canopy": "https://imagery.geoplatform.gov/iipp/rest/services/Vegetation/USFS_EDW_NLCD_TCC_CONUS/ImageServer",
+    "hydro": "https://hydro.nationalmap.gov/arcgis/rest/services/3DHP_all/MapServer",
+    "wells": "https://services.twdb.texas.gov/arcgis/rest/services/Public/WellReports/FeatureServer/0",
+    "route": "https://routing.openstreetmap.de/routed-car"
+  },
+  "properties": {
+    "mls-627250": {
+      "inputKey": "d7b0a84bb43d88059fc1",
+      "checkedAt": "2026-12-06T19:27:02+00:00",
+      "listingAcres": 10.2,
+      "listingPin": {
+        "lat": 31.1846,
+        "lng": -98.0023,
+        "source": "LandSearch \u00b7 MLS 627250",
+        "url": "https://www.landsearch.com/properties/3051-county-road-3270-kempner-tx-76539/5613348",
+        "note": "Agent warns against address-based Google Maps navigation. Confirm gate using broker directions."
+      },
+      "status": "attempted",
+      "parcel": {
+        "status": "unavailable",
+        "note": "ValueError: GIS API error: Requested operation is not supported by this service."
+      },
+      "route": {
+        "status": "estimated",
+        "miles": 56.6,
+        "minutes": 77,
+        "note": "OSRM estimate from public Cedar Park city reference to listing pin; not live traffic or private home."
+      },
+      "wells": {
+        "status": "unavailable",
+        "note": "ValueError: GIS API error: Unable to complete operation."
+      },
+      "flood": {
+        "status": "unavailable",
+        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+      },
+      "terrain": {
+        "status": "unavailable",
+        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+      },
+      "canopy": {
+        "status": "unavailable",
+        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+      },
+      "hydro": {
+        "status": "unavailable",
+        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+      }
+    },
+    "mls-4501980": {
+      "inputKey": "d813370fe0c2882a0be5",
+      "checkedAt": "2026-12-06T19:27:04+00:00",
+      "listingAcres": 10.02,
+      "listingPin": {
+        "lat": 30.696938,
+        "lng": -98.221107,
+        "source": "Land.com \u00b7 earlier CTXMLS 609246 for same 10.02-acre tract",
+        "url": "https://www.land.com/property/10.02-acres-in-burnet-county-texas/26798191/",
+        "note": "Earlier syndication uses an inconsistent ZIP code; confirm the lot 1 boundary and gate with the survey."
+      },
+      "status": "attempted",
+      "parcel": {
+        "status": "unavailable",
+        "note": "ValueError: GIS API error: Requested operation is not supported by this service."
+      },
+      "route": {
+        "status": "estimated",
+        "miles": 40.7,
+        "minutes": 60,
+        "note": "OSRM estimate from public Cedar Park city reference to listing pin; not live traffic or private home."
+      },
+      "wells": {
+        "status": "unavailable",
+        "note": "ValueError: GIS API error: Unable to complete operation."
+      },
+      "flood": {
+        "status": "unavailable",
+        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+      },
+      "terrain": {
+        "status": "unavailable",
+        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+      },
+      "canopy": {
+        "status": "unavailable",
+        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+      },
+      "hydro": {
+        "status": "unavailable",
+        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+      }
+    },
+    "mls-626398": {
+      "inputKey": "66719c879e5ff466ab82",
+      "checkedAt": "2026-12-06T19:27:05+00:00",
+      "listingAcres": 10.01,
+      "listingPin": {
+        "lat": 30.7097,
+        "lng": -97.2031,
+        "source": "LandSearch \u00b7 SMABOR 626398",
+        "url": "https://www.landsearch.com/properties/thorndale-tx-76577/5587400",
+        "note": "Approximately located by listing pin. This is part of a larger parent tract; confirm which surveyed 10.01-acre portion is offered."
+      },
+      "status": "attempted",
+      "parcel": {
+        "status": "unresolved",
+        "note": "No usable county/parcel ID; no parcel-wide metrics."
+      },
+      "route": {
+        "status": "estimated",
+        "miles": 46.2,
+        "minutes": 61,
+        "note": "OSRM estimate from public Cedar Park city reference to listing pin; not live traffic or private home."
+      },
+      "wells": {
+        "status": "unavailable",
+        "note": "ValueError: GIS API error: Unable to complete operation."
+      },
+      "flood": {
+        "status": "unavailable",
+        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+      },
+      "terrain": {
+        "status": "unavailable",
+        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+      },
+      "canopy": {
+        "status": "unavailable",
+        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+      },
+      "hydro": {
+        "status": "unavailable",
+        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+      }
+    },
+    "mls-8108081": {
+      "inputKey": "d73b72f6b3908f466140",
+      "checkedAt": "2026-12-06T19:27:06+00:00",
+      "listingAcres": 12.43,
+      "listingPin": {
+        "lat": 30.97553496,
+        "lng": -98.32514399,
+        "source": "Redfin \u00b7 MLS 8108081 listing map center",
+        "url": "https://www.redfin.com/TX/Lampasas/Lot-1-Bluestem-LN-76550/home/198838533",
+        "note": "Listing map center; confirm exact lot and road entrance. Syndicated county fields disagree (Burnet vs. Lampasas)."
+      },
+      "status": "attempted",
+      "parcel": {
+        "status": "unavailable",
+        "note": "ValueError: GIS API error: Requested operation is not supported by this service."
+      },
+      "route": {
+        "status": "estimated",
+        "miles": 55.0,
+        "minutes": 72,
+        "note": "OSRM estimate from public Cedar Park city reference to listing pin; not live traffic or private home."
+      },
+      "wells": {
+        "status": "unavailable",
+        "note": "ValueError: GIS API error: Unable to complete operation."
+      },
+      "flood": {
+        "status": "unavailable",
+        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+      },
+      "terrain": {
+        "status": "unavailable",
+        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+      },
+      "canopy": {
+        "status": "unavailable",
+        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+      },
+      "hydro": {
+        "status": "unavailable",
+        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+      }
+    },
+    "mls-620504": {
+      "inputKey": "dc1aa1314585ad44c9fa",
+      "checkedAt": "2026-12-06T19:27:07+00:00",
+      "listingAcres": 10,
+      "listingPin": {
+        "lat": 31.1269,
+        "lng": -98.039,
+        "source": "LandSearch \u00b7 SMABOR 620504",
+        "url": "https://www.landsearch.com/properties/2099-fm-2313-kempner-tx-76539/5432093",
+        "note": "Listing pin for the combined tracts; verify exact entrances and both parcel outlines."
+      },
+      "status": "attempted",
+      "parcel": {
+        "status": "unavailable",
+        "note": "ValueError: GIS API error: Requested operation is not supported by this service."
+      },
+      "route": {
+        "status": "estimated",
+        "miles": 53.9,
+        "minutes": 69,
+        "note": "OSRM estimate from public Cedar Park city reference to listing pin; not live traffic or private home."
+      },
+      "wells": {
+        "status": "unavailable",
+        "note": "ValueError: GIS API error: Unable to complete operation."
+      },
+      "flood": {
+        "status": "unavailable",
+        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+      },
+      "terrain": {
+        "status": "unavailable",
+        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+      },
+      "canopy": {
+        "status": "unavailable",
+        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+      },
+      "hydro": {
+        "status": "unavailable",
+        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+      }
+    },
+    "mls-6454122": {
+      "inputKey": "8a75245370d6d69bdfde",
+      "checkedAt": "2026-12-06T19:27:08+00:00",
+      "listingAcres": 10.1,
+      "listingPin": {
+        "lat": 30.021072,
+        "lng": -97.178576,
+        "source": "Redfin \u00b7 MLS 6454122 listing map center",
+        "url": "https://www.redfin.com/TX/Smithville/314-FM-2571-78957/home/172621343",
+        "note": "Advertised lot is carved from a larger tract. Listing pin does not establish the precise ten-acre boundary, river frontage length or safe building envelope."
+      },
+      "status": "attempted",
+      "parcel": {
+        "status": "unresolved",
+        "note": "No usable county/parcel ID; no parcel-wide metrics."
+      },
+      "route": {
+        "status": "estimated",
+        "miles": 62.7,
+        "minutes": 74,
+        "note": "OSRM estimate from public Cedar Park city reference to listing pin; not live traffic or private home."
+      },
+      "wells": {
+        "status": "unavailable",
+        "note": "ValueError: GIS API error: Unable to complete operation."
+      },
+      "flood": {
+        "status": "unavailable",
+        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+      },
+      "terrain": {
+        "status": "unavailable",
+        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+      },
+      "canopy": {
+        "status": "unavailable",
+        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+      },
+      "hydro": {
+        "status": "unavailable",
+        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+      }
+    },
+    "mls-602459": {
+      "inputKey": "ba8166611fd1e9c6957c",
+      "checkedAt": "2026-12-06T19:27:09+00:00",
+      "listingAcres": 10.1,
+      "listingPin": null,
+      "status": "attempted",
+      "parcel": {
+        "status": "unresolved",
+        "note": "No usable county/parcel ID; no parcel-wide metrics."
+      },
+      "route": {
+        "status": "unavailable",
+        "note": "Listing pin unavailable."
+      },
+      "wells": {
+        "status": "unavailable",
+        "note": "No reliable candidate location."
+      },
+      "flood": {
+        "status": "unavailable",
+        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+      },
+      "terrain": {
+        "status": "unavailable",
+        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+      },
+      "canopy": {
+        "status": "unavailable",
+        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+      },
+      "hydro": {
+        "status": "unavailable",
+        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+      }
+    },
+    "mls-8022483": {
+      "inputKey": "4c40c074d982048decc9",
+      "checkedAt": "2026-12-06T19:27:09+00:00",
+      "listingAcres": 10.07,
+      "listingPin": {
+        "lat": 30.15084,
+        "lng": -97.501,
+        "source": "EXIT Realty \u00b7 MLS 8022483 listing map center",
+        "url": "https://exitrealty.com/listing/kAsYOeA7Gj2i0eB5x-h9X/221-fawn-ridge-rd-cedar-creek-tx-78612",
+        "note": "Listing pin, not surveyed boundaries. Other records at the same street address may describe neighboring or parent parcels; use parcel 8731891 / tract 4."
+      },
+      "status": "attempted",
+      "parcel": {
+        "status": "unavailable",
+        "note": "ValueError: GIS API error: Requested operation is not supported by this service."
+      },
+      "route": {
+        "status": "estimated",
+        "miles": 37.6,
+        "minutes": 45,
+        "note": "OSRM estimate from public Cedar Park city reference to listing pin; not live traffic or private home."
+      },
+      "wells": {
+        "status": "unavailable",
+        "note": "ValueError: GIS API error: Unable to complete operation."
+      },
+      "flood": {
+        "status": "unavailable",
+        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+      },
+      "terrain": {
+        "status": "unavailable",
+        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+      },
+      "canopy": {
+        "status": "unavailable",
+        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+      },
+      "hydro": {
+        "status": "unavailable",
+        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+      }
+    },
+    "mls-8081558": {
+      "inputKey": "68226294dacc3ee07103",
+      "checkedAt": "2026-12-06T19:27:10+00:00",
+      "listingAcres": 10,
+      "listingPin": {
+        "lat": 31.0196,
+        "lng": -97.9172,
+        "source": "Texas Parcels \u00b7 parcel 36504",
+        "url": "https://www.texasparcels.com/land/tx/burnet-county/kempner-city/10-acres-in-burnet-1696348",
+        "note": "Approximate parcel location; verify broker survey and tract boundary."
+      },
+      "status": "attempted",
+      "parcel": {
+        "status": "unavailable",
+        "note": "ValueError: GIS API error: Requested operation is not supported by this service."
+      },
+      "route": {
+        "status": "estimated",
+        "miles": 40.4,
+        "minutes": 49,
+        "note": "OSRM estimate from public Cedar Park city reference to listing pin; not live traffic or private home."
+      },
+      "wells": {
+        "status": "unavailable",
+        "note": "ValueError: GIS API error: Unable to complete operation."
+      },
+      "flood": {
+        "status": "unavailable",
+        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+      },
+      "terrain": {
+        "status": "unavailable",
+        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+      },
+      "canopy": {
+        "status": "unavailable",
+        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+      },
+      "hydro": {
+        "status": "unavailable",
+        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+      }
+    },
+    "mls-606340": {
+      "inputKey": "0e1ac76d4aee91d6c94f",
+      "checkedAt": "2026-12-06T19:27:11+00:00",
+      "listingAcres": 10.5,
+      "listingPin": {
+        "lat": 31.1235,
+        "lng": -98.0988,
+        "source": "LandSearch \u00b7 MLS 606340",
+        "url": "https://www.landsearch.com/properties/770-private-rd-3447-kempner-tx-76539/5101170",
+        "note": "Listing pin for tract 70; confirm private-road entrance."
+      },
+      "status": "attempted",
+      "parcel": {
+        "status": "unavailable",
+        "note": "ValueError: GIS API error: Requested operation is not supported by this service."
+      },
+      "route": {
+        "status": "estimated",
+        "miles": 57.7,
+        "minutes": 70,
+        "note": "OSRM estimate from public Cedar Park city reference to listing pin; not live traffic or private home."
+      },
+      "wells": {
+        "status": "unavailable",
+        "note": "ValueError: GIS API error: Unable to complete operation."
+      },
+      "flood": {
+        "status": "unavailable",
+        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+      },
+      "terrain": {
+        "status": "unavailable",
+        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+      },
+      "canopy": {
+        "status": "unavailable",
+        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+      },
+      "hydro": {
+        "status": "unavailable",
+        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+      }
+    },
+    "mls-4490815": {
+      "inputKey": "5e7ac1d871648f1f6ee6",
+      "checkedAt": "2026-12-06T19:27:12+00:00",
+      "listingAcres": 14.072,
+      "listingPin": {
+        "lat": 30.7444,
+        "lng": -97.2084,
+        "source": "LandSearch \u00b7 MLS 4490815",
+        "url": "https://www.landsearch.com/properties/240-cummings-rd-thorndale-tx-76577/5364720",
+        "note": "Listing pin; confirm surveyed tract and gate."
+      },
+      "status": "attempted",
+      "parcel": {
+        "status": "unavailable",
+        "note": "ValueError: GIS API error: Requested operation is not supported by this service."
+      },
+      "route": {
+        "status": "estimated",
+        "miles": 49.2,
+        "minutes": 65,
+        "note": "OSRM estimate from public Cedar Park city reference to listing pin; not live traffic or private home."
+      },
+      "wells": {
+        "status": "unavailable",
+        "note": "ValueError: GIS API error: Unable to complete operation."
+      },
+      "flood": {
+        "status": "unavailable",
+        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+      },
+      "terrain": {
+        "status": "unavailable",
+        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+      },
+      "canopy": {
+        "status": "unavailable",
+        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+      },
+      "hydro": {
+        "status": "unavailable",
+        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+      }
+    },
+    "mls-179563": {
+      "inputKey": "30d4c42055f8c6bf32f8",
+      "checkedAt": "2026-12-06T19:27:13+00:00",
+      "listingAcres": 13.54,
+      "listingPin": {
+        "lat": 30.97,
+        "lng": -98.3178,
+        "source": "LandSearch \u00b7 MLS 179563",
+        "url": "https://www.landsearch.com/properties/119-county-road-107-lampasas-tx-76550/5602186",
+        "note": "Approximate listing pin for tract 7; verify survey and legal access."
+      },
+      "status": "attempted",
+      "parcel": {
+        "status": "unresolved",
+        "note": "No usable county/parcel ID; no parcel-wide metrics."
+      },
+      "route": {
+        "status": "estimated",
+        "miles": 53.5,
+        "minutes": 71,
+        "note": "OSRM estimate from public Cedar Park city reference to listing pin; not live traffic or private home."
+      },
+      "wells": {
+        "status": "unavailable",
+        "note": "ValueError: GIS API error: Unable to complete operation."
+      },
+      "flood": {
+        "status": "unavailable",
+        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+      },
+      "terrain": {
+        "status": "unavailable",
+        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+      },
+      "canopy": {
+        "status": "unavailable",
+        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+      },
+      "hydro": {
+        "status": "unavailable",
+        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+      }
+    },
+    "mls-582687": {
+      "inputKey": "14c9f1c8e5d7a6945049",
+      "checkedAt": "2026-12-06T19:27:13+00:00",
+      "listingAcres": 10.01,
+      "listingPin": {
+        "lat": 31.0499,
+        "lng": -98.0388,
+        "source": "LandSearch \u00b7 MLS 582687",
+        "url": "https://www.landsearch.com/properties/county-road-4390-kempner-tx-76539/4537562",
+        "note": "Listing pin for tract 5 in larger offering; confirm surveyed boundaries."
+      },
+      "status": "attempted",
+      "parcel": {
+        "status": "unresolved",
+        "note": "No usable county/parcel ID; no parcel-wide metrics."
+      },
+      "route": {
+        "status": "estimated",
+        "miles": 57.0,
+        "minutes": 70,
+        "note": "OSRM estimate from public Cedar Park city reference to listing pin; not live traffic or private home."
+      },
+      "wells": {
+        "status": "unavailable",
+        "note": "ValueError: GIS API error: Unable to complete operation."
+      },
+      "flood": {
+        "status": "unavailable",
+        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+      },
+      "terrain": {
+        "status": "unavailable",
+        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+      },
+      "canopy": {
+        "status": "unavailable",
+        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+      },
+      "hydro": {
+        "status": "unavailable",
+        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+      }
+    }
+  }
 }
