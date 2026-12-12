@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "candidateRunId": "2026-12-06-v3-east",
-  "generatedAt": "2026-12-06T20:56:03+00:00",
+  "candidateRunId": "2026-12-12-refresh",
+  "generatedAt": "2026-12-12T13:27:16+00:00",
   "sources": {
     "parcel": "https://feature.geographic.texas.gov/arcgis/rest/services/Parcels/stratmap_land_parcels_48_most_recent/MapServer/0",
     "flood": "https://hazards.fema.gov/arcgis/rest/services/public/NFHL/MapServer/28",
@@ -345,81 +345,136 @@
         "note": "Mapped surface features within 100 m; flowline is not frontage length and does not establish perennial flow, access or water rights."
       }
     },
-    "mls-6454122": {
-      "inputKey": "8a75245370d6d69bdfde",
-      "checkedAt": "2026-12-06T20:54:19+00:00",
-      "listingAcres": 10.1,
+    "mls-4017139": {
+      "inputKey": "0ead452b91170335f345",
+      "checkedAt": "2026-12-12T13:22:34+00:00",
+      "listingAcres": 14.5,
       "listingPin": {
-        "lat": 30.021072,
-        "lng": -97.178576,
-        "source": "Redfin \u00b7 MLS 6454122 listing map center",
-        "url": "https://www.redfin.com/TX/Smithville/314-FM-2571-78957/home/172621343",
-        "note": "Advertised lot is carved from a larger tract. Listing pin does not establish the precise ten-acre boundary, river frontage length or safe building envelope."
+        "lat": 30.750841,
+        "lng": -97.27543,
+        "source": "Zillow listing search point",
+        "url": "https://www.zillow.com/homedetails/520-County-Road-418a-Thorndale-TX-76577/2080937808_zpid",
+        "note": "Approximate listing pin; verify gate and survey."
       },
       "status": "attempted",
       "parcel": {
-        "status": "acreageMismatch",
-        "gisAcres": 24.35,
-        "listedAcres": 10.1,
-        "source": "https://maps.co.bastrop.tx.us/server/rest/services/Cadastral_BP/Bastrop_County_Parcels/FeatureServer/0",
+        "status": "matched",
+        "gisAcres": 14.57,
+        "listedAcres": 14.5,
+        "source": "https://feature.geographic.texas.gov/arcgis/rest/services/Parcels/stratmap_land_parcels_48_most_recent/MapServer/0",
         "records": [
           {
-            "prop_id": 22238,
-            "geo_id": null,
-            "legal_area": null,
+            "prop_id": "56413",
+            "geo_id": "S01150-000-14-00",
+            "legal_area": 14.5,
             "lgl_area_unit": null,
-            "tax_year": 2026,
-            "date_acq": null,
-            "land_value": null,
-            "imp_value": null,
-            "mkt_value": null
+            "tax_year": "2026",
+            "date_acq": "2026-06-01",
+            "land_value": 243600,
+            "imp_value": 12440,
+            "mkt_value": 256040
           }
         ],
-        "note": "Appraisal geometry differs materially from advertised acreage (possible parent tract or subdivision); no parcel-wide metrics."
+        "boundary": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                -97.27547064610106,
+                30.749187998723094
+              ],
+              [
+                -97.27646388276798,
+                30.74948531567812
+              ],
+              [
+                -97.27667037401078,
+                30.749527664937876
+              ],
+              [
+                -97.27689718963686,
+                30.749551358280943
+              ],
+              [
+                -97.27709632996566,
+                30.75242464669408
+              ],
+              [
+                -97.27447498218622,
+                30.751605901772376
+              ],
+              [
+                -97.27547064610106,
+                30.749187998723094
+              ]
+            ]
+          ]
+        },
+        "note": "Matched county appraisal ID(s) and acreage; appraisal geometry, not survey-grade."
       },
       "route": {
         "status": "estimated",
-        "miles": 62.7,
-        "minutes": 74,
+        "miles": 45.4,
+        "minutes": 68,
         "note": "OSRM estimate from public Cedar Park city reference to listing pin; not live traffic or private home."
       },
       "wells": {
         "status": "queried",
-        "basis": "approximate listing pin",
+        "basis": "parcel edge",
         "radiusMiles": 1,
-        "reportCount": 11,
-        "depthCount": 11,
-        "medianDepthFt": 260,
-        "minDepthFt": 30,
-        "maxDepthFt": 708,
-        "nearestMiles": 0.51,
+        "reportCount": 3,
+        "depthCount": 3,
+        "medianDepthFt": 39,
+        "minDepthFt": 36,
+        "maxDepthFt": 40,
+        "nearestMiles": 0.41,
         "reportIds": [
-          "41291",
-          "325580",
-          "559192",
-          "699110",
-          "631292",
-          "585944",
-          "441569",
-          "89589"
+          "693775",
+          "589479",
+          "206884"
         ],
         "note": "Submitted records since 2001, selected uses only; not a guarantee of active wells, yield, water quality or drilling permission."
       },
       "flood": {
-        "status": "unavailable",
-        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+        "status": "unmapped",
+        "coveragePct": 0.0,
+        "sfhaPct": null,
+        "mappedSfhaAcres": 0.0,
+        "mappedOutsideSfhaAcres": 0.0,
+        "floodwayAcres": null,
+        "moderateAcres": null,
+        "zones": [],
+        "sfhaGeometry": null,
+        "floodwayGeometry": null,
+        "note": "Only mapped classifications count. Outside SFHA is not flood-free; unmapped area remains unknown."
       },
       "terrain": {
-        "status": "unavailable",
-        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+        "status": "sampled",
+        "sampleCount": 179,
+        "sampleCoveragePct": 100.0,
+        "gridMeters": 18.1,
+        "minFt": 487,
+        "maxFt": 516,
+        "reliefFt": 30,
+        "slopeSamples": 129,
+        "slopeCoveragePct": 72.1,
+        "gentleSamplePct": 100.0,
+        "gentleOutsideSfhaSamplePct": null,
+        "note": "USGS elevation grid; slope is a central-difference screening estimate, gentle <=10% grade. Samples are not surveyed buildable acres."
       },
       "canopy": {
         "status": "unavailable",
-        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+        "note": "ReadTimeout: HTTPSConnectionPool(host='imagery.geoplatform.gov', port=443): Read timed out. (read timeout=35)"
       },
       "hydro": {
-        "status": "unavailable",
-        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+        "status": "queried",
+        "mappedFlowlineFt": 0,
+        "mappedWaterbodyAcres": 0.0,
+        "nearestMappedWaterFt": 39,
+        "names": [],
+        "flowGeometry": null,
+        "waterGeometry": null,
+        "note": "Mapped surface features within 100 m; flowline is not frontage length and does not establish perennial flow, access or water rights."
       }
     },
     "mls-7775127": {
@@ -557,272 +612,81 @@
         "note": "Mapped surface features within 100 m; flowline is not frontage length and does not establish perennial flow, access or water rights."
       }
     },
-    "mls-1522330": {
-      "inputKey": "82b92b0189637d73fbf8",
-      "checkedAt": "2026-12-06T20:54:49+00:00",
-      "listingAcres": 15,
+    "mls-6454122": {
+      "inputKey": "8a75245370d6d69bdfde",
+      "checkedAt": "2026-12-12T13:23:42+00:00",
+      "listingAcres": 10.1,
       "listingPin": {
-        "lat": 30.210302,
-        "lng": -97.2729,
-        "source": "Zillow listing pin",
-        "url": "https://www.zillow.com/homedetails/242-Cody-Ln-Bastrop-TX-78602/84370738_zpid/",
-        "note": "Approximate listing or parcel map point; verify exact gate and offered boundaries."
+        "lat": 30.021072,
+        "lng": -97.178576,
+        "source": "Redfin \u00b7 MLS 6454122 listing map center",
+        "url": "https://www.redfin.com/TX/Smithville/314-FM-2571-78957/home/172621343",
+        "note": "Advertised lot is carved from a larger tract. Listing pin does not establish the precise ten-acre boundary, river frontage length or safe building envelope."
       },
       "status": "attempted",
       "parcel": {
-        "status": "matched",
-        "gisAcres": 15.32,
-        "listedAcres": 15,
-        "source": "https://maps.co.bastrop.tx.us/server/rest/services/Cadastral_BP/Bastrop_County_Parcels/FeatureServer/0",
+        "status": "acreageMismatch",
+        "gisAcres": 24.35,
+        "listedAcres": 10.1,
+        "source": "https://feature.geographic.texas.gov/arcgis/rest/services/Parcels/stratmap_land_parcels_48_most_recent/MapServer/0",
         "records": [
           {
-            "prop_id": 24165,
-            "geo_id": null,
-            "legal_area": null,
+            "prop_id": "22238",
+            "geo_id": "R22238",
+            "legal_area": 24.333,
             "lgl_area_unit": null,
-            "tax_year": 2026,
-            "date_acq": null,
-            "land_value": null,
-            "imp_value": null,
-            "mkt_value": null
+            "tax_year": "2026",
+            "date_acq": "2026-03-01",
+            "land_value": 753684,
+            "imp_value": 4020,
+            "mkt_value": 757704
           }
         ],
-        "boundary": {
-          "type": "Polygon",
-          "coordinates": [
-            [
-              [
-                -97.27235025238323,
-                30.207985834018896
-              ],
-              [
-                -97.27393156497659,
-                30.209343173649565
-              ],
-              [
-                -97.27446108656336,
-                30.209848284393814
-              ],
-              [
-                -97.27438907032588,
-                30.21016369099116
-              ],
-              [
-                -97.27398790943566,
-                30.211630339207645
-              ],
-              [
-                -97.27165410270047,
-                30.209734377111864
-              ],
-              [
-                -97.27102350698648,
-                30.209196677808606
-              ],
-              [
-                -97.27235025238323,
-                30.207985834018896
-              ]
-            ]
-          ]
-        },
-        "note": "Matched county appraisal ID(s) and acreage; appraisal geometry, not survey-grade."
+        "note": "Appraisal geometry differs materially from advertised acreage (possible parent tract or subdivision); no parcel-wide metrics."
       },
       "route": {
         "status": "estimated",
-        "miles": 51.7,
-        "minutes": 73,
+        "miles": 62.7,
+        "minutes": 74,
         "note": "OSRM estimate from public Cedar Park city reference to listing pin; not live traffic or private home."
       },
       "wells": {
         "status": "queried",
-        "basis": "parcel edge",
+        "basis": "approximate listing pin",
         "radiusMiles": 1,
-        "reportCount": 26,
-        "depthCount": 26,
-        "medianDepthFt": 560,
-        "minDepthFt": 200,
-        "maxDepthFt": 640,
-        "nearestMiles": 0.29,
+        "reportCount": 11,
+        "depthCount": 11,
+        "medianDepthFt": 260,
+        "minDepthFt": 30,
+        "maxDepthFt": 708,
+        "nearestMiles": 0.51,
         "reportIds": [
-          "577586",
-          "582114",
-          "360064",
-          "688623",
-          "678003",
-          "516765",
-          "130165",
-          "278988"
+          "41291",
+          "325580",
+          "559192",
+          "699110",
+          "631292",
+          "585944",
+          "441569",
+          "89589"
         ],
         "note": "Submitted records since 2001, selected uses only; not a guarantee of active wells, yield, water quality or drilling permission."
       },
       "flood": {
-        "status": "complete",
-        "coveragePct": 100,
-        "sfhaPct": 67.2,
-        "mappedSfhaAcres": 10.3,
-        "mappedOutsideSfhaAcres": 5.03,
-        "floodwayAcres": 0.0,
-        "moderateAcres": 0.0,
-        "zones": [
-          "A",
-          "X \u2014 AREA OF MINIMAL FLOOD HAZARD"
-        ],
-        "sfhaGeometry": {
-          "type": "Polygon",
-          "coordinates": [
-            [
-              [
-                -97.27235025238323,
-                30.207985834018896
-              ],
-              [
-                -97.27398496643063,
-                30.209395044868145
-              ],
-              [
-                -97.27390681009572,
-                30.209473082284237
-              ],
-              [
-                -97.27385519587358,
-                30.20955050362074
-              ],
-              [
-                -97.27385370546911,
-                30.209630592759904
-              ],
-              [
-                -97.27377518531574,
-                30.20965851761595
-              ],
-              [
-                -97.27375039713174,
-                30.20972260385839
-              ],
-              [
-                -97.2737229424512,
-                30.209752490603197
-              ],
-              [
-                -97.27370411720679,
-                30.2097524906039
-              ],
-              [
-                -97.27369595925286,
-                30.209778297715744
-              ],
-              [
-                -97.2728989929373,
-                30.210344723570735
-              ],
-              [
-                -97.27284871196811,
-                30.21053839543473
-              ],
-              [
-                -97.27286259712781,
-                30.210603737652438
-              ],
-              [
-                -97.27301646608102,
-                30.210841162496276
-              ],
-              [
-                -97.27165410270047,
-                30.209734377111864
-              ],
-              [
-                -97.27102350698648,
-                30.209196677808606
-              ],
-              [
-                -97.27235025238323,
-                30.207985834018896
-              ]
-            ]
-          ]
-        },
-        "floodwayGeometry": null,
-        "note": "Only mapped classifications count. Outside SFHA is not flood-free; unmapped area remains unknown."
+        "status": "unavailable",
+        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
       },
       "terrain": {
-        "status": "sampled",
-        "sampleCount": 182,
-        "sampleCoveragePct": 100.0,
-        "gridMeters": 18.6,
-        "minFt": 437,
-        "maxFt": 462,
-        "reliefFt": 25,
-        "slopeSamples": 139,
-        "slopeCoveragePct": 76.4,
-        "gentleSamplePct": 100.0,
-        "gentleOutsideSfhaSamplePct": 30.2,
-        "note": "USGS elevation grid; slope is a central-difference screening estimate, gentle <=10% grade. Samples are not surveyed buildable acres."
+        "status": "unavailable",
+        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
       },
       "canopy": {
-        "status": "sampled",
-        "year": 2025,
-        "sampleCount": 182,
-        "coveragePct": 100.0,
-        "meanPct": 51.6,
-        "note": "30 m modeled canopy; not individual trees or a survey."
+        "status": "unavailable",
+        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
       },
       "hydro": {
-        "status": "queried",
-        "mappedFlowlineFt": 618,
-        "mappedWaterbodyAcres": 0.0,
-        "nearestMappedWaterFt": 0,
-        "names": [
-          "Piney Creek"
-        ],
-        "flowGeometry": {
-          "type": "LineString",
-          "coordinates": [
-            [
-              -97.27142021278516,
-              30.20953494384828
-            ],
-            [
-              -97.27147713160659,
-              30.209471907317525
-            ],
-            [
-              -97.27158459886066,
-              30.209438906871693
-            ],
-            [
-              -97.27188859863429,
-              30.209433641114643
-            ],
-            [
-              -97.27200893155982,
-              30.209400641432275
-            ],
-            [
-              -97.27223699853913,
-              30.209070706881786
-            ],
-            [
-              -97.27225599880569,
-              30.209015706943443
-            ],
-            [
-              -97.27224973215826,
-              30.208971706660073
-            ],
-            [
-              -97.2720725987573,
-              30.208586706834957
-            ],
-            [
-              -97.27191032270572,
-              30.20838733738889
-            ]
-          ]
-        },
-        "waterGeometry": null,
-        "note": "Mapped surface features within 100 m; flowline is not frontage length and does not establish perennial flow, access or water rights."
+        "status": "unavailable",
+        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
       }
     },
     "mls-4650541": {
@@ -1046,157 +910,117 @@
         "note": "Mapped surface features within 100 m; flowline is not frontage length and does not establish perennial flow, access or water rights."
       }
     },
-    "mls-4453665": {
-      "inputKey": "f3a66c21616fd3390961",
-      "checkedAt": "2026-12-06T20:55:33+00:00",
-      "listingAcres": 13.376,
+    "mls-8400919": {
+      "inputKey": "4b835fac8f43a94d0d68",
+      "checkedAt": "2026-12-12T13:24:09+00:00",
+      "listingAcres": 13,
       "listingPin": {
-        "lat": 30.9182,
-        "lng": -96.8315,
-        "source": "Texas Parcels \u00b7 parcel 61826",
-        "url": "https://www.texasparcels.com/land/tx/milam-county/cameron-city/13-38-acres-in-milam-9591217",
+        "lat": 30.366222,
+        "lng": -97.32323,
+        "source": "Zillow listing pin for tract 1",
+        "url": "https://www.zillow.com/homedetails/Fm-3000-Tract-1-Elgin-TX-78621/454893632_zpid/",
         "note": "Approximate listing or parcel map point; verify exact gate and offered boundaries."
       },
       "status": "attempted",
       "parcel": {
-        "status": "matched",
-        "gisAcres": 13.31,
-        "listedAcres": 13.376,
-        "source": "https://feature.geographic.texas.gov/arcgis/rest/services/Parcels/stratmap_land_parcels_48_most_recent/MapServer/0",
-        "records": [
-          {
-            "prop_id": "61826",
-            "geo_id": "S14240-000-08-01",
-            "legal_area": 13.376,
-            "lgl_area_unit": null,
-            "tax_year": "2026",
-            "date_acq": "2026-06-01",
-            "land_value": 210670,
-            "imp_value": 0,
-            "mkt_value": 210670
-          }
-        ],
-        "boundary": {
-          "type": "Polygon",
-          "coordinates": [
-            [
-              [
-                -96.83075776026928,
-                30.919700663645774
-              ],
-              [
-                -96.82969107824303,
-                30.918201311874878
-              ],
-              [
-                -96.83234051095152,
-                30.916811754347048
-              ],
-              [
-                -96.83322319734634,
-                30.918045906903078
-              ],
-              [
-                -96.83217980144887,
-                30.918593154776268
-              ],
-              [
-                -96.83236792394072,
-                30.918856183263355
-              ],
-              [
-                -96.83075776026928,
-                30.919700663645774
-              ]
-            ]
-          ]
-        },
-        "note": "Matched county appraisal ID(s) and acreage; appraisal geometry, not survey-grade."
+        "status": "unresolved",
+        "note": "No usable county/parcel ID; no parcel-wide metrics."
       },
       "route": {
         "status": "estimated",
-        "miles": 80.6,
-        "minutes": 109,
+        "miles": 39.2,
+        "minutes": 53,
         "note": "OSRM estimate from public Cedar Park city reference to listing pin; not live traffic or private home."
       },
       "wells": {
         "status": "queried",
-        "basis": "parcel edge",
+        "basis": "approximate listing pin",
         "radiusMiles": 1,
-        "reportCount": 10,
-        "depthCount": 10,
-        "medianDepthFt": 340,
-        "minDepthFt": 121,
-        "maxDepthFt": 405,
-        "nearestMiles": 0.19,
+        "reportCount": 12,
+        "depthCount": 12,
+        "medianDepthFt": 200,
+        "minDepthFt": 55,
+        "maxDepthFt": 500,
+        "nearestMiles": 0.22,
         "reportIds": [
-          "540747",
-          "382319",
-          "345155",
-          "272019",
-          "477087",
-          "577774",
-          "181899",
-          "267422"
+          "596326",
+          "401225",
+          "351637",
+          "160567",
+          "722903",
+          "119193",
+          "308194",
+          "73675"
         ],
         "note": "Submitted records since 2001, selected uses only; not a guarantee of active wells, yield, water quality or drilling permission."
       },
       "flood": {
-        "status": "unmapped",
-        "coveragePct": 0.0,
-        "sfhaPct": null,
-        "mappedSfhaAcres": 0.0,
-        "mappedOutsideSfhaAcres": 0.0,
-        "floodwayAcres": null,
-        "moderateAcres": null,
-        "zones": [],
-        "sfhaGeometry": null,
-        "floodwayGeometry": null,
-        "note": "Only mapped classifications count. Outside SFHA is not flood-free; unmapped area remains unknown."
+        "status": "unavailable",
+        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
       },
       "terrain": {
-        "status": "sampled",
-        "sampleCount": 179,
-        "sampleCoveragePct": 100.0,
-        "gridMeters": 17.3,
-        "minFt": 372,
-        "maxFt": 386,
-        "reliefFt": 15,
-        "slopeSamples": 135,
-        "slopeCoveragePct": 75.4,
-        "gentleSamplePct": 100.0,
-        "gentleOutsideSfhaSamplePct": null,
-        "note": "USGS elevation grid; slope is a central-difference screening estimate, gentle <=10% grade. Samples are not surveyed buildable acres."
+        "status": "unavailable",
+        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
       },
       "canopy": {
-        "status": "sampled",
-        "year": 2025,
-        "sampleCount": 179,
-        "coveragePct": 100.0,
-        "meanPct": 36.8,
-        "note": "30 m modeled canopy; not individual trees or a survey."
+        "status": "unavailable",
+        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
       },
       "hydro": {
+        "status": "unavailable",
+        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+      }
+    },
+    "mls-5717660": {
+      "inputKey": "37886676aa45644877e9",
+      "checkedAt": "2026-12-12T13:24:26+00:00",
+      "listingAcres": 10.01,
+      "listingPin": {
+        "lat": 30.516848,
+        "lng": -97.27238,
+        "source": "Zillow listing pin",
+        "url": "https://www.zillow.com/homedetails/550-County-Road-471-Thrall-TX-76578/29521049_zpid/",
+        "note": "Approximate listing or parcel map point; verify exact gate and offered boundaries."
+      },
+      "status": "attempted",
+      "parcel": {
+        "status": "unresolved",
+        "note": "Missing or ambiguous appraisal parcel ID match; no parcel-wide metrics."
+      },
+      "route": {
+        "status": "estimated",
+        "miles": 42.5,
+        "minutes": 58,
+        "note": "OSRM estimate from public Cedar Park city reference to listing pin; not live traffic or private home."
+      },
+      "wells": {
         "status": "queried",
-        "mappedFlowlineFt": 338,
-        "mappedWaterbodyAcres": 0.0,
-        "nearestMappedWaterFt": 0,
-        "names": [],
-        "flowGeometry": {
-          "type": "LineString",
-          "coordinates": [
-            [
-              -96.8320082573656,
-              30.918068862001988
-            ],
-            [
-              -96.83151661988276,
-              30.917243873759915
-            ]
-          ]
-        },
-        "waterGeometry": null,
-        "note": "Mapped surface features within 100 m; flowline is not frontage length and does not establish perennial flow, access or water rights."
+        "basis": "approximate listing pin",
+        "radiusMiles": 1,
+        "reportCount": 0,
+        "depthCount": 0,
+        "medianDepthFt": null,
+        "minDepthFt": null,
+        "maxDepthFt": null,
+        "nearestMiles": null,
+        "reportIds": [],
+        "note": "Submitted records since 2001, selected uses only; not a guarantee of active wells, yield, water quality or drilling permission."
+      },
+      "flood": {
+        "status": "unavailable",
+        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+      },
+      "terrain": {
+        "status": "unavailable",
+        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+      },
+      "canopy": {
+        "status": "unavailable",
+        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+      },
+      "hydro": {
+        "status": "unavailable",
+        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
       }
     },
     "mls-8022483": {
@@ -1707,7 +1531,7 @@
     },
     "mls-8108081": {
       "inputKey": "d73b72f6b3908f466140",
-      "checkedAt": "2026-12-06T20:55:53+00:00",
+      "checkedAt": "2026-12-12T13:24:44+00:00",
       "listingAcres": 12.43,
       "listingPin": {
         "lat": 30.97553496,
@@ -1915,119 +1739,6 @@
         "note": "Mapped surface features within 100 m; flowline is not frontage length and does not establish perennial flow, access or water rights."
       }
     },
-    "mls-8400919": {
-      "inputKey": "4b835fac8f43a94d0d68",
-      "checkedAt": "2026-12-06T20:55:55+00:00",
-      "listingAcres": 13,
-      "listingPin": {
-        "lat": 30.366222,
-        "lng": -97.32323,
-        "source": "Zillow listing pin for tract 1",
-        "url": "https://www.zillow.com/homedetails/Fm-3000-Tract-1-Elgin-TX-78621/454893632_zpid/",
-        "note": "Approximate listing or parcel map point; verify exact gate and offered boundaries."
-      },
-      "status": "attempted",
-      "parcel": {
-        "status": "unresolved",
-        "note": "No usable county/parcel ID; no parcel-wide metrics."
-      },
-      "route": {
-        "status": "estimated",
-        "miles": 39.2,
-        "minutes": 53,
-        "note": "OSRM estimate from public Cedar Park city reference to listing pin; not live traffic or private home."
-      },
-      "wells": {
-        "status": "queried",
-        "basis": "approximate listing pin",
-        "radiusMiles": 1,
-        "reportCount": 12,
-        "depthCount": 12,
-        "medianDepthFt": 200,
-        "minDepthFt": 55,
-        "maxDepthFt": 500,
-        "nearestMiles": 0.22,
-        "reportIds": [
-          "596326",
-          "401225",
-          "351637",
-          "160567",
-          "722903",
-          "119193",
-          "308194",
-          "73675"
-        ],
-        "note": "Submitted records since 2001, selected uses only; not a guarantee of active wells, yield, water quality or drilling permission."
-      },
-      "flood": {
-        "status": "unavailable",
-        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
-      },
-      "terrain": {
-        "status": "unavailable",
-        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
-      },
-      "canopy": {
-        "status": "unavailable",
-        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
-      },
-      "hydro": {
-        "status": "unavailable",
-        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
-      }
-    },
-    "mls-5717660": {
-      "inputKey": "37886676aa45644877e9",
-      "checkedAt": "2026-12-06T20:55:56+00:00",
-      "listingAcres": 10.01,
-      "listingPin": {
-        "lat": 30.516848,
-        "lng": -97.27238,
-        "source": "Zillow listing pin",
-        "url": "https://www.zillow.com/homedetails/550-County-Road-471-Thrall-TX-76578/29521049_zpid/",
-        "note": "Approximate listing or parcel map point; verify exact gate and offered boundaries."
-      },
-      "status": "attempted",
-      "parcel": {
-        "status": "unresolved",
-        "note": "Missing or ambiguous appraisal parcel ID match; no parcel-wide metrics."
-      },
-      "route": {
-        "status": "estimated",
-        "miles": 42.5,
-        "minutes": 58,
-        "note": "OSRM estimate from public Cedar Park city reference to listing pin; not live traffic or private home."
-      },
-      "wells": {
-        "status": "queried",
-        "basis": "approximate listing pin",
-        "radiusMiles": 1,
-        "reportCount": 0,
-        "depthCount": 0,
-        "medianDepthFt": null,
-        "minDepthFt": null,
-        "maxDepthFt": null,
-        "nearestMiles": null,
-        "reportIds": [],
-        "note": "Submitted records since 2001, selected uses only; not a guarantee of active wells, yield, water quality or drilling permission."
-      },
-      "flood": {
-        "status": "unavailable",
-        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
-      },
-      "terrain": {
-        "status": "unavailable",
-        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
-      },
-      "canopy": {
-        "status": "unavailable",
-        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
-      },
-      "hydro": {
-        "status": "unavailable",
-        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
-      }
-    },
     "mls-606340": {
       "inputKey": "0e1ac76d4aee91d6c94f",
       "checkedAt": "2026-12-06T19:32:54+00:00",
@@ -2188,10 +1899,178 @@
         "note": "Mapped surface features within 100 m; flowline is not frontage length and does not establish perennial flow, access or water rights."
       }
     },
+    "mls-8219985": {
+      "inputKey": "d7c3fdbd05ff8fafb854",
+      "checkedAt": "2026-12-12T13:25:02+00:00",
+      "listingAcres": 25,
+      "listingPin": {
+        "lat": 30.4048,
+        "lng": -97.2214,
+        "source": "LandSearch listing coordinates",
+        "url": "https://www.landsearch.com/properties/county-road-304-lexington-tx-78947/4893497",
+        "note": "Approximate listing pin; verify gate and survey."
+      },
+      "status": "attempted",
+      "parcel": {
+        "status": "acreageMismatch",
+        "gisAcres": 27.54,
+        "listedAcres": 25,
+        "source": "https://feature.geographic.texas.gov/arcgis/rest/services/Parcels/stratmap_land_parcels_48_most_recent/MapServer/0",
+        "records": [
+          {
+            "prop_id": "13998",
+            "geo_id": null,
+            "legal_area": 25,
+            "lgl_area_unit": null,
+            "tax_year": "2026",
+            "date_acq": "2026-03-01",
+            "land_value": 620830,
+            "imp_value": 0,
+            "mkt_value": 620830
+          }
+        ],
+        "note": "Appraisal geometry differs materially from advertised acreage (possible parent tract or subdivision); no parcel-wide metrics."
+      },
+      "route": {
+        "status": "estimated",
+        "miles": 49.9,
+        "minutes": 68,
+        "note": "OSRM estimate from public Cedar Park city reference to listing pin; not live traffic or private home."
+      },
+      "wells": {
+        "status": "queried",
+        "basis": "approximate listing pin",
+        "radiusMiles": 1,
+        "reportCount": 6,
+        "depthCount": 6,
+        "medianDepthFt": 410,
+        "minDepthFt": 360,
+        "maxDepthFt": 450,
+        "nearestMiles": 0.61,
+        "reportIds": [
+          "457939",
+          "278270",
+          "278275",
+          "278273",
+          "513540",
+          "436128"
+        ],
+        "note": "Submitted records since 2001, selected uses only; not a guarantee of active wells, yield, water quality or drilling permission."
+      },
+      "flood": {
+        "status": "unavailable",
+        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+      },
+      "terrain": {
+        "status": "unavailable",
+        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+      },
+      "canopy": {
+        "status": "unavailable",
+        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+      },
+      "hydro": {
+        "status": "unavailable",
+        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+      }
+    },
     "mls-602459": {
       "inputKey": "ba8166611fd1e9c6957c",
-      "checkedAt": "2026-12-06T20:55:57+00:00",
+      "checkedAt": "2026-12-12T13:25:20+00:00",
       "listingAcres": 10.1,
+      "listingPin": null,
+      "status": "attempted",
+      "parcel": {
+        "status": "unresolved",
+        "note": "No listing pin for map identification. Request surveyed tract coordinates and CAD IDs."
+      },
+      "route": {
+        "status": "unavailable",
+        "note": "Listing pin unavailable."
+      },
+      "wells": {
+        "status": "unavailable",
+        "note": "No reliable candidate location."
+      },
+      "flood": {
+        "status": "unavailable",
+        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+      },
+      "terrain": {
+        "status": "unavailable",
+        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+      },
+      "canopy": {
+        "status": "unavailable",
+        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+      },
+      "hydro": {
+        "status": "unavailable",
+        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+      }
+    },
+    "mls-631425": {
+      "inputKey": "700ebffcfe6f0d2c9af0",
+      "checkedAt": "2026-12-12T13:25:20+00:00",
+      "listingAcres": 11.4,
+      "listingPin": {
+        "lat": 29.938845,
+        "lng": -97.44516,
+        "source": "Zillow listing search point",
+        "url": "https://www.zillow.com/homedetails/Pettytown-Rd-1-Red-Rock-TX-78662/466978837_zpid",
+        "note": "Approximate listing pin; verify gate and survey."
+      },
+      "status": "attempted",
+      "parcel": {
+        "status": "unresolved",
+        "note": "Missing or ambiguous appraisal parcel ID match; no parcel-wide metrics."
+      },
+      "route": {
+        "status": "estimated",
+        "miles": 59.1,
+        "minutes": 73,
+        "note": "OSRM estimate from public Cedar Park city reference to listing pin; not live traffic or private home."
+      },
+      "wells": {
+        "status": "queried",
+        "basis": "approximate listing pin",
+        "radiusMiles": 1,
+        "reportCount": 5,
+        "depthCount": 5,
+        "medianDepthFt": 400,
+        "minDepthFt": 320,
+        "maxDepthFt": 860,
+        "nearestMiles": 0.45,
+        "reportIds": [
+          "676297",
+          "614598",
+          "733843",
+          "676248",
+          "524220"
+        ],
+        "note": "Submitted records since 2001, selected uses only; not a guarantee of active wells, yield, water quality or drilling permission."
+      },
+      "flood": {
+        "status": "unavailable",
+        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+      },
+      "terrain": {
+        "status": "unavailable",
+        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+      },
+      "canopy": {
+        "status": "unavailable",
+        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+      },
+      "hydro": {
+        "status": "unavailable",
+        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+      }
+    },
+    "mls-6023805": {
+      "inputKey": "242c3c72695a4a5b440a",
+      "checkedAt": "2026-12-12T13:25:38+00:00",
+      "listingAcres": 10.01,
       "listingPin": null,
       "status": "attempted",
       "parcel": {
@@ -2225,7 +2104,7 @@
     },
     "mls-4501980": {
       "inputKey": "d813370fe0c2882a0be5",
-      "checkedAt": "2026-12-06T20:55:57+00:00",
+      "checkedAt": "2026-12-12T13:25:46+00:00",
       "listingAcres": 10.02,
       "listingPin": {
         "lat": 30.696938,
@@ -2300,9 +2179,70 @@
         "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
       }
     },
+    "mls-6675364": {
+      "inputKey": "48b320b02e4ac320a5ee",
+      "checkedAt": "2026-12-12T13:26:04+00:00",
+      "listingAcres": 10.01,
+      "listingPin": {
+        "lat": 30.43981,
+        "lng": -97.2137,
+        "source": "Zillow listing pin for Oakview Lane; verify lot 36",
+        "url": "https://www.zillow.com/homedetails/Oakview-Ln-Thrall-TX-76578/2054345019_zpid/",
+        "note": "Approximate listing or parcel map point; verify exact gate and offered boundaries."
+      },
+      "status": "attempted",
+      "parcel": {
+        "status": "unresolved",
+        "note": "Missing or ambiguous appraisal parcel ID match; no parcel-wide metrics."
+      },
+      "route": {
+        "status": "estimated",
+        "miles": 51.0,
+        "minutes": 72,
+        "note": "OSRM estimate from public Cedar Park city reference to listing pin; not live traffic or private home."
+      },
+      "wells": {
+        "status": "queried",
+        "basis": "approximate listing pin",
+        "radiusMiles": 1,
+        "reportCount": 14,
+        "depthCount": 14,
+        "medianDepthFt": 240,
+        "minDepthFt": 180,
+        "maxDepthFt": 400,
+        "nearestMiles": 0.4,
+        "reportIds": [
+          "457946",
+          "2816",
+          "606771",
+          "67660",
+          "633356",
+          "708542",
+          "2780",
+          "53283"
+        ],
+        "note": "Submitted records since 2001, selected uses only; not a guarantee of active wells, yield, water quality or drilling permission."
+      },
+      "flood": {
+        "status": "unavailable",
+        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+      },
+      "terrain": {
+        "status": "unavailable",
+        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+      },
+      "canopy": {
+        "status": "unavailable",
+        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+      },
+      "hydro": {
+        "status": "unavailable",
+        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+      }
+    },
     "mls-582687": {
       "inputKey": "14c9f1c8e5d7a6945049",
-      "checkedAt": "2026-12-06T20:55:58+00:00",
+      "checkedAt": "2026-12-12T13:26:22+00:00",
       "listingAcres": 10.01,
       "listingPin": {
         "lat": 31.0499,
@@ -2370,70 +2310,430 @@
         "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
       }
     },
-    "mls-6675364": {
-      "inputKey": "48b320b02e4ac320a5ee",
-      "checkedAt": "2026-12-06T20:55:59+00:00",
-      "listingAcres": 10.01,
+    "mls-1522330": {
+      "inputKey": "82b92b0189637d73fbf8",
+      "checkedAt": "2026-12-06T20:54:49+00:00",
+      "listingAcres": 15,
       "listingPin": {
-        "lat": 30.43981,
-        "lng": -97.2137,
-        "source": "Zillow listing pin for Oakview Lane; verify lot 36",
-        "url": "https://www.zillow.com/homedetails/Oakview-Ln-Thrall-TX-76578/2054345019_zpid/",
+        "lat": 30.210302,
+        "lng": -97.2729,
+        "source": "Zillow listing pin",
+        "url": "https://www.zillow.com/homedetails/242-Cody-Ln-Bastrop-TX-78602/84370738_zpid/",
         "note": "Approximate listing or parcel map point; verify exact gate and offered boundaries."
       },
       "status": "attempted",
       "parcel": {
-        "status": "unresolved",
-        "note": "Missing or ambiguous appraisal parcel ID match; no parcel-wide metrics."
+        "status": "matched",
+        "gisAcres": 15.32,
+        "listedAcres": 15,
+        "source": "https://maps.co.bastrop.tx.us/server/rest/services/Cadastral_BP/Bastrop_County_Parcels/FeatureServer/0",
+        "records": [
+          {
+            "prop_id": 24165,
+            "geo_id": null,
+            "legal_area": null,
+            "lgl_area_unit": null,
+            "tax_year": 2026,
+            "date_acq": null,
+            "land_value": null,
+            "imp_value": null,
+            "mkt_value": null
+          }
+        ],
+        "boundary": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                -97.27235025238323,
+                30.207985834018896
+              ],
+              [
+                -97.27393156497659,
+                30.209343173649565
+              ],
+              [
+                -97.27446108656336,
+                30.209848284393814
+              ],
+              [
+                -97.27438907032588,
+                30.21016369099116
+              ],
+              [
+                -97.27398790943566,
+                30.211630339207645
+              ],
+              [
+                -97.27165410270047,
+                30.209734377111864
+              ],
+              [
+                -97.27102350698648,
+                30.209196677808606
+              ],
+              [
+                -97.27235025238323,
+                30.207985834018896
+              ]
+            ]
+          ]
+        },
+        "note": "Matched county appraisal ID(s) and acreage; appraisal geometry, not survey-grade."
       },
       "route": {
         "status": "estimated",
-        "miles": 51.0,
-        "minutes": 72,
+        "miles": 51.7,
+        "minutes": 73,
         "note": "OSRM estimate from public Cedar Park city reference to listing pin; not live traffic or private home."
       },
       "wells": {
         "status": "queried",
-        "basis": "approximate listing pin",
+        "basis": "parcel edge",
         "radiusMiles": 1,
-        "reportCount": 14,
-        "depthCount": 14,
-        "medianDepthFt": 240,
-        "minDepthFt": 180,
-        "maxDepthFt": 400,
-        "nearestMiles": 0.4,
+        "reportCount": 26,
+        "depthCount": 26,
+        "medianDepthFt": 560,
+        "minDepthFt": 200,
+        "maxDepthFt": 640,
+        "nearestMiles": 0.29,
         "reportIds": [
-          "457946",
-          "2816",
-          "606771",
-          "67660",
-          "633356",
-          "708542",
-          "2780",
-          "53283"
+          "577586",
+          "582114",
+          "360064",
+          "688623",
+          "678003",
+          "516765",
+          "130165",
+          "278988"
         ],
         "note": "Submitted records since 2001, selected uses only; not a guarantee of active wells, yield, water quality or drilling permission."
       },
       "flood": {
-        "status": "unavailable",
-        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+        "status": "complete",
+        "coveragePct": 100,
+        "sfhaPct": 67.2,
+        "mappedSfhaAcres": 10.3,
+        "mappedOutsideSfhaAcres": 5.03,
+        "floodwayAcres": 0.0,
+        "moderateAcres": 0.0,
+        "zones": [
+          "A",
+          "X \u2014 AREA OF MINIMAL FLOOD HAZARD"
+        ],
+        "sfhaGeometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                -97.27235025238323,
+                30.207985834018896
+              ],
+              [
+                -97.27398496643063,
+                30.209395044868145
+              ],
+              [
+                -97.27390681009572,
+                30.209473082284237
+              ],
+              [
+                -97.27385519587358,
+                30.20955050362074
+              ],
+              [
+                -97.27385370546911,
+                30.209630592759904
+              ],
+              [
+                -97.27377518531574,
+                30.20965851761595
+              ],
+              [
+                -97.27375039713174,
+                30.20972260385839
+              ],
+              [
+                -97.2737229424512,
+                30.209752490603197
+              ],
+              [
+                -97.27370411720679,
+                30.2097524906039
+              ],
+              [
+                -97.27369595925286,
+                30.209778297715744
+              ],
+              [
+                -97.2728989929373,
+                30.210344723570735
+              ],
+              [
+                -97.27284871196811,
+                30.21053839543473
+              ],
+              [
+                -97.27286259712781,
+                30.210603737652438
+              ],
+              [
+                -97.27301646608102,
+                30.210841162496276
+              ],
+              [
+                -97.27165410270047,
+                30.209734377111864
+              ],
+              [
+                -97.27102350698648,
+                30.209196677808606
+              ],
+              [
+                -97.27235025238323,
+                30.207985834018896
+              ]
+            ]
+          ]
+        },
+        "floodwayGeometry": null,
+        "note": "Only mapped classifications count. Outside SFHA is not flood-free; unmapped area remains unknown."
       },
       "terrain": {
-        "status": "unavailable",
-        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+        "status": "sampled",
+        "sampleCount": 182,
+        "sampleCoveragePct": 100.0,
+        "gridMeters": 18.6,
+        "minFt": 437,
+        "maxFt": 462,
+        "reliefFt": 25,
+        "slopeSamples": 139,
+        "slopeCoveragePct": 76.4,
+        "gentleSamplePct": 100.0,
+        "gentleOutsideSfhaSamplePct": 30.2,
+        "note": "USGS elevation grid; slope is a central-difference screening estimate, gentle <=10% grade. Samples are not surveyed buildable acres."
       },
       "canopy": {
-        "status": "unavailable",
-        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+        "status": "sampled",
+        "year": 2025,
+        "sampleCount": 182,
+        "coveragePct": 100.0,
+        "meanPct": 51.6,
+        "note": "30 m modeled canopy; not individual trees or a survey."
       },
       "hydro": {
-        "status": "unavailable",
-        "note": "Requires matched candidate parcel boundary; not calculated from a listing pin or parent tract."
+        "status": "queried",
+        "mappedFlowlineFt": 618,
+        "mappedWaterbodyAcres": 0.0,
+        "nearestMappedWaterFt": 0,
+        "names": [
+          "Piney Creek"
+        ],
+        "flowGeometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -97.27142021278516,
+              30.20953494384828
+            ],
+            [
+              -97.27147713160659,
+              30.209471907317525
+            ],
+            [
+              -97.27158459886066,
+              30.209438906871693
+            ],
+            [
+              -97.27188859863429,
+              30.209433641114643
+            ],
+            [
+              -97.27200893155982,
+              30.209400641432275
+            ],
+            [
+              -97.27223699853913,
+              30.209070706881786
+            ],
+            [
+              -97.27225599880569,
+              30.209015706943443
+            ],
+            [
+              -97.27224973215826,
+              30.208971706660073
+            ],
+            [
+              -97.2720725987573,
+              30.208586706834957
+            ],
+            [
+              -97.27191032270572,
+              30.20838733738889
+            ]
+          ]
+        },
+        "waterGeometry": null,
+        "note": "Mapped surface features within 100 m; flowline is not frontage length and does not establish perennial flow, access or water rights."
+      }
+    },
+    "mls-4453665": {
+      "inputKey": "f3a66c21616fd3390961",
+      "checkedAt": "2026-12-06T20:55:33+00:00",
+      "listingAcres": 13.376,
+      "listingPin": {
+        "lat": 30.9182,
+        "lng": -96.8315,
+        "source": "Texas Parcels \u00b7 parcel 61826",
+        "url": "https://www.texasparcels.com/land/tx/milam-county/cameron-city/13-38-acres-in-milam-9591217",
+        "note": "Approximate listing or parcel map point; verify exact gate and offered boundaries."
+      },
+      "status": "attempted",
+      "parcel": {
+        "status": "matched",
+        "gisAcres": 13.31,
+        "listedAcres": 13.376,
+        "source": "https://feature.geographic.texas.gov/arcgis/rest/services/Parcels/stratmap_land_parcels_48_most_recent/MapServer/0",
+        "records": [
+          {
+            "prop_id": "61826",
+            "geo_id": "S14240-000-08-01",
+            "legal_area": 13.376,
+            "lgl_area_unit": null,
+            "tax_year": "2026",
+            "date_acq": "2026-06-01",
+            "land_value": 210670,
+            "imp_value": 0,
+            "mkt_value": 210670
+          }
+        ],
+        "boundary": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                -96.83075776026928,
+                30.919700663645774
+              ],
+              [
+                -96.82969107824303,
+                30.918201311874878
+              ],
+              [
+                -96.83234051095152,
+                30.916811754347048
+              ],
+              [
+                -96.83322319734634,
+                30.918045906903078
+              ],
+              [
+                -96.83217980144887,
+                30.918593154776268
+              ],
+              [
+                -96.83236792394072,
+                30.918856183263355
+              ],
+              [
+                -96.83075776026928,
+                30.919700663645774
+              ]
+            ]
+          ]
+        },
+        "note": "Matched county appraisal ID(s) and acreage; appraisal geometry, not survey-grade."
+      },
+      "route": {
+        "status": "estimated",
+        "miles": 80.6,
+        "minutes": 109,
+        "note": "OSRM estimate from public Cedar Park city reference to listing pin; not live traffic or private home."
+      },
+      "wells": {
+        "status": "queried",
+        "basis": "parcel edge",
+        "radiusMiles": 1,
+        "reportCount": 10,
+        "depthCount": 10,
+        "medianDepthFt": 340,
+        "minDepthFt": 121,
+        "maxDepthFt": 405,
+        "nearestMiles": 0.19,
+        "reportIds": [
+          "540747",
+          "382319",
+          "345155",
+          "272019",
+          "477087",
+          "577774",
+          "181899",
+          "267422"
+        ],
+        "note": "Submitted records since 2001, selected uses only; not a guarantee of active wells, yield, water quality or drilling permission."
+      },
+      "flood": {
+        "status": "unmapped",
+        "coveragePct": 0.0,
+        "sfhaPct": null,
+        "mappedSfhaAcres": 0.0,
+        "mappedOutsideSfhaAcres": 0.0,
+        "floodwayAcres": null,
+        "moderateAcres": null,
+        "zones": [],
+        "sfhaGeometry": null,
+        "floodwayGeometry": null,
+        "note": "Only mapped classifications count. Outside SFHA is not flood-free; unmapped area remains unknown."
+      },
+      "terrain": {
+        "status": "sampled",
+        "sampleCount": 179,
+        "sampleCoveragePct": 100.0,
+        "gridMeters": 17.3,
+        "minFt": 372,
+        "maxFt": 386,
+        "reliefFt": 15,
+        "slopeSamples": 135,
+        "slopeCoveragePct": 75.4,
+        "gentleSamplePct": 100.0,
+        "gentleOutsideSfhaSamplePct": null,
+        "note": "USGS elevation grid; slope is a central-difference screening estimate, gentle <=10% grade. Samples are not surveyed buildable acres."
+      },
+      "canopy": {
+        "status": "sampled",
+        "year": 2025,
+        "sampleCount": 179,
+        "coveragePct": 100.0,
+        "meanPct": 36.8,
+        "note": "30 m modeled canopy; not individual trees or a survey."
+      },
+      "hydro": {
+        "status": "queried",
+        "mappedFlowlineFt": 338,
+        "mappedWaterbodyAcres": 0.0,
+        "nearestMappedWaterFt": 0,
+        "names": [],
+        "flowGeometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -96.8320082573656,
+              30.918068862001988
+            ],
+            [
+              -96.83151661988276,
+              30.917243873759915
+            ]
+          ]
+        },
+        "waterGeometry": null,
+        "note": "Mapped surface features within 100 m; flowline is not frontage length and does not establish perennial flow, access or water rights."
       }
     },
     "mls-179563": {
       "inputKey": "30d4c42055f8c6bf32f8",
-      "checkedAt": "2026-12-06T20:56:01+00:00",
+      "checkedAt": "2026-12-12T13:26:40+00:00",
       "listingAcres": 13.54,
       "listingPin": {
         "lat": 30.97,
@@ -2752,7 +3052,7 @@
     },
     "mls-626398": {
       "inputKey": "66719c879e5ff466ab82",
-      "checkedAt": "2026-12-06T20:56:02+00:00",
+      "checkedAt": "2026-12-12T13:26:58+00:00",
       "listingAcres": 10.01,
       "listingPin": {
         "lat": 30.7097,
