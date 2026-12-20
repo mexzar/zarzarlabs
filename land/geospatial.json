@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "candidateRunId": "2026-12-20-v4.1-weekly",
-  "generatedAt": "2026-12-20T14:24:04+00:00",
+  "generatedAt": "2026-12-20T15:34:12+00:00",
   "sources": {
     "parcel": "https://feature.geographic.texas.gov/arcgis/rest/services/Parcels/stratmap_land_parcels_48_most_recent/MapServer/0",
     "flood": "https://hazards.fema.gov/arcgis/rest/services/public/NFHL/MapServer/28",
@@ -14,7 +14,7 @@
   "properties": {
     "mls-1148245": {
       "inputKey": "497d1f53ccdd4c7e587f",
-      "checkedAt": "2026-12-20T14:22:15+00:00",
+      "checkedAt": "2026-12-20T15:31:43+00:00",
       "listingAcres": 11.43,
       "listingPin": {
         "lat": 30.25337,
@@ -71,7 +71,7 @@
     },
     "mls-56120703": {
       "inputKey": "fe5da5135f63e982e570",
-      "checkedAt": "2026-12-20T14:22:26+00:00",
+      "checkedAt": "2026-12-20T15:32:32+00:00",
       "listingAcres": 10.25,
       "listingPin": null,
       "status": "attempted",
@@ -106,7 +106,7 @@
     },
     "mls-1981953": {
       "inputKey": "e2911e53e77bbedd6abb",
-      "checkedAt": "2026-12-20T14:22:26+00:00",
+      "checkedAt": "2026-12-20T15:32:32+00:00",
       "listingAcres": 10.989,
       "listingPin": {
         "lat": 30.1527,
@@ -167,7 +167,7 @@
     },
     "mls-6454122": {
       "inputKey": "8a75245370d6d69bdfde",
-      "checkedAt": "2026-12-20T14:22:36+00:00",
+      "checkedAt": "2026-12-20T15:32:42+00:00",
       "listingAcres": 10.1,
       "listingPin": {
         "lat": 30.021072,
@@ -228,7 +228,7 @@
     },
     "mls-626989": {
       "inputKey": "c148b6560d6b6f3f189f",
-      "checkedAt": "2026-12-20T14:22:46+00:00",
+      "checkedAt": "2026-12-20T15:32:54+00:00",
       "listingAcres": 10,
       "listingPin": {
         "lat": 30.8904,
@@ -287,7 +287,7 @@
     },
     "mls-612030": {
       "inputKey": "c5412b20d20244f1f50f",
-      "checkedAt": "2026-12-20T14:22:47+00:00",
+      "checkedAt": "2026-12-20T15:32:55+00:00",
       "listingAcres": 21,
       "listingPin": {
         "lat": 30.6523,
@@ -341,7 +341,7 @@
     },
     "mls-7775127": {
       "inputKey": "8482658b8c4b233d4d14",
-      "checkedAt": "2026-12-20T14:22:49+00:00",
+      "checkedAt": "2026-12-20T15:32:57+00:00",
       "listingAcres": 10.19,
       "listingPin": {
         "lat": 30.557247,
@@ -402,7 +402,7 @@
     },
     "mls-606340": {
       "inputKey": "0e1ac76d4aee91d6c94f",
-      "checkedAt": "2026-12-20T14:22:50+00:00",
+      "checkedAt": "2026-12-20T15:32:58+00:00",
       "listingAcres": 10.5,
       "listingPin": {
         "lat": 31.1235,
@@ -454,7 +454,7 @@
     },
     "mls-4650541": {
       "inputKey": "4dfac44c9a473b8378c9",
-      "checkedAt": "2026-12-20T14:22:52+00:00",
+      "checkedAt": "2026-12-20T15:33:00+00:00",
       "listingAcres": 12.5,
       "listingPin": {
         "lat": 30.29797,
@@ -510,7 +510,7 @@
     },
     "mls-3099744": {
       "inputKey": "798fac244ddd1c206ff2",
-      "checkedAt": "2026-12-20T14:23:02+00:00",
+      "checkedAt": "2026-12-20T15:33:10+00:00",
       "listingAcres": 22,
       "listingPin": null,
       "status": "attempted",
@@ -545,7 +545,7 @@
     },
     "mls-627250": {
       "inputKey": "d7b0a84bb43d88059fc1",
-      "checkedAt": "2026-12-20T14:23:02+00:00",
+      "checkedAt": "2026-12-20T15:33:10+00:00",
       "listingAcres": 10.2,
       "listingPin": {
         "lat": 31.1846,
@@ -606,7 +606,7 @@
     },
     "mls-5717660": {
       "inputKey": "37886676aa45644877e9",
-      "checkedAt": "2026-12-20T14:23:03+00:00",
+      "checkedAt": "2026-12-20T15:33:11+00:00",
       "listingAcres": 10.01,
       "listingPin": {
         "lat": 30.516848,
@@ -658,7 +658,7 @@
     },
     "mls-8022483": {
       "inputKey": "4c40c074d982048decc9",
-      "checkedAt": "2026-12-20T14:23:05+00:00",
+      "checkedAt": "2026-12-20T15:33:13+00:00",
       "listingAcres": 10.07,
       "listingPin": {
         "lat": 30.15084,
@@ -710,7 +710,7 @@
     },
     "mls-620504": {
       "inputKey": "dc1aa1314585ad44c9fa",
-      "checkedAt": "2026-12-20T14:23:14+00:00",
+      "checkedAt": "2026-12-20T15:33:22+00:00",
       "listingAcres": 10,
       "listingPin": {
         "lat": 31.1269,
@@ -762,7 +762,7 @@
     },
     "mls-8108081": {
       "inputKey": "d73b72f6b3908f466140",
-      "checkedAt": "2026-12-20T14:23:16+00:00",
+      "checkedAt": "2026-12-20T15:33:24+00:00",
       "listingAcres": 12.43,
       "listingPin": {
         "lat": 30.97553496,
@@ -823,7 +823,7 @@
     },
     "mls-4501980": {
       "inputKey": "d813370fe0c2882a0be5",
-      "checkedAt": "2026-12-20T14:23:17+00:00",
+      "checkedAt": "2026-12-20T15:33:25+00:00",
       "listingAcres": 10.02,
       "listingPin": {
         "lat": 30.696938,
@@ -884,7 +884,7 @@
     },
     "mls-3714591": {
       "inputKey": "d9ed607bc50c89b8314c",
-      "checkedAt": "2026-12-20T14:23:19+00:00",
+      "checkedAt": "2026-12-20T15:33:27+00:00",
       "listingAcres": 14.68,
       "listingPin": null,
       "status": "attempted",
@@ -919,7 +919,7 @@
     },
     "mls-8400919": {
       "inputKey": "4b835fac8f43a94d0d68",
-      "checkedAt": "2026-12-20T14:23:19+00:00",
+      "checkedAt": "2026-12-20T15:33:27+00:00",
       "listingAcres": 13,
       "listingPin": {
         "lat": 30.366222,
@@ -980,7 +980,7 @@
     },
     "mls-561907": {
       "inputKey": "98d165c1809ad48d27c5",
-      "checkedAt": "2026-12-20T14:23:20+00:00",
+      "checkedAt": "2026-12-20T15:33:28+00:00",
       "listingAcres": 19.89,
       "listingPin": {
         "lat": 31.1058,
@@ -1032,7 +1032,7 @@
     },
     "mls-631425": {
       "inputKey": "700ebffcfe6f0d2c9af0",
-      "checkedAt": "2026-12-20T14:23:21+00:00",
+      "checkedAt": "2026-12-20T15:33:29+00:00",
       "listingAcres": 11.4,
       "listingPin": {
         "lat": 29.938845,
@@ -1090,7 +1090,7 @@
     },
     "mls-5283757": {
       "inputKey": "7e12dfcaa10c37adb2c5",
-      "checkedAt": "2026-12-20T14:23:23+00:00",
+      "checkedAt": "2026-12-20T15:33:31+00:00",
       "listingAcres": 16.731,
       "listingPin": {
         "lat": 30.8271,
@@ -1144,7 +1144,7 @@
     },
     "mls-602459": {
       "inputKey": "ba8166611fd1e9c6957c",
-      "checkedAt": "2026-12-20T14:23:24+00:00",
+      "checkedAt": "2026-12-20T15:33:32+00:00",
       "listingAcres": 10.1,
       "listingPin": null,
       "status": "attempted",
@@ -1179,7 +1179,7 @@
     },
     "mls-8219985": {
       "inputKey": "d7c3fdbd05ff8fafb854",
-      "checkedAt": "2026-12-20T14:23:24+00:00",
+      "checkedAt": "2026-12-20T15:33:32+00:00",
       "listingAcres": 25,
       "listingPin": {
         "lat": 30.4048,
@@ -1238,7 +1238,7 @@
     },
     "mls-582687": {
       "inputKey": "14c9f1c8e5d7a6945049",
-      "checkedAt": "2026-12-20T14:23:26+00:00",
+      "checkedAt": "2026-12-20T15:33:33+00:00",
       "listingAcres": 10.01,
       "listingPin": {
         "lat": 31.0499,
@@ -1292,7 +1292,7 @@
     },
     "mls-6675364": {
       "inputKey": "48b320b02e4ac320a5ee",
-      "checkedAt": "2026-12-20T14:23:27+00:00",
+      "checkedAt": "2026-12-20T15:33:35+00:00",
       "listingAcres": 10.01,
       "listingPin": {
         "lat": 30.43981,
@@ -1353,7 +1353,7 @@
     },
     "mls-6023805": {
       "inputKey": "242c3c72695a4a5b440a",
-      "checkedAt": "2026-12-20T14:23:29+00:00",
+      "checkedAt": "2026-12-20T15:33:36+00:00",
       "listingAcres": 10.01,
       "listingPin": null,
       "status": "attempted",
@@ -1388,7 +1388,7 @@
     },
     "mls-630713": {
       "inputKey": "eac2aa1b632f7bc15290",
-      "checkedAt": "2026-12-20T14:23:37+00:00",
+      "checkedAt": "2026-12-20T15:33:45+00:00",
       "listingAcres": 13,
       "listingPin": null,
       "status": "attempted",
@@ -1423,7 +1423,7 @@
     },
     "mls-8385071": {
       "inputKey": "b51b71e4e6ac120912c0",
-      "checkedAt": "2026-12-20T14:23:37+00:00",
+      "checkedAt": "2026-12-20T15:33:45+00:00",
       "listingAcres": 14.73,
       "listingPin": {
         "lat": 30.7284,
@@ -1480,7 +1480,7 @@
     },
     "mls-6368208": {
       "inputKey": "167a4518d820197ab196",
-      "checkedAt": "2026-12-20T14:23:38+00:00",
+      "checkedAt": "2026-12-20T15:33:46+00:00",
       "listingAcres": 13.254,
       "listingPin": null,
       "status": "attempted",
@@ -1515,7 +1515,7 @@
     },
     "mls-8107602": {
       "inputKey": "46722db0724c44bbb3b6",
-      "checkedAt": "2026-12-20T14:23:38+00:00",
+      "checkedAt": "2026-12-20T15:33:46+00:00",
       "listingAcres": 22,
       "listingPin": {
         "lat": 31.0235,
@@ -1576,7 +1576,7 @@
     },
     "mls-1112823": {
       "inputKey": "94624fb51c0e9ceb9753",
-      "checkedAt": "2026-12-20T14:23:40+00:00",
+      "checkedAt": "2026-12-20T15:33:48+00:00",
       "listingAcres": 10.339,
       "listingPin": null,
       "status": "attempted",
@@ -1611,7 +1611,7 @@
     },
     "mls-4017139": {
       "inputKey": "0ead452b91170335f345",
-      "checkedAt": "2026-12-20T14:23:40+00:00",
+      "checkedAt": "2026-12-20T15:33:48+00:00",
       "listingAcres": 14.5,
       "listingPin": {
         "lat": 30.750841,
@@ -1667,7 +1667,7 @@
     },
     "mls-1522330": {
       "inputKey": "82b92b0189637d73fbf8",
-      "checkedAt": "2026-12-20T14:23:41+00:00",
+      "checkedAt": "2026-12-20T15:33:49+00:00",
       "listingAcres": 15,
       "listingPin": {
         "lat": 30.210302,
@@ -1728,7 +1728,7 @@
     },
     "mls-21131280": {
       "inputKey": "816218e99e407c2eea78",
-      "checkedAt": "2026-12-20T14:23:51+00:00",
+      "checkedAt": "2026-12-20T15:33:59+00:00",
       "listingAcres": 33.52,
       "listingPin": {
         "lat": 31.0473,
@@ -1780,7 +1780,7 @@
     },
     "mls-7631780": {
       "inputKey": "21b548d7c4a79004ffeb",
-      "checkedAt": "2026-12-20T14:23:53+00:00",
+      "checkedAt": "2026-12-20T15:34:01+00:00",
       "listingAcres": 14,
       "listingPin": null,
       "status": "attempted",
@@ -1815,7 +1815,7 @@
     },
     "mls-8081558": {
       "inputKey": "68226294dacc3ee07103",
-      "checkedAt": "2026-12-20T14:23:53+00:00",
+      "checkedAt": "2026-12-20T15:34:01+00:00",
       "listingAcres": 10,
       "listingPin": {
         "lat": 31.0196,
@@ -1876,7 +1876,7 @@
     },
     "landcom-25203334": {
       "inputKey": "139d39a08a08eb90584d",
-      "checkedAt": "2026-12-20T14:23:54+00:00",
+      "checkedAt": "2026-12-20T15:34:02+00:00",
       "listingAcres": 14.02,
       "listingPin": null,
       "status": "attempted",
@@ -1911,7 +1911,7 @@
     },
     "mls-179563": {
       "inputKey": "30d4c42055f8c6bf32f8",
-      "checkedAt": "2026-12-20T14:23:54+00:00",
+      "checkedAt": "2026-12-20T15:34:02+00:00",
       "listingAcres": 13.54,
       "listingPin": {
         "lat": 30.97,
@@ -1972,7 +1972,7 @@
     },
     "mls-6235896": {
       "inputKey": "300318c654527f4d177c",
-      "checkedAt": "2026-12-20T14:23:55+00:00",
+      "checkedAt": "2026-12-20T15:34:03+00:00",
       "listingAcres": 25.93,
       "listingPin": null,
       "status": "attempted",
@@ -2007,7 +2007,7 @@
     },
     "landcom-21922034": {
       "inputKey": "318888cb92b007312452",
-      "checkedAt": "2026-12-20T14:23:55+00:00",
+      "checkedAt": "2026-12-20T15:34:03+00:00",
       "listingAcres": 15,
       "listingPin": null,
       "status": "attempted",
@@ -2042,7 +2042,7 @@
     },
     "mls-4453665": {
       "inputKey": "f3a66c21616fd3390961",
-      "checkedAt": "2026-12-20T14:23:55+00:00",
+      "checkedAt": "2026-12-20T15:34:03+00:00",
       "listingAcres": 13.376,
       "listingPin": {
         "lat": 30.9182,
@@ -2103,7 +2103,7 @@
     },
     "mls-630066": {
       "inputKey": "94de0fe8e51138c6c34d",
-      "checkedAt": "2026-12-20T14:23:57+00:00",
+      "checkedAt": "2026-12-20T15:34:05+00:00",
       "listingAcres": 20,
       "listingPin": {
         "lat": 31.2249,
@@ -2163,7 +2163,7 @@
     },
     "mls-98719550": {
       "inputKey": "aa8c2cd244ef2d50107f",
-      "checkedAt": "2026-12-20T14:23:58+00:00",
+      "checkedAt": "2026-12-20T15:34:06+00:00",
       "listingAcres": 18.07,
       "listingPin": {
         "lat": 30.2836,
@@ -2218,7 +2218,7 @@
     },
     "mls-630736": {
       "inputKey": "0bf58debf843f0cb3f45",
-      "checkedAt": "2026-12-20T14:24:00+00:00",
+      "checkedAt": "2026-12-20T15:34:08+00:00",
       "listingAcres": 20,
       "listingPin": {
         "lat": 31.0916,
@@ -2279,7 +2279,7 @@
     },
     "mls-626398": {
       "inputKey": "66719c879e5ff466ab82",
-      "checkedAt": "2026-12-20T14:24:01+00:00",
+      "checkedAt": "2026-12-20T15:34:09+00:00",
       "listingAcres": 10.01,
       "listingPin": {
         "lat": 30.7097,
@@ -2335,7 +2335,7 @@
     },
     "mls-4490815": {
       "inputKey": "5e7ac1d871648f1f6ee6",
-      "checkedAt": "2026-12-20T14:24:03+00:00",
+      "checkedAt": "2026-12-20T15:34:11+00:00",
       "listingAcres": 14.072,
       "listingPin": {
         "lat": 30.7444,
